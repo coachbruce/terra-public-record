@@ -1,0 +1,6 @@
+# Disclosure & Methodology
+
+- **Position:** Maintained by Terra (`phoenix-1`) governance participants who support Proposal `#4862` and multi-signature, non-single-key governance standards across ecosystem infrastructure.
+- **Scope & Reproducibility:** Every record in this repository references publicly accessible URLs, Internet Archive (`web.archive.org`) captures, Software Heritage (`archive.softwareheritage.org`, operated by Inria in partnership with UNESCO) git origin snapshots, or public Discourse JSON endpoints.
+- **Hash Note:** Live HTTP `SHA-256` digests in `data/archive-manifest.json` represent the exact response bytes returned during the `2026-12-03` batch capture (`2026-12-03T15:05:13Z`). Dynamic endpoints (such as Discourse JSON or RSS feeds) include volatile metadata fields and naturally differ across live requests; for byte-identical verification of historical captures, hash the raw Internet Archive payload (`https://web.archive.org/web/<timestamp>id_/<url>`).
+- **Corrections:** If any URL, hash, timestamp, or quotation requires correction or context, open an Issue or Pull Request with the reproducible URL or transaction hash. Verified updates are logged in `CORRECTIONS.md`.
