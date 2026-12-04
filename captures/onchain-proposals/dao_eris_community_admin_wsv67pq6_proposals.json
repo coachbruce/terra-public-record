@@ -1,0 +1,71 @@
+{
+  "dao_name": "dao_eris_community_admin_wsv67pq6",
+  "dao_core": "terra14ur8gnhg9ef85j2mqfvslnc5upphlvuctq0umkps4j2cmx4hx6wsv67pq6",
+  "modules": [
+    {
+      "prefix": "B",
+      "proposal_module": "terra10pj50wqtsag282mckfjscyytn9juh9lr2n9ewhsje7dlhlzt83sqwcvny7",
+      "status": "enabled",
+      "proposal_count": 0,
+      "proposals": []
+    },
+    {
+      "prefix": "A",
+      "proposal_module": "terra13qsr044zqh5c3a6vgtdtwquyz7yfj4204wn4v87cgr6rwelwejwsetfgca",
+      "status": "enabled",
+      "proposal_count": 1,
+      "proposals": [
+        {
+          "id": 1,
+          "proposal": {
+            "title": "Test Multi Sig - Refund 1 LUNA",
+            "description": "",
+            "proposer": "terra1vm5azhvaxeanc7auxh02y8jmxrk8tj93f6aywp",
+            "start_height": 23979969,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1796614847367843854"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.8"
+                }
+              }
+            },
+            "total_power": "100",
+            "msgs": [
+              {
+                "bank": {
+                  "send": {
+                    "to_address": "terra1vm5azhvaxeanc7auxh02y8jmxrk8tj93f6aywp",
+                    "amount": [
+                      {
+                        "denom": "uluna",
+                        "amount": "1000000"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "open",
+            "votes": {
+              "yes": "40",
+              "no": "0",
+              "abstain": "0"
+            },
+            "individual_votes": {
+              "yes": "40",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null,
+            "delegation_module": null
+          }
+        }
+      ]
+    }
+  ]
+}

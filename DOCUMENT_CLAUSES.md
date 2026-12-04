@@ -8,7 +8,7 @@ This index records short, factual excerpts of key operational, governance, and l
 - **Live URL:** `https://docs.erisprotocol.com/products/amp-governance/`
 - **2026-12-03 HTTP SHA-256:** `5ec88d899202705c8b7b4f7fe29b28f80177e806e0752cb06ed4297bd0b3ff6a` *(see `data/archive-manifest.json`)*
 - **Wayback Snapshot:** <https://web.archive.org/web/20230930165130/https://docs.erisprotocol.com/products/amp-governance/>
-- **Upstream Git Repository (`erisprotocol/docs`):** `HEAD` commit `f7e1f222ad1d5c48ea49127a5154058ee2c7da7c` (`2025-04-27T15:57:44Z` / `2025-04-27T17:57:44+02:00`)
+- **Upstream Git Repository (`erisprotocol/docs`):** `HEAD` commit `f7e1f222ad1d5c48ea49127a5154058ee2c7da7c` (`2025-04-27T15:57:44Z`)
 
 ### Recorded Clauses
 - **Validator Selection & Delegation Control:**
@@ -49,7 +49,7 @@ This index records short, factual excerpts of key operational, governance, and l
 - **Section 2.3 (No Ongoing Maintenance Role):**
   > *"No person, including, but not limited to, the Site Operator, should be expected or relied upon to have an ongoing role in the development or maintenance of the Websites."*
 - **Section 3.2 (Code License Reference):**
-  > *"The licence in respect of the code used in connection with Eris Protocol is available at [https://github.com/erisprotocol/eris-contracts], and will be freely licensed under the applicable licence set out thereon."* *(Note: `erisprotocol/contracts-terra` carries `GPL-3.0`.)*
+  > *"The licence in respect of the code used in connection with Eris Protocol is available at [https://github.com/erisprotocol/eris-contracts], and will be freely licensed under the applicable licence set out thereon."* *(Note: `erisprotocol/contracts-terra` includes a root `GPL-3.0` `LICENSE` alongside `Apache-2.0` crate headers and a `README.md` restriction notice on `contracts/arb-vault`.)*
 - **Section 8 (Governing Law & Arbitration):**
   > *"These Terms will be governed by and construed in accordance with the laws of Germany... referred to and finally resolved by arbitration administered by the German Institution for Arbitration - Deutschen Institution für Schiedsgerichtsbarkeit ('DIS')... The seat of the arbitration shall be Germany."*
 

@@ -1,0 +1,66 @@
+{
+  "contract": "terra1865jh4k8783l7jewnjhfmjc0hnu69yl5ve092xyqc4zekdqt44ss8phq83",
+  "proposal_count": 2,
+  "proposals": [
+    {
+      "id": 1,
+      "title": "Refund 1 LUNA",
+      "description": "",
+      "msgs": [
+        {
+          "bank": {
+            "send": {
+              "to_address": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+              "amount": [
+                {
+                  "denom": "uluna",
+                  "amount": "1000000"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "status": "executed",
+      "expires": {
+        "at_time": "1722861272692682194"
+      },
+      "threshold": {
+        "absolute_percentage": {
+          "percentage": "0.75",
+          "total_weight": 100
+        }
+      }
+    },
+    {
+      "id": 2,
+      "title": "Transfer to be sold to USDC and used as payment for entity setup",
+      "description": "",
+      "msgs": [
+        {
+          "bank": {
+            "send": {
+              "to_address": "terra1vm5azhvaxeanc7auxh02y8jmxrk8tj93f6aywp",
+              "amount": [
+                {
+                  "denom": "uluna",
+                  "amount": "243902000000"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "status": "executed",
+      "expires": {
+        "at_time": "1723475284256251678"
+      },
+      "threshold": {
+        "absolute_percentage": {
+          "percentage": "0.75",
+          "total_weight": 100
+        }
+      }
+    }
+  ]
+}

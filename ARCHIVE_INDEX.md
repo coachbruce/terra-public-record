@@ -1,23 +1,46 @@
-# Public Archive Index (Wayback Machine, Software Heritage & HTTP SHA-256)
+# Public Archive Index (Git Forks, Wayback Machine, Software Heritage & Cryptographic Timestamps)
 
-- **Compiled:** `2026-12-03T15:25:00Z`
-- **Manifest SHA-256:** `337bcd335fcb2dc3e6ad2ba48182204229a2447423e6bdc7a0aa5de36bad50e0`
-- **OpenTimestamps Proof:** [`proofs/archive-manifest.json.ots`](./proofs/archive-manifest.json.ots) (inspect via `ots info proofs/archive-manifest.json.ots`; once Bitcoin-anchored, run `ots upgrade proofs/archive-manifest.json.ots` and `ots verify -f data/archive-manifest.json proofs/archive-manifest.json.ots`)
+- **Compiled Date (UTC):** `2026-12-04` (indexing `2026-12-02` & `2026-12-03` captures)
+- **Manifest SHA-256 (`data/archive-manifest.json`):** `33e7d8adb11bf1026bb622dff2bc11b3e413ea081f969f098eecdc078341e206`
+- **Core Payload Checksums:** [`proofs/SHA256SUMS.txt`](./proofs/SHA256SUMS.txt) — signed by **DigiCert**, **Sectigo**, and **Apple** RFC 3161 TSAs + **OpenTimestamps** calendar receipt (`PendingAttestation` until Bitcoin block confirmation).
+- **Companion Captures Checksums (`terra-public-captures`):** [`proofs/CAPTURES_SHA256SUMS.txt`](./proofs/CAPTURES_SHA256SUMS.txt) (`SHA-256`: `ad63bfd21fca628169d9beec95b05ddb42a3a46c24ceb884e47ffe1dece6038b`) — independently signed by **DigiCert**, **Sectigo**, and **Apple** RFC 3161 TSAs + **OpenTimestamps** inside [`proofs/`](./proofs/).
 
-## 1. Upstream Git Repositories — Software Heritage (Inria, in partnership with UNESCO)
+## 1. Upstream Protocol, Foundation & Documentation Git Repositories (`28` Repositories)
 
-| Repository | License Observed | HEAD Commit (`2026-12-03`) | Commit Timestamp | Software Heritage Origin & Save Request |
+*(Note: Git Bundle `SHA-256` values record the offline `git bundle create --all` archive captured `2026-12-02`. Software Heritage links point to `archive.softwareheritage.org` origin lookup URLs; `Save Req #` denotes queued/submitted Software Heritage save requests.)*
+
+| Repository | `2026-12-02` HEAD Commit | Offline Git Bundle `SHA-256` (`2026-12-02`) | Upstream Repository | Software Heritage Origin Lookup |
 | :--- | :--- | :--- | :--- | :--- |
-| `erisprotocol/contracts-terra` | GPL-3.0 | `ad7c0cfd9067` | `2026-12-03T13:08:28+09:00` | [Origin (Save Req #2721955)](https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/erisprotocol/contracts-terra) |
-| `erisprotocol/docs` | No explicit LICENSE file (public on GitHub) | `f7e1f222ad1d` | `2025-04-27T17:57:44+02:00` | [Origin (Save Req #2721956)](https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/erisprotocol/docs) |
-| `erisprotocol/votion-docs` | No explicit LICENSE file (public on GitHub) | `465b249559d3` | `2025-08-26T12:51:17+02:00` | [Origin (Save Req #2721957)](https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/erisprotocol/votion-docs) |
-| `phoenix-directive/docs` | No explicit LICENSE file (public on GitHub) | `ee361d66c5f9` | `2026-10-19T11:18:12+09:00` | [Origin (Save Req #2721958)](https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/phoenix-directive/docs) |
-| `phoenix-directive/legacy-docs` | Custom / Mixed | `5f6aedd652dc` | `2025-07-26T20:50:30+10:00` | [Origin (Save Req #2721959)](https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/phoenix-directive/legacy-docs) |
-| `phoenix-directive/daodao-secondary-gui` | GPL-3.0 | `4d5220d4e2b0` | `2026-10-30T11:29:47+09:00` | [Origin (Save Req #2721960)](https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/phoenix-directive/daodao-secondary-gui) |
-| `phoenix-directive/core` | Apache-2.0 / Custom | `dcd854153469` | `2026-07-07T13:31:27Z` | [Origin (Save Req #2721961)](https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/phoenix-directive/core) |
-| `phoenix-directive/alliance` | Apache-2.0 | `c1311181237e` | `2025-03-25T08:04:14Z` | [Origin (Save Req #2721962)](https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/phoenix-directive/alliance) |
+| `credafinance/creda-docs` | `7b331d79039c` | `6574578838035203…` | [Upstream](https://github.com/credafinance/creda-docs) | [Origin Lookup](https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/credafinance/creda-docs) |
+| `erisprotocol/DefiLlama-Adapters` | `ca0d4c76f903` | `2ad11d2c12dfab2b…` | [Upstream](https://github.com/erisprotocol/DefiLlama-Adapters) | [Origin Lookup](https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/erisprotocol/DefiLlama-Adapters) |
+| `erisprotocol/assets` | `03e14a926f11` | `9c4dd510171f8e85…` | [Upstream](https://github.com/erisprotocol/assets) | [Origin Lookup](https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/erisprotocol/assets) |
+| `erisprotocol/bridge-sdk` | `aeae5a700396` | `674ef7dfd8ee97ea…` | [Upstream](https://github.com/erisprotocol/bridge-sdk) | [Origin Lookup](https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/erisprotocol/bridge-sdk) |
+| `erisprotocol/bridge-web-app` | `df7f87692cfc` | `2242829a01b697ff…` | [Upstream](https://github.com/erisprotocol/bridge-web-app) | [Origin Lookup](https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/erisprotocol/bridge-web-app) |
+| `erisprotocol/contracts-cw20` | `83b5412df35d` | `f588e75dd96e605e…` | [Upstream](https://github.com/erisprotocol/contracts-cw20) | [Origin Lookup](https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/erisprotocol/contracts-cw20) |
+| `erisprotocol/contracts-juno` | `c25bf75b8677` | `f7e2221029169ef1…` | [Upstream](https://github.com/erisprotocol/contracts-juno) | [Origin Lookup](https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/erisprotocol/contracts-juno) |
+| `erisprotocol/contracts-kujira` | `8ac8cb36fed0` | `88f91b64d53ab206…` | [Upstream](https://github.com/erisprotocol/contracts-kujira) | [Origin Lookup](https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/erisprotocol/contracts-kujira) |
+| `erisprotocol/contracts-osmosis` | `1aaa12fdacee` | `3a6103404fe7baff…` | [Upstream](https://github.com/erisprotocol/contracts-osmosis) | [Origin Lookup](https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/erisprotocol/contracts-osmosis) |
+| `erisprotocol/contracts-terra` | `e74ae5fdbb6c` | `0ea74a68169e89b1…` | [Upstream](https://github.com/erisprotocol/contracts-terra) | [Save Req #2721955](https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/erisprotocol/contracts-terra) |
+| `erisprotocol/docs` | `f7e1f222ad1d` | `fad228e3074e5754…` | [Upstream](https://github.com/erisprotocol/docs) | [Save Req #2721956](https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/erisprotocol/docs) |
+| `erisprotocol/lpstaking-contracts` | `d4f20ac6e949` | `e6a744946132cb19…` | [Upstream](https://github.com/erisprotocol/lpstaking-contracts) | [Origin Lookup](https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/erisprotocol/lpstaking-contracts) |
+| `erisprotocol/multisig-ui` | `2869e5191eeb` | `93c68b801e345663…` | [Upstream](https://github.com/erisprotocol/multisig-ui) | [Origin Lookup](https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/erisprotocol/multisig-ui) |
+| `erisprotocol/station-assets` | `f4612630a3bd` | `60720b6280047537…` | [Upstream](https://github.com/erisprotocol/station-assets) | [Origin Lookup](https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/erisprotocol/station-assets) |
+| `erisprotocol/station-extension` | `2957f90c0660` | `0e94647a22f6978e…` | [Upstream](https://github.com/erisprotocol/station-extension) | [Origin Lookup](https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/erisprotocol/station-extension) |
+| `erisprotocol/validator-profiles` | `5f82e2211f6a` | `e4ac79dcb7af9a70…` | [Upstream](https://github.com/erisprotocol/validator-profiles) | [Origin Lookup](https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/erisprotocol/validator-profiles) |
+| `erisprotocol/votion-docs` | `465b249559d3` | `0ab89e16787af029…` | [Upstream](https://github.com/erisprotocol/votion-docs) | [Save Req #2721957](https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/erisprotocol/votion-docs) |
+| `phoenix-directive/alliance` | `c1311181237e` | `8e13915f1e72f89e…` | [Upstream](https://github.com/phoenix-directive/alliance) | [Save Req #2721962](https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/phoenix-directive/alliance) |
+| `phoenix-directive/alliance-nft-collection` | `e27916e0eb3c` | `0beac451746101d9…` | [Upstream](https://github.com/phoenix-directive/alliance-nft-collection) | [Origin Lookup](https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/phoenix-directive/alliance-nft-collection) |
+| `phoenix-directive/core` | `dcd854153469` | `3e5e68ca70a5cb9b…` | [Upstream](https://github.com/phoenix-directive/core) | [Save Req #2721961](https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/phoenix-directive/core) |
+| `phoenix-directive/cosmos-sdk` | `c9ae73dbe077` | `81069f1ade9d02df…` | [Upstream](https://github.com/phoenix-directive/cosmos-sdk) | [Origin Lookup](https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/phoenix-directive/cosmos-sdk) |
+| `phoenix-directive/cw3-fixed-multisig-dapp` | `9c7a6b18488a` | `e4d340c5a067a2ae…` | [Upstream](https://github.com/phoenix-directive/cw3-fixed-multisig-dapp) | [Origin Lookup](https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/phoenix-directive/cw3-fixed-multisig-dapp) |
+| `phoenix-directive/daodao-secondary-gui` | `4d5220d4e2b0` | `db50649ffadfea22…` | [Upstream](https://github.com/phoenix-directive/daodao-secondary-gui) | [Save Req #2721960](https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/phoenix-directive/daodao-secondary-gui) |
+| `phoenix-directive/docs` | `ee361d66c5f9` | `31f5e4cdaf42421d…` | [Upstream](https://github.com/phoenix-directive/docs) | [Save Req #2721958](https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/phoenix-directive/docs) |
+| `phoenix-directive/enterprise-contracts` | `60f2fb438d28` | `4ef00fa01f3ae62a…` | [Upstream](https://github.com/phoenix-directive/enterprise-contracts) | [Origin Lookup](https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/phoenix-directive/enterprise-contracts) |
+| `phoenix-directive/faucet` | `a5f5faeab2af` | `3f165dbdf0f86300…` | [Upstream](https://github.com/phoenix-directive/faucet) | [Origin Lookup](https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/phoenix-directive/faucet) |
+| `phoenix-directive/legacy-docs` | `5f6aedd652dc` | `c7193e475135b5d6…` | [Upstream](https://github.com/phoenix-directive/legacy-docs) | [Save Req #2721959](https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/phoenix-directive/legacy-docs) |
+| `phoenix-directive/pd-frontend-placeholder` | `5974928b19cb` | `a81cc3c2fa127a14…` | [Upstream](https://github.com/phoenix-directive/pd-frontend-placeholder) | [Origin Lookup](https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/phoenix-directive/pd-frontend-placeholder) |
 
-## 2. Internet Archive (`web.archive.org`) Captures by Timestamp (`33` Snapshots)
+## 2. Internet Archive (`web.archive.org`) Snapshots (`40` Captures)
 
 | Captured (UTC) | Domain | Original URL | Wayback Snapshot | Raw (`id_`) Payload |
 | :--- | :--- | :--- | :--- | :--- |
@@ -28,18 +51,25 @@
 | `2026-04-12T16:43:01Z` | `docs.phoenix.money` | `http://docs.phoenix.money/` | [View](https://web.archive.org/web/20260412164301/http://docs.phoenix.money/) | [Raw](https://web.archive.org/web/20260412164301id_/http://docs.phoenix.money/) |
 | `2026-10-18T23:04:54Z` | `raw.githubusercontent.com` | `https://raw.githubusercontent.com/phoenix-directive/docs/7cebbd26048f0e1568a2aed55177090b90788d8b/common_backup/2024-08-12_24385_launching-terra-liquidity-alliance.md` | [View](https://web.archive.org/web/20261018230454/https://raw.githubusercontent.com/phoenix-directive/docs/7cebbd26048f0e1568a2aed55177090b90788d8b/common_backup/2024-08-12_24385_launching-terra-liquidity-alliance.md) | [Raw](https://web.archive.org/web/20261018230454id_/https://raw.githubusercontent.com/phoenix-directive/docs/7cebbd26048f0e1568a2aed55177090b90788d8b/common_backup/2024-08-12_24385_launching-terra-liquidity-alliance.md) |
 | `2026-10-19T23:46:24Z` | `forum.phoenix.money` | `https://forum.phoenix.money/` | [View](https://web.archive.org/web/20261019234624/https://forum.phoenix.money/) | [Raw](https://web.archive.org/web/20261019234624id_/https://forum.phoenix.money/) |
+| `2026-10-20T00:27:51Z` | `forum.phoenix.money` | `https://forum.phoenix.money/t/phoenix-foundation-appointment-of-an-emergency-supervisor/47/59` | [View](https://web.archive.org/web/20261020002751/https://forum.phoenix.money/t/phoenix-foundation-appointment-of-an-emergency-supervisor/47/59) | [Raw](https://web.archive.org/web/20261020002751id_/https://forum.phoenix.money/t/phoenix-foundation-appointment-of-an-emergency-supervisor/47/59) |
+| `2026-11-20T14:56:19Z` | `www.erisprotocol.com` | `https://www.erisprotocol.com/main.c30b8423a3bd5f09.js` | [View](https://web.archive.org/web/20261120145619/https://www.erisprotocol.com/main.c30b8423a3bd5f09.js) | [Raw](https://web.archive.org/web/20261120145619id_/https://www.erisprotocol.com/main.c30b8423a3bd5f09.js) |
 | `2026-12-02T20:35:10Z` | `www.erisprotocol.com` | `https://www.erisprotocol.com/` | [View](https://web.archive.org/web/20261202203510/https://www.erisprotocol.com/) | [Raw](https://web.archive.org/web/20261202203510id_/https://www.erisprotocol.com/) |
 | `2026-12-02T20:35:50Z` | `docs.erisprotocol.com` | `https://docs.erisprotocol.com/` | [View](https://web.archive.org/web/20261202203550/https://docs.erisprotocol.com/) | [Raw](https://web.archive.org/web/20261202203550id_/https://docs.erisprotocol.com/) |
 | `2026-12-02T21:29:15Z` | `docs.erisprotocol.com` | `https://docs.erisprotocol.com/legal/toc/` | [View](https://web.archive.org/web/20261202212915/https://docs.erisprotocol.com/legal/toc/) | [Raw](https://web.archive.org/web/20261202212915id_/https://docs.erisprotocol.com/legal/toc/) |
 | `2026-12-02T21:29:45Z` | `docs.erisprotocol.com` | `https://docs.erisprotocol.com/products/amplifier/` | [View](https://web.archive.org/web/20261202212945/https://docs.erisprotocol.com/products/amplifier/) | [Raw](https://web.archive.org/web/20261202212945id_/https://docs.erisprotocol.com/products/amplifier/) |
+| `2026-12-02T21:31:12Z` | `creda.finance` | `https://creda.finance/assets/index-C2v_ut_I.css` | [View](https://web.archive.org/web/20261202213112/https://creda.finance/assets/index-C2v_ut_I.css) | [Raw](https://web.archive.org/web/20261202213112id_/https://creda.finance/assets/index-C2v_ut_I.css) |
+| `2026-12-02T21:31:12Z` | `creda.finance` | `https://creda.finance/assets/index-D7VjX9DS.js` | [View](https://web.archive.org/web/20261202213112/https://creda.finance/assets/index-D7VjX9DS.js) | [Raw](https://web.archive.org/web/20261202213112id_/https://creda.finance/assets/index-D7VjX9DS.js) |
 | `2026-12-02T21:31:12Z` | `creda.finance` | `https://creda.finance/legal` | [View](https://web.archive.org/web/20261202213112/https://creda.finance/legal) | [Raw](https://web.archive.org/web/20261202213112id_/https://creda.finance/legal) |
+| `2026-12-02T21:31:12Z` | `www.creda.finance` | `https://www.creda.finance/assets/index-D7VjX9DS.js` | [View](https://web.archive.org/web/20261202213112/https://www.creda.finance/assets/index-D7VjX9DS.js) | [Raw](https://web.archive.org/web/20261202213112id_/https://www.creda.finance/assets/index-D7VjX9DS.js) |
 | `2026-12-02T21:31:36Z` | `creda.finance` | `https://creda.finance/analytics` | [View](https://web.archive.org/web/20261202213136/https://creda.finance/analytics) | [Raw](https://web.archive.org/web/20261202213136id_/https://creda.finance/analytics) |
 | `2026-12-02T21:31:59Z` | `creda.finance` | `https://creda.finance/` | [View](https://web.archive.org/web/20261202213159/https://creda.finance/) | [Raw](https://web.archive.org/web/20261202213159id_/https://creda.finance/) |
 | `2026-12-02T21:33:19Z` | `phoenix.money` | `https://phoenix.money/` | [View](https://web.archive.org/web/20261202213319/https://phoenix.money/) | [Raw](https://web.archive.org/web/20261202213319id_/https://phoenix.money/) |
+| `2026-12-02T21:33:19Z` | `phoenix.money` | `https://phoenix.money/assets/index-BVgWtOQj.js` | [View](https://web.archive.org/web/20261202213319/https://phoenix.money/assets/index-BVgWtOQj.js) | [Raw](https://web.archive.org/web/20261202213319id_/https://phoenix.money/assets/index-BVgWtOQj.js) |
 | `2026-12-02T21:34:04Z` | `forum.phoenix.money` | `https://forum.phoenix.money/t/47.json` | [View](https://web.archive.org/web/20261202213404/https://forum.phoenix.money/t/47.json) | [Raw](https://web.archive.org/web/20261202213404id_/https://forum.phoenix.money/t/47.json) |
 | `2026-12-02T21:34:20Z` | `forum.phoenix.money` | `https://forum.phoenix.money/t/87.json` | [View](https://web.archive.org/web/20261202213420/https://forum.phoenix.money/t/87.json) | [Raw](https://web.archive.org/web/20261202213420id_/https://forum.phoenix.money/t/87.json) |
 | `2026-12-02T21:35:47Z` | `github.com` | `https://github.com/erisprotocol/docs` | [View](https://web.archive.org/web/20261202213547/https://github.com/erisprotocol/docs) | [Raw](https://web.archive.org/web/20261202213547id_/https://github.com/erisprotocol/docs) |
 | `2026-12-02T21:36:11Z` | `github.com` | `https://github.com/phoenix-directive/docs` | [View](https://web.archive.org/web/20261202213611/https://github.com/phoenix-directive/docs) | [Raw](https://web.archive.org/web/20261202213611id_/https://github.com/phoenix-directive/docs) |
+| `2026-12-02T21:37:09Z` | `votion.money` | `https://votion.money/assets/index-BshN2yU6.js` | [View](https://web.archive.org/web/20261202213709/https://votion.money/assets/index-BshN2yU6.js) | [Raw](https://web.archive.org/web/20261202213709id_/https://votion.money/assets/index-BshN2yU6.js) |
 | `2026-12-02T21:37:09Z` | `votion.money` | `https://votion.money/legal` | [View](https://web.archive.org/web/20261202213709/https://votion.money/legal) | [Raw](https://web.archive.org/web/20261202213709id_/https://votion.money/legal) |
 | `2026-12-02T21:37:29Z` | `docs.creda.finance` | `https://docs.creda.finance/` | [View](https://web.archive.org/web/20261202213729/https://docs.creda.finance/) | [Raw](https://web.archive.org/web/20261202213729id_/https://docs.creda.finance/) |
 | `2026-12-02T21:37:56Z` | `docs.erisprotocol.com` | `https://docs.erisprotocol.com/fees/` | [View](https://web.archive.org/web/20261202213756/https://docs.erisprotocol.com/fees/) | [Raw](https://web.archive.org/web/20261202213756id_/https://docs.erisprotocol.com/fees/) |
@@ -55,28 +85,28 @@
 | `2026-12-02T22:11:50Z` | `raw.githubusercontent.com` | `https://raw.githubusercontent.com/phoenix-directive/docs/main/common_backup/2024-05-28_20123_terra-liquidity-alliance.md` | [View](https://web.archive.org/web/20261202221150/https://raw.githubusercontent.com/phoenix-directive/docs/main/common_backup/2024-05-28_20123_terra-liquidity-alliance.md) | [Raw](https://web.archive.org/web/20261202221150id_/https://raw.githubusercontent.com/phoenix-directive/docs/main/common_backup/2024-05-28_20123_terra-liquidity-alliance.md) |
 | `2026-12-02T22:12:05Z` | `raw.githubusercontent.com` | `https://raw.githubusercontent.com/phoenix-directive/docs/main/common_backup/2024-06-29_23826_the-phoenix-directive-updated.md` | [View](https://web.archive.org/web/20261202221205/https://raw.githubusercontent.com/phoenix-directive/docs/main/common_backup/2024-06-29_23826_the-phoenix-directive-updated.md) | [Raw](https://web.archive.org/web/20261202221205id_/https://raw.githubusercontent.com/phoenix-directive/docs/main/common_backup/2024-06-29_23826_the-phoenix-directive-updated.md) |
 
-## 3. Live HTTP SHA-256 Baseline (`2026-12-03`, `21` Endpoints)
+## 3. HTTP SHA-256 Baseline (`21` Endpoints, Captured `2026-12-03`)
 
-| URL | Bytes | SHA-256 Digest | Batch Capture Timestamp (UTC) |
+| URL | Bytes | SHA-256 Digest | Capture Date (UTC) |
 | :--- | ---: | :--- | :--- |
-| `https://www.erisprotocol.com/` | 14,439 | `9f2541862bb96bf60bb03f515bc816c63081af1f944759ef51dae9f7b57d234e` | `2026-12-03T15:05:13Z` |
-| `https://docs.erisprotocol.com/` | 20,530 | `de6688d00ceb81e98dda5b89c8b56c40ebb5b70dced04b3fcf6df06db1dd2340` | `2026-12-03T15:05:13Z` |
-| `https://phoenix.money/` | 9,213 | `84d9c20331fafdd4a7863f1d0911c532609a48e7128a7654c63515b031db33f2` | `2026-12-03T15:05:13Z` |
-| `https://forum.phoenix.money/categories.json` | 19,620 | `13c519b7f14bfc2e54c83fd9d159e496bda5e65394a304adb637101b1b34e999` | `2026-12-03T15:05:13Z` |
-| `https://forum.phoenix.money/latest.json` | 47,741 | `85f266eac2def34c12d1537dbaaf484791fa444f177f5a4724799504c4aed966` | `2026-12-03T15:05:13Z` |
-| `https://forum.phoenix.money/about.json` | 1,945 | `716e5d0b8db126cebf7bb2e536a51ad9de4319ec63939f8c00935340527e2ca0` | `2026-12-03T15:05:13Z` |
-| `https://medium.com/feed/@eris_protocol` | 51,803 | `2f0ecadc19d0fd97971427097f52a3a46971e6b72bd6b6b06ea12b1c7ed39ccb` | `2026-12-03T15:05:13Z` |
-| `https://docs.erisprotocol.com/products/amp-extractor/` | 24,592 | `7192b4a769ab8d31c0d187e443d12cd87f0828b2ac9127fa85f53393ec96e5b6` | `2026-12-03T15:05:13Z` |
-| `https://docs.erisprotocol.com/products/amp-compounder/` | 29,265 | `5a817094a7d2cb5fe3e812f4d226f64cf0111b2fa93932a34d5e695b89f020dd` | `2026-12-03T15:05:13Z` |
-| `https://docs.erisprotocol.com/products/amplifier/` | 25,644 | `0905d23e5dc3681009ec782cdef1833f0200e5161b28b045cc64996735a9b037` | `2026-12-03T15:05:13Z` |
-| `https://docs.erisprotocol.com/products/manual-arb/` | 25,143 | `9d73d45e7123aa82ab76291835c6101208e03c6721db663c259a6e22ab57a31f` | `2026-12-03T15:05:13Z` |
-| `https://docs.erisprotocol.com/products/amp-governance/` | 29,570 | `5ec88d899202705c8b7b4f7fe29b28f80177e806e0752cb06ed4297bd0b3ff6a` | `2026-12-03T15:05:13Z` |
-| `https://docs.erisprotocol.com/products/amp-z/` | 28,012 | `13e7a9abbc30f95debeb3286a77db63ff746dced91966b0e785eb1c0738460c1` | `2026-12-03T15:05:13Z` |
-| `https://docs.erisprotocol.com/products/arb-vault/` | 35,299 | `ae8886c05ca7b25ac814404b2aa5f2ca187ea0970236984cfbb9128e8b7fba93` | `2026-12-03T15:05:13Z` |
-| `https://docs.erisprotocol.com/products/liquidity-hub/` | 53,146 | `07d768f4054ab5a17b42888b3a99280a7f6ae5cdd48f14f3d65388ff2b3dfa7b` | `2026-12-03T15:05:13Z` |
-| `https://docs.erisprotocol.com/vision/` | 26,475 | `325fd66e22237f05044d068d0f735d706c119862b53026635f4372ccf82aea7b` | `2026-12-03T15:05:13Z` |
-| `https://docs.erisprotocol.com/tutorials/terra/` | 21,071 | `d64e416fd95e9a8719da24f5d8b4c32f76a29054652616e61e10e58991917b03` | `2026-12-03T15:05:13Z` |
-| `https://docs.erisprotocol.com/tutorials/terra-classic/` | 21,164 | `317b12dab7b84579e043ead761efe50856ead59187beaaa92440b09e6ef57b8d` | `2026-12-03T15:05:13Z` |
-| `https://docs.erisprotocol.com/tech/liquid-staking/` | 21,169 | `295cb89cc2484873820d139b54d0a7654f1515d56367ca380626c4056c6be9ce` | `2026-12-03T15:05:13Z` |
-| `https://docs.erisprotocol.com/legal/disclaimer/` | 25,583 | `bf812f0b3b9d3e6034e3db075dbcb0de30fa1cfac08166ab117b211bd24d41b0` | `2026-12-03T15:05:13Z` |
-| `https://docs.erisprotocol.com/legal/toc/` | 56,283 | `9fb921bb5fd644d8ccf1924fa893bb490edccb96634afca4a2d4f042708166ce` | `2026-12-03T15:05:13Z` |
+| `https://www.erisprotocol.com/` | 14,439 | `9f2541862bb96bf60bb03f515bc816c63081af1f944759ef51dae9f7b57d234e` | `2026-12-03` |
+| `https://docs.erisprotocol.com/` | 20,530 | `de6688d00ceb81e98dda5b89c8b56c40ebb5b70dced04b3fcf6df06db1dd2340` | `2026-12-03` |
+| `https://phoenix.money/` | 9,213 | `84d9c20331fafdd4a7863f1d0911c532609a48e7128a7654c63515b031db33f2` | `2026-12-03` |
+| `https://forum.phoenix.money/categories.json` | 19,620 | `13c519b7f14bfc2e54c83fd9d159e496bda5e65394a304adb637101b1b34e999` | `2026-12-03` |
+| `https://forum.phoenix.money/latest.json` | 47,741 | `85f266eac2def34c12d1537dbaaf484791fa444f177f5a4724799504c4aed966` | `2026-12-03` |
+| `https://forum.phoenix.money/about.json` | 1,945 | `716e5d0b8db126cebf7bb2e536a51ad9de4319ec63939f8c00935340527e2ca0` | `2026-12-03` |
+| `https://medium.com/feed/@eris_protocol` | 51,803 | `2f0ecadc19d0fd97971427097f52a3a46971e6b72bd6b6b06ea12b1c7ed39ccb` | `2026-12-03` |
+| `https://docs.erisprotocol.com/products/amp-extractor/` | 24,592 | `7192b4a769ab8d31c0d187e443d12cd87f0828b2ac9127fa85f53393ec96e5b6` | `2026-12-03` |
+| `https://docs.erisprotocol.com/products/amp-compounder/` | 29,265 | `5a817094a7d2cb5fe3e812f4d226f64cf0111b2fa93932a34d5e695b89f020dd` | `2026-12-03` |
+| `https://docs.erisprotocol.com/products/amplifier/` | 25,644 | `0905d23e5dc3681009ec782cdef1833f0200e5161b28b045cc64996735a9b037` | `2026-12-03` |
+| `https://docs.erisprotocol.com/products/manual-arb/` | 25,143 | `9d73d45e7123aa82ab76291835c6101208e03c6721db663c259a6e22ab57a31f` | `2026-12-03` |
+| `https://docs.erisprotocol.com/products/amp-governance/` | 29,570 | `5ec88d899202705c8b7b4f7fe29b28f80177e806e0752cb06ed4297bd0b3ff6a` | `2026-12-03` |
+| `https://docs.erisprotocol.com/products/amp-z/` | 28,012 | `13e7a9abbc30f95debeb3286a77db63ff746dced91966b0e785eb1c0738460c1` | `2026-12-03` |
+| `https://docs.erisprotocol.com/products/arb-vault/` | 35,299 | `ae8886c05ca7b25ac814404b2aa5f2ca187ea0970236984cfbb9128e8b7fba93` | `2026-12-03` |
+| `https://docs.erisprotocol.com/products/liquidity-hub/` | 53,146 | `07d768f4054ab5a17b42888b3a99280a7f6ae5cdd48f14f3d65388ff2b3dfa7b` | `2026-12-03` |
+| `https://docs.erisprotocol.com/vision/` | 26,475 | `325fd66e22237f05044d068d0f735d706c119862b53026635f4372ccf82aea7b` | `2026-12-03` |
+| `https://docs.erisprotocol.com/tutorials/terra/` | 21,071 | `d64e416fd95e9a8719da24f5d8b4c32f76a29054652616e61e10e58991917b03` | `2026-12-03` |
+| `https://docs.erisprotocol.com/tutorials/terra-classic/` | 21,164 | `317b12dab7b84579e043ead761efe50856ead59187beaaa92440b09e6ef57b8d` | `2026-12-03` |
+| `https://docs.erisprotocol.com/tech/liquid-staking/` | 21,169 | `295cb89cc2484873820d139b54d0a7654f1515d56367ca380626c4056c6be9ce` | `2026-12-03` |
+| `https://docs.erisprotocol.com/legal/disclaimer/` | 25,583 | `bf812f0b3b9d3e6034e3db075dbcb0de30fa1cfac08166ab117b211bd24d41b0` | `2026-12-03` |
+| `https://docs.erisprotocol.com/legal/toc/` | 56,283 | `9fb921bb5fd644d8ccf1924fa893bb490edccb96634afca4a2d4f042708166ce` | `2026-12-03` |

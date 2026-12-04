@@ -1,10 +1,13 @@
 #!/usr/bin/env python3
-"""Zero-dependency HTTP SHA-256 drift verifier for terra-public-record."""
+"""Zero-dependency HTTP SHA-256 drift verifier for terra-public-record.
+Exits 0 if all checked endpoints match the 2026-12-03 baseline, or 1 if any endpoint changed or was unreachable.
+Note: Running this script contacts the listed live web servers directly from your network interface.
+"""
 import hashlib, json, os, sys, time, urllib.request
 
 manifest_path = os.path.join(os.path.dirname(__file__), "../data/archive-manifest.json")
 manifest = json.load(open(manifest_path))
-UA = "Mozilla/5.0 (compatible; TerraPublicRecordVerifier/1.0)"
+UA = "Mozilla/5.0 (compatible; HTTPBaselineCheck/1.0)"
 include_dynamic = "--all" in sys.argv
 
 
@@ -40,4 +43,5 @@ for entry in manifest["live_http_sha256_baseline"]:
         print(f"[ERROR  ] {url}: {e}")
         errors += 1
 
-print(f"\nSummary: {matched} byte-identical, {changed} changed, {errors} unreachable since {manifest['compiled_at_utc']}.")
+print(f"\nSummary: {matched} byte-identical, {changed} changed, {errors} unreachable (baseline date: 2026-12-03).")
+sys.exit(0 if (changed == 0 and errors == 0) else 1)

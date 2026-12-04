@@ -1,0 +1,2259 @@
+{
+  "dao_name": "subdao_liquidity_alliance_wqy7pl",
+  "dao_core": "terra1l0ny38guhwrzczesgvk2zwj7xcen63jzmpusjv9hemvua9vptcyqwqy7pl",
+  "modules": [
+    {
+      "prefix": "A",
+      "proposal_module": "terra18sueppkw0qlgzw0uq4l7v864mymkd9z05qkjz9kudynz7qez29dsrk03tq",
+      "status": "enabled",
+      "proposal_count": 50,
+      "proposals": [
+        {
+          "id": 1,
+          "proposal": {
+            "title": "Claim LA participation LUNA",
+            "description": ".",
+            "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+            "start_height": 13946536,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1738060827011572433"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.67"
+                }
+              }
+            },
+            "total_power": "100",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra16st8yfprkdl06kccktshd3p2vccq93xcn9mkhjl8s4jumyjtd4kqye0me5",
+                    "msg": "eyJjbGFpbSI6eyJpZCI6Mjd9fQ==",
+                    "funds": []
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "75",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 2,
+          "proposal": {
+            "title": "[LA] Convert LUNA to arbLUNA",
+            "description": ".",
+            "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+            "start_height": 13976424,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1738236276758773315"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.67"
+                }
+              }
+            },
+            "total_power": "100",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra1r9gls56glvuc4jedsvc3uwh6vj95mqm9efc7hnweqxa2nlme5cyqxygy5m",
+                    "msg": "eyJkZXBvc2l0Ijp7ImFzc2V0Ijp7ImFtb3VudCI6IjE5OTk5OTAwMDAwMCIsImluZm8iOnsibmF0aXZlX3Rva2VuIjp7ImRlbm9tIjoidWx1bmEifX19fX0=",
+                    "funds": [
+                      {
+                        "denom": "uluna",
+                        "amount": "199999000000"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "75",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 3,
+          "proposal": {
+            "title": "[LA] lockup arbLUNA with auto-max lock",
+            "description": ".",
+            "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+            "start_height": 14019918,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1738492864396762039"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.67"
+                }
+              }
+            },
+            "total_power": "100",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra1se7rvuerys4kd2snt6vqswh9wugu49vhyzls8ymc02wl37g2p2ms5yz490",
+                    "msg": "eyJzZW5kIjp7ImFtb3VudCI6IjEwODAzMTE1OTUwNSIsImNvbnRyYWN0IjoidGVycmExdXFoajhhZ3llYXo4ZnU2bWRnZ2Z1d3IzbHAzMmpscng1aHFhZzRqeGV4ZGU5MnJ6a2FtcTNsNjJ6ZyIsIm1zZyI6ImV5SmpjbVZoZEdWZmJHOWpheUk2ZXlKMGFXMWxJanB1ZFd4c2ZYMD0ifX0=",
+                    "funds": []
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "75",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 4,
+          "proposal": {
+            "title": "[LA] Vote Stable",
+            "description": "15% LUNA-EURe\n70% LUNA-USDC\n15% LUNA-USDT",
+            "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+            "start_height": 14021128,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1738499991620273889"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.67"
+                }
+              }
+            },
+            "total_power": "100",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra1hfksrhchkmsj4qdq33wkksrslnfles6y2l77fmmzeep0xmq24l2smsd3lj",
+                    "msg": "eyJ2b3RlIjp7ImdhdWdlIjoic3RhYmxlIiwidm90ZXMiOltbImN3MjA6dGVycmExeGt0NWV0c2FwdGRkZWM2YWNobmpscW54ODg0Znd4d3VrNzk1ZnM4ODV2NmV5eWd1NmV1czd1YXVoYyIsMTAwMF0sWyJuYXRpdmU6ZmFjdG9yeS90ZXJyYTFnbnk2NmhtZWp2cmtyYTM5Y243cjhmN3k3eWcwNmh5M2N2MnhlaHB4cmFxZmdqdGR0cG5xanRtdTUzL3VMUCIsNTAwXSxbImN3MjA6dGVycmExczI3NXk3M2xmdXBhZzBnMDNuZ2x4YWVkZm5zdzV6NG01emM5d2s2Nmd1eTUwM3p1dzVzczg4OXRseCIsNDUwMF0sWyJuYXRpdmU6ZmFjdG9yeS90ZXJyYTE2YTQ1djRrNzR3M3l5MzB1dGZ4ZHNla2RsbmtzMjdzdjQ4c24yc3VhZjR3dDd1Nm1lcThzY3o3NW14L3VMUCIsMjUwMF0sWyJjdzIwOnRlcnJhMTRoNDhodWthbm1mdjZ3cnJzNTBtNHcyZjloZjA5bGFrd2w1ZDVwa3B0NHJwbDNndGc3a3M0eWU2ZDQiLDEwMDBdLFsibmF0aXZlOmZhY3RvcnkvdGVycmExd3ltZ3dnOTByeTJ3MDRhdnk4OTl1Y211dWFrN3c4bjN4dzJtc213MmpmOXJmdWdyZTBzc2VueDRobi91TFAiLDUwMF1dfX0=",
+                    "funds": []
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "75",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 5,
+          "proposal": {
+            "title": "[LA] Vote Project",
+            "description": "10% LUNA-ASTRO\n5% LUNA-SOLID\n5% USDC-SOLID\n40% LUNA-BLUNA\n40% LUNA-AMPLUNA",
+            "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+            "start_height": 14021180,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1738500295983868593"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.67"
+                }
+              }
+            },
+            "total_power": "100",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra1hfksrhchkmsj4qdq33wkksrslnfles6y2l77fmmzeep0xmq24l2smsd3lj",
+                    "msg": "eyJ2b3RlIjp7ImdhdWdlIjoicHJvamVjdCIsInZvdGVzIjpbWyJjdzIwOnRlcnJhMTRsdWw4cmpjYWQwamV1dTY4MG40cTdkd2d4amtyNm1xeng4dW15ZXdqOGM2eG45M3NxdXFsbGxlaHQiLDEwMDBdLFsiY3cyMDp0ZXJyYTE0YXJlcmRmYzg4Y2R2Nm02ZnJjMDNhMDk2M3o4Nzc3NTZrcWFjNGg0eHZkOXZmdG4waHFxaHF1Y2E4Iiw1MDBdLFsiY3cyMDp0ZXJyYTEwdW41aHI2YXNtbjdnMGdnaDlzejB4M3Y4Zjlldmg1Y3Zhd2s4eHM2NXJnaHVuZGMyNW1xN2c1cGFyIiw0MDAwXSxbImN3MjA6dGVycmExcTQ3NXV2azl0ZTVueHEybHp1MGg5NnQwZGV2bXg0djhjdHhxdG0yNTN1dDA1d3JwdWdzcTBtNGUzayIsNDAwMF0sWyJjdzIwOnRlcnJhMTJ1c3IzamxndnV6cTcwa3B0NnUwM3N0eHJnendwanhuZWo2aGVycHV3OXQ3ZWNoajh6M3E0NGR5eWsiLDUwMF1dfX0=",
+                    "funds": []
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "75",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 6,
+          "proposal": {
+            "title": "[LA] Vote Bluechip",
+            "description": "25% LUNA-wSOL\n15% LUNA-INJ\n15% LUNA-BNB\n15% LUNA-wBTC\n10% LUNA-ATOM\n10% USDC-EURe\n10% USDC-USDT",
+            "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+            "start_height": 14021342,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1738501250436828693"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.67"
+                }
+              }
+            },
+            "total_power": "100",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra1hfksrhchkmsj4qdq33wkksrslnfles6y2l77fmmzeep0xmq24l2smsd3lj",
+                    "msg": "eyJ2b3RlIjp7ImdhdWdlIjoiYmx1ZWNoaXAiLCJ2b3RlcyI6W1siY3cyMDp0ZXJyYTE5eHJ2dmtxNTYwN3h1ZGN4dnc0NDR5eWNqejZlM3ZrM2w4cDYzM3o2OGswdnY1cTA5d25zYTlxMnF0Iiw3MDBdLFsiY3cyMDp0ZXJyYTFhZHAyMjNtdzg5MzdhcnhjZmwzNmFjamp5bjJkY2Y3d3pwOGgwOWplazVrMGd3M3ZjaDhzcWxxNnN1IiwzMDBdLFsiY3cyMDp0ZXJyYTFldWY4a2xxdWtrNHdsbHk5MG52ZTBuNmRycXZxOXBzdDczd2MzNHBydXV2eDA5bnB0eHlzZTY4aGdsIiwxMDAwXSxbIm5hdGl2ZTpmYWN0b3J5L3RlcnJhMXEyZ2Q2a2M3bnQ4eGN0OTRjaHJsc3F0cHhmczlydmUwajc2bHF1Y2U2MjR5NXpwODVjZHNlc2hoODUvdUxQIiw1MDBdLFsiY3cyMDp0ZXJyYTFhNWFwZ2huY2FmeDBuZW03NDBmc3JtZDZkZW1heXd2cDMzMmE0dWF0NjN1Mmp0d244bWdzejdraGt3IiwxNTAwXSxbImN3MjA6dGVycmExdmM2NndwcjJnaGNlc25mMjAzZW02eWVmcHplM3ZybXE5OW44eXowbWUzanpzNmc0ZThyczJrZWM3NSIsMjUwMF0sWyJjdzIwOnRlcnJhMTd0aHhnOTZ2dHh2MzlrY2x0YzBkdnJsdHFna3VtdThmdjkzcnB6M3h6OTg2NzVjZ3hkanEzeTRkZG4iLDcwMF0sWyJuYXRpdmU6ZmFjdG9yeS90ZXJyYTF0OXV2bjA1ZzBoZGx4Mm5ucXVnM2x0M3BrbGE0c2ZkajBuMHhuZDY2a213dnl0MjV5NjVzazM3Y2VqL3VMUCIsMzAwXSxbImN3MjA6dGVycmExaHV3ODJjOWdyajl4ejl1bWtjOGhxY2pxZ25kYWRsa3JwOHJuOXU2ZWg1amg1ajJzMnQ3cXMzM3ZyeSIsMTAwMF0sWyJjdzIwOnRlcnJhMTJldThqazR3N2xnbjJyazd4czQ2bno3YzdyOWZ3OHE5OGFmeTlhZGx3dGtnaGF6ajQwYXNqZjY1enUiLDEwMDBdLFsibmF0aXZlOmZhY3RvcnkvdGVycmExbTVqdXoyMzhuMjdkZDI0ZDllM2thY21xYXg4Z3U3ajVlZTloaGZjenBsNTJmM243YWRhcXVkazJjOS91TFAiLDUwMF1dfX0=",
+                    "funds": []
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "75",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 7,
+          "proposal": {
+            "title": "[LA] Vote Single",
+            "description": "45% LUNA-arbLUNA\n20% wBTC.osmo-wBTC.axl\n15% ATOM-dATOM\n15% wETH-wstETH\n5% ATOM-stATOM",
+            "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+            "start_height": 14021496,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1738502158451601859"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.67"
+                }
+              }
+            },
+            "total_power": "100",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra1hfksrhchkmsj4qdq33wkksrslnfles6y2l77fmmzeep0xmq24l2smsd3lj",
+                    "msg": "eyJ2b3RlIjp7ImdhdWdlIjoic2luZ2xlIiwidm90ZXMiOltbImN3MjA6dGVycmExMm12dGR2bjRmZ3RzcXM0Znd4cjU2dmN3ancweGUyM2xoZGZ5anE1Z2hrN3ZtZmV1eG4wc3JhdTlxMiIsMTAwMF0sWyJuYXRpdmU6ZmFjdG9yeS90ZXJyYTFhYThudXJodWs3cndlZGhqeXpwdGdneXB1eGQzeTY2cXA0bnN4NnBoMjQwZzM3ZXNkbTdxeWhlcWtkL3VMUCIsNTAwXSxbImN3MjA6dGVycmExcHo5OXVkYWY4NWVyazhsdW1qeWxjenowY3VmNzBtbXE5Z25zM2VqeHQ3czNtazI2Nm1xcTZna3FrbiIsNTAwXSxbImN3MjA6dGVycmExOXo3ZzRmbnU1MjkyNTBzZGtkbWdtOWt3NHFnd21tcXJqYXM5dDI0bGw4NG1wZDk0bHhuc2hmMHoyaCIsMzAwMF0sWyJuYXRpdmU6ZmFjdG9yeS90ZXJyYTF3dHRkendhNnBkZWd0cmRqZHc0OXkwcGQzZGQ4cWQzY3FuODlqNnQ5djk3OGx4MDVycjhzZXc1anlxL3VMUCIsMTUwMF0sWyJuYXRpdmU6ZmFjdG9yeS90ZXJyYTEyMjUyZTAydzBrNXl2OW1yeWN0dGg0ajN5MnNkYXMweHJlbXcwanpuendhbDV2M3hlcWpzdDdxNTM3L3VMUCIsNTAwXSxbImN3MjA6dGVycmExODMzNmxoYzJ2dDlzOXR3NHBxZXR2ZHd5d2c5NTU1cmR1enY1MjdyOXE0N3Ntdzg5ZXBjc3hneHVueSIsMTAwMF0sWyJuYXRpdmU6ZmFjdG9yeS90ZXJyYTEzeXdkZmVybTRqdGNwZXJhbDlwbmczY3ZodG1hcjVzZTludTRyNDlrN3Z1anJha3d5OXpxYTNyaHdlL3VMUCIsNjAwXSxbImN3MjA6dGVycmExMGUycno1ZXRhcGVkNG5oMHZrNTAyaGY3dXd0ejVscXZ4cWF0eGw0cXlyMGNoY3lueGYyc3doZnd3dyIsMTQwMF1dfX0=",
+                    "funds": []
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "100",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 8,
+          "proposal": {
+            "title": "[la] Replace member wallet",
+            "description": ".",
+            "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+            "start_height": 14903697,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1743714621565284150"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.67"
+                }
+              }
+            },
+            "total_power": "100",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra1fv0mvjmchaxqnztuw7nf8qtm6e7t276hcqnpqhpm5739ayxkp00sydv4xn",
+                    "msg": "eyJ1cGRhdGVfbWVtYmVycyI6eyJhZGQiOlt7ImFkZHIiOiJ0ZXJyYTF2djl6YXlndDdjc2M0d251ZndrNHNucTJqbGUyc2RoNzN2bWw3MyIsIndlaWdodCI6MjV9XSwicmVtb3ZlIjpbInRlcnJhMTV2d21nYWM5dGxjZ2tya2puNHJxM3IwbWQwMDN1ZnNxcDY0dmF3Il19fQ==",
+                    "funds": []
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "75",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 9,
+          "proposal": {
+            "title": "[LA] Vote",
+            "description": ".",
+            "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+            "start_height": 15101785,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1744889054977345334"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.67"
+                }
+              }
+            },
+            "total_power": "100",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra1hfksrhchkmsj4qdq33wkksrslnfles6y2l77fmmzeep0xmq24l2smsd3lj",
+                    "msg": "eyJ2b3RlIjp7ImdhdWdlIjoic3RhYmxlIiwidm90ZXMiOltbImN3MjA6dGVycmExeGt0NWV0c2FwdGRkZWM2YWNobmpscW54ODg0Znd4d3VrNzk1ZnM4ODV2NmV5eWd1NmV1czd1YXVoYyIsMjAwMF0sWyJjdzIwOnRlcnJhMXMyNzV5NzNsZnVwYWcwZzAzbmdseGFlZGZuc3c1ejRtNXpjOXdrNjZndXk1MDN6dXc1c3M4ODl0bHgiLDUwMDBdLFsibmF0aXZlOmZhY3RvcnkvdGVycmExNmE0NXY0azc0dzN5eTMwdXRmeGRzZWtkbG5rczI3c3Y0OHNuMnN1YWY0d3Q3dTZtZXE4c2N6NzVteC91TFAiLDIwMDBdLFsiY3cyMDp0ZXJyYTE0aDQ4aHVrYW5tZnY2d3JyczUwbTR3MmY5aGYwOWxha3dsNWQ1cGtwdDRycGwzZ3RnN2tzNHllNmQ0IiwxMDAwXV19fQ==",
+                    "funds": []
+                  }
+                }
+              },
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra1hfksrhchkmsj4qdq33wkksrslnfles6y2l77fmmzeep0xmq24l2smsd3lj",
+                    "msg": "eyJ2b3RlIjp7ImdhdWdlIjoicHJvamVjdCIsInZvdGVzIjpbWyJjdzIwOnRlcnJhMTRsdWw4cmpjYWQwamV1dTY4MG40cTdkd2d4amtyNm1xeng4dW15ZXdqOGM2eG45M3NxdXFsbGxlaHQiLDEwMDBdLFsiY3cyMDp0ZXJyYTE0YXJlcmRmYzg4Y2R2Nm02ZnJjMDNhMDk2M3o4Nzc3NTZrcWFjNGg0eHZkOXZmdG4waHFxaHF1Y2E4IiwxMDAwXSxbImN3MjA6dGVycmExbXk0dG1sMmFlNHpld3EwdTVmcHEycXpxNHJkcGZoNXBxN3kzZWVreHhod3hkd2RtY2U0c2h3OW10NCIsNDAwMF0sWyJjdzIwOnRlcnJhMXE0NzV1dms5dGU1bnhxMmx6dTBoOTZ0MGRldm14NHY4Y3R4cXRtMjUzdXQwNXdycHVnc3EwbTRlM2siLDQwMDBdXX19",
+                    "funds": []
+                  }
+                }
+              },
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra1hfksrhchkmsj4qdq33wkksrslnfles6y2l77fmmzeep0xmq24l2smsd3lj",
+                    "msg": "eyJ2b3RlIjp7ImdhdWdlIjoic2luZ2xlIiwidm90ZXMiOltbImN3MjA6dGVycmExMm12dGR2bjRmZ3RzcXM0Znd4cjU2dmN3ancweGUyM2xoZGZ5anE1Z2hrN3ZtZmV1eG4wc3JhdTlxMiIsMjAwMF0sWyJjdzIwOnRlcnJhMTl6N2c0Zm51NTI5MjUwc2RrZG1nbTlrdzRxZ3dtbXFyamFzOXQyNGxsODRtcGQ5NGx4bnNoZjB6MmgiLDQwMDBdLFsiY3cyMDp0ZXJyYTFodXc4MmM5Z3JqOXh6OXVta2M4aHFjanFnbmRhZGxrcnA4cm45dTZlaDVqaDVqMnMydDdxczMzdnJ5IiwxMDAwXSxbImN3MjA6dGVycmExMGUycno1ZXRhcGVkNG5oMHZrNTAyaGY3dXd0ejVscXZ4cWF0eGw0cXlyMGNoY3lueGYyc3doZnd3dyIsMjAwMF0sWyJjdzIwOnRlcnJhMTgzMzZsaGMydnQ5czl0dzRwcWV0dmR3eXdnOTU1NXJkdXp2NTI3cjlxNDdzbXc4OWVwY3N4Z3h1bnkiLDEwMDBdXX19",
+                    "funds": []
+                  }
+                }
+              },
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra1hfksrhchkmsj4qdq33wkksrslnfles6y2l77fmmzeep0xmq24l2smsd3lj",
+                    "msg": "eyJ2b3RlIjp7ImdhdWdlIjoiYmx1ZWNoaXAiLCJ2b3RlcyI6W1siY3cyMDp0ZXJyYTE5eHJ2dmtxNTYwN3h1ZGN4dnc0NDR5eWNqejZlM3ZrM2w4cDYzM3o2OGswdnY1cTA5d25zYTlxMnF0IiwxMDAwXSxbImN3MjA6dGVycmExZXVmOGtscXVrazR3bGx5OTBudmUwbjZkcnF2cTlwc3Q3M3djMzRwcnV1dngwOW5wdHh5c2U2OGhnbCIsMjAwMF0sWyJjdzIwOnRlcnJhMTJldThqazR3N2xnbjJyazd4czQ2bno3YzdyOWZ3OHE5OGFmeTlhZGx3dGtnaGF6ajQwYXNqZjY1enUiLDIwMDBdLFsiY3cyMDp0ZXJyYTFhNWFwZ2huY2FmeDBuZW03NDBmc3JtZDZkZW1heXd2cDMzMmE0dWF0NjN1Mmp0d244bWdzejdraGt3IiwyMDAwXSxbImN3MjA6dGVycmExdmM2NndwcjJnaGNlc25mMjAzZW02eWVmcHplM3ZybXE5OW44eXowbWUzanpzNmc0ZThyczJrZWM3NSIsMjAwMF0sWyJjdzIwOnRlcnJhMTd0aHhnOTZ2dHh2MzlrY2x0YzBkdnJsdHFna3VtdThmdjkzcnB6M3h6OTg2NzVjZ3hkanEzeTRkZG4iLDEwMDBdXX19",
+                    "funds": []
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "75",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 10,
+          "proposal": {
+            "title": "Claim for USDC-wBTC deployment",
+            "description": ".",
+            "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+            "start_height": 15661438,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1748188771003553798"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.67"
+                }
+              }
+            },
+            "total_power": "100",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra16st8yfprkdl06kccktshd3p2vccq93xcn9mkhjl8s4jumyjtd4kqye0me5",
+                    "msg": "eyJjbGFpbSI6eyJpZCI6NDZ9fQ==",
+                    "funds": []
+                  }
+                }
+              },
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra16st8yfprkdl06kccktshd3p2vccq93xcn9mkhjl8s4jumyjtd4kqye0me5",
+                    "msg": "eyJjbGFpbSI6eyJpZCI6NDh9fQ==",
+                    "funds": []
+                  }
+                }
+              }
+            ],
+            "status": "closed",
+            "votes": {
+              "yes": "50",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 11,
+          "proposal": {
+            "title": "Claim for USDC-wBTC deployment",
+            "description": ".",
+            "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+            "start_height": 15835914,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1749216557374238208"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.67"
+                }
+              }
+            },
+            "total_power": "100",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra16st8yfprkdl06kccktshd3p2vccq93xcn9mkhjl8s4jumyjtd4kqye0me5",
+                    "msg": "eyJjbGFpbSI6eyJpZCI6NDZ9fQ==",
+                    "funds": []
+                  }
+                }
+              },
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra16st8yfprkdl06kccktshd3p2vccq93xcn9mkhjl8s4jumyjtd4kqye0me5",
+                    "msg": "eyJjbGFpbSI6eyJpZCI6NDh9fQ==",
+                    "funds": []
+                  }
+                }
+              }
+            ],
+            "status": "rejected",
+            "votes": {
+              "yes": "50",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 12,
+          "proposal": {
+            "title": "Claim for USDC-wBTC deployment",
+            "description": ".",
+            "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+            "start_height": 16365040,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1752339699831071214"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.67"
+                }
+              }
+            },
+            "total_power": "100",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra16st8yfprkdl06kccktshd3p2vccq93xcn9mkhjl8s4jumyjtd4kqye0me5",
+                    "msg": "eyJjbGFpbSI6eyJpZCI6NDZ9fQ==",
+                    "funds": []
+                  }
+                }
+              },
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra16st8yfprkdl06kccktshd3p2vccq93xcn9mkhjl8s4jumyjtd4kqye0me5",
+                    "msg": "eyJjbGFpbSI6eyJpZCI6NDh9fQ==",
+                    "funds": []
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "75",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 13,
+          "proposal": {
+            "title": "Claim for USDC-wBTC deployment",
+            "description": "claim of usdc",
+            "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+            "start_height": 16389776,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1752485514879556250"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.67"
+                }
+              }
+            },
+            "total_power": "100",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra16st8yfprkdl06kccktshd3p2vccq93xcn9mkhjl8s4jumyjtd4kqye0me5",
+                    "msg": "eyJjbGFpbSI6eyJpZCI6NDZ9fQ==",
+                    "funds": []
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "75",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 14,
+          "proposal": {
+            "title": "Transfer wBTC.axl to PD Ops wallet to unwrap and transfer back as wBTC.atom",
+            "description": ".",
+            "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+            "start_height": 16624721,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1753865875487572543"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.67"
+                }
+              }
+            },
+            "total_power": "100",
+            "msgs": [
+              {
+                "bank": {
+                  "send": {
+                    "to_address": "terra1d4pvkg4skggnzcd6twx8qt6vsfaf0auw4dr9v9",
+                    "amount": [
+                      {
+                        "denom": "ibc/05D299885B07905B6886F554B39346EA6761246076A1120B1950049B92B922DD",
+                        "amount": "110000000"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "75",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 15,
+          "proposal": {
+            "title": "Provide liquidity wbtc-usdc",
+            "description": ".",
+            "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+            "start_height": 16704106,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1754332825940328781"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.67"
+                }
+              }
+            },
+            "total_power": "100",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra10ajq9xv7q00e33ysym68j8y09yj6dd5s0k0v7qfwj8dypcs9mk9qunm0nn",
+                    "msg": "eyJwcm92aWRlX2xpcXVpZGl0eSI6eyJhc3NldHMiOlt7ImluZm8iOnsibmF0aXZlX3Rva2VuIjp7ImRlbm9tIjoiaWJjLzJDOTYyREFCOUY1N0ZFMDkyMTQzNTQyNkFFNzUxOTYwMDlGQUExOTgxQkY4Njk5MTIwM0M4NDExRjg5ODBGREIifX0sImFtb3VudCI6IjExMDAwMDAwMDAwMCJ9LHsiaW5mbyI6eyJuYXRpdmVfdG9rZW4iOnsiZGVub20iOiJpYmMvODgzODZBQzQ4MTUyRDQ4QjM0QjA4MjY0OERGODM2Rjk3NTUwNkYwQjU3REJCRkMxMEE1NDIxM0IxQkY0ODRDQiJ9fSwiYW1vdW50IjoiOTM2ODc3NDUifV0sInNsaXBwYWdlX3RvbGVyYW5jZSI6IjAuMDEiLCJhdXRvX3N0YWtlIjpmYWxzZX19",
+                    "funds": [
+                      {
+                        "denom": "ibc/2C962DAB9F57FE0921435426AE75196009FAA1981BF86991203C8411F8980FDB",
+                        "amount": "110000000000"
+                      },
+                      {
+                        "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+                        "amount": "93687745"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "75",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 16,
+          "proposal": {
+            "title": "Deposit LA Lock into Votion",
+            "description": ".",
+            "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+            "start_height": 17050588,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1756375270296543459"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.67"
+                }
+              }
+            },
+            "total_power": "100",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra1uqhj8agyeaz8fu6mdggfuwr3lp32jlrx5hqag4jxexde92rzkamq3l62zg",
+                    "msg": "eyJzZW5kX25mdCI6eyJjb250cmFjdCI6InRlcnJhMTNhYWU0ZnV0ejZqazdobWR2MGd3bTJ4czZwNG54djR4d3o1dGMwYzJ2dDQ5NjB1NGo2anFwcW15ZTkiLCJtc2ciOiJleUprWlhCdmMybDBJanA3ZlgwPSIsInRva2VuX2lkIjoiNTk3In19",
+                    "funds": []
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "100",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 17,
+          "proposal": {
+            "title": "Claim USDC for Liquidity Deployment",
+            "description": ".",
+            "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+            "start_height": 17050784,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1756376423355041634"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.67"
+                }
+              }
+            },
+            "total_power": "100",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra16st8yfprkdl06kccktshd3p2vccq93xcn9mkhjl8s4jumyjtd4kqye0me5",
+                    "msg": "eyJjbGFpbSI6eyJpZCI6NTl9fQ==",
+                    "funds": []
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "100",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 18,
+          "proposal": {
+            "title": "Provide USDC-WBTC liquidity",
+            "description": ".",
+            "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+            "start_height": 17050838,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1756376742517843543"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.67"
+                }
+              }
+            },
+            "total_power": "100",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra10ajq9xv7q00e33ysym68j8y09yj6dd5s0k0v7qfwj8dypcs9mk9qunm0nn",
+                    "msg": "eyJwcm92aWRlX2xpcXVpZGl0eSI6eyJhc3NldHMiOlt7ImluZm8iOnsibmF0aXZlX3Rva2VuIjp7ImRlbm9tIjoiaWJjLzJDOTYyREFCOUY1N0ZFMDkyMTQzNTQyNkFFNzUxOTYwMDlGQUExOTgxQkY4Njk5MTIwM0M4NDExRjg5ODBGREIifX0sImFtb3VudCI6IjE5MTYyMTY0NTc0In0seyJpbmZvIjp7Im5hdGl2ZV90b2tlbiI6eyJkZW5vbSI6ImliYy84ODM4NkFDNDgxNTJENDhCMzRCMDgyNjQ4REY4MzZGOTc1NTA2RjBCNTdEQkJGQzEwQTU0MjEzQjFCRjQ4NENCIn19LCJhbW91bnQiOiIxNjMwOTMwMCJ9XSwic2xpcHBhZ2VfdG9sZXJhbmNlIjoiMC4wMiIsImF1dG9fc3Rha2UiOmZhbHNlfX0=",
+                    "funds": [
+                      {
+                        "denom": "ibc/2C962DAB9F57FE0921435426AE75196009FAA1981BF86991203C8411F8980FDB",
+                        "amount": "19162164574"
+                      },
+                      {
+                        "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+                        "amount": "16309300"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "100",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 19,
+          "proposal": {
+            "title": "Claim LA Vote rewards",
+            "description": ".",
+            "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+            "start_height": 17050931,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1756377292885319985"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.67"
+                }
+              }
+            },
+            "total_power": "100",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra1tuuwm8yrj54qeg0c8xu00aha9ryatyhtczq8qq2q8tntuw0auzas9037wh",
+                    "msg": "eyJjbGFpbV9icmliZXMiOnt9fQ==",
+                    "funds": []
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "100",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 20,
+          "proposal": {
+            "title": "Provide USDC-WBTC.osmo liquidity",
+            "description": ".",
+            "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+            "start_height": 18646370,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1765724388197543337"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.67"
+                }
+              }
+            },
+            "total_power": "100",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra1reza8vds8zvqxvwlq6rtx26ny2vlklayhvmtez9nflc5zdgnq4xsspkcum",
+                    "msg": "eyJwcm92aWRlX2xpcXVpZGl0eSI6eyJhc3NldHMiOlt7ImluZm8iOnsibmF0aXZlX3Rva2VuIjp7ImRlbm9tIjoiaWJjLzJDOTYyREFCOUY1N0ZFMDkyMTQzNTQyNkFFNzUxOTYwMDlGQUExOTgxQkY4Njk5MTIwM0M4NDExRjg5ODBGREIifX0sImFtb3VudCI6IjUxOTk1MDY1Mzg2In0seyJpbmZvIjp7Im5hdGl2ZV90b2tlbiI6eyJkZW5vbSI6ImliYy9DRjU3QTgzQ0VENkNFQzdENzA2NjMxQjVEQzUzQUJDMjFCN0VEQTdERjc0OTA3MzJCNDM2MUU2RDVERDE5QzczIn19LCJhbW91bnQiOiI1ODk4NDcwMCJ9XSwic2xpcHBhZ2VfdG9sZXJhbmNlIjoiMC4wMSIsImF1dG9fc3Rha2UiOmZhbHNlfX0=",
+                    "funds": [
+                      {
+                        "denom": "ibc/2C962DAB9F57FE0921435426AE75196009FAA1981BF86991203C8411F8980FDB",
+                        "amount": "51995065386"
+                      },
+                      {
+                        "denom": "ibc/CF57A83CED6CEC7D706631B5DC53ABC21B7EDA7DF7490732B4361E6D5DD19C73",
+                        "amount": "58984700"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "75",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 21,
+          "proposal": {
+            "title": "Deposit 1M LUNA into arbLUNA",
+            "description": ".",
+            "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+            "start_height": 18690293,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1765985290655965575"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.67"
+                }
+              }
+            },
+            "total_power": "100",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra1r9gls56glvuc4jedsvc3uwh6vj95mqm9efc7hnweqxa2nlme5cyqxygy5m",
+                    "msg": "eyJkZXBvc2l0Ijp7ImFzc2V0Ijp7ImFtb3VudCI6IjEwMDAwMDAwMDAwMDAiLCJpbmZvIjp7Im5hdGl2ZV90b2tlbiI6eyJkZW5vbSI6InVsdW5hIn19fX19",
+                    "funds": [
+                      {
+                        "denom": "uluna",
+                        "amount": "1000000000000"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "75",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 22,
+          "proposal": {
+            "title": "Deposit 500k LUNA into Amplifier for ampLUNA-arbLUNA liquidity",
+            "description": "Required for arbLUNA listing in Creda",
+            "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+            "start_height": 18723954,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1766181969892295499"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.67"
+                }
+              }
+            },
+            "total_power": "100",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra10788fkzah89xrdm27zkj5yvhj9x3494lxawzm5qq3vvxcqz2yzaqyd3enk",
+                    "msg": "eyJib25kIjp7fX0=",
+                    "funds": [
+                      {
+                        "denom": "uluna",
+                        "amount": "500000000000"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "75",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 23,
+          "proposal": {
+            "title": "Supply 100k LUNA into Creda Market",
+            "description": ".",
+            "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+            "start_height": 18723994,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1766182205378003789"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.67"
+                }
+              }
+            },
+            "total_power": "100",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra1y6hfmr3lxxj6srduhlfz96x7sga2984pr757a0nrfuqxa9rqxapqcjv4zz",
+                    "msg": "eyJzdXBwbHkiOnsiY29sbGF0ZXJhbCI6ZmFsc2V9fQ==",
+                    "funds": [
+                      {
+                        "denom": "uluna",
+                        "amount": "100000000000"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "75",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 24,
+          "proposal": {
+            "title": "Deposit 200k LUNA into Creda",
+            "description": ".",
+            "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+            "start_height": 18761843,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1766402423069136961"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.67"
+                }
+              }
+            },
+            "total_power": "100",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra1y6hfmr3lxxj6srduhlfz96x7sga2984pr757a0nrfuqxa9rqxapqcjv4zz",
+                    "msg": "eyJzdXBwbHkiOnsiY29sbGF0ZXJhbCI6ZmFsc2V9fQ==",
+                    "funds": [
+                      {
+                        "denom": "uluna",
+                        "amount": "200000000000"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "75",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 25,
+          "proposal": {
+            "title": "Deposit 200k LUNA into Creda",
+            "description": ".",
+            "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+            "start_height": 18794718,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1766593326766300102"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.67"
+                }
+              }
+            },
+            "total_power": "100",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra1y6hfmr3lxxj6srduhlfz96x7sga2984pr757a0nrfuqxa9rqxapqcjv4zz",
+                    "msg": "eyJzdXBwbHkiOnsiY29sbGF0ZXJhbCI6ZmFsc2V9fQ==",
+                    "funds": [
+                      {
+                        "denom": "uluna",
+                        "amount": "200000000000"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "75",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 26,
+          "proposal": {
+            "title": "Provide ampLUNA-arbLUNA Liquidity",
+            "description": "ampLUNA: 1.9056\narbLUNA: 2.6923\n\t\narbLUNA/ampLUNA:\t1.412835852",
+            "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+            "start_height": 18868625,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1767021490575180460"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.67"
+                }
+              }
+            },
+            "total_power": "100",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct",
+                    "msg": "eyJpbmNyZWFzZV9hbGxvd2FuY2UiOnsiYW1vdW50IjoiMjY0MTY5MzYzMTYwIiwic3BlbmRlciI6InRlcnJhMTloNzh0amV5d2FyczZhZmZsc3VwNWVyOHFtN2tsNWQ4dWtlZG5uZnhjYzJ2d2h6eWYydnNzcHluankifX0=",
+                    "funds": []
+                  }
+                }
+              },
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra1se7rvuerys4kd2snt6vqswh9wugu49vhyzls8ymc02wl37g2p2ms5yz490",
+                    "msg": "eyJpbmNyZWFzZV9hbGxvd2FuY2UiOnsiYW1vdW50IjoiMTg2OTc4MjEyNzE0Iiwic3BlbmRlciI6InRlcnJhMTloNzh0amV5d2FyczZhZmZsc3VwNWVyOHFtN2tsNWQ4dWtlZG5uZnhjYzJ2d2h6eWYydnNzcHluankifX0=",
+                    "funds": []
+                  }
+                }
+              },
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra19h78tjeywars6afflsup5er8qm7kl5d8ukednnfxcc2vwhzyf2vsspynjy",
+                    "msg": "eyJwcm92aWRlX2xpcXVpZGl0eSI6eyJhc3NldHMiOlt7ImluZm8iOnsidG9rZW4iOnsiY29udHJhY3RfYWRkciI6InRlcnJhMWVjZ2F6eWQwd2FhajNnN2w5Y215NWd1bGh4a3BzMmdteHU5Z2hkdWN2dXlwanE2OG1xMnM1bHZzY3QifX0sImFtb3VudCI6IjI2NDE2OTM2MzE2MCJ9LHsiaW5mbyI6eyJ0b2tlbiI6eyJjb250cmFjdF9hZGRyIjoidGVycmExc2U3cnZ1ZXJ5czRrZDJzbnQ2dnFzd2g5d3VndTQ5dmh5emxzOHltYzAyd2wzN2cycDJtczV5ejQ5MCJ9fSwiYW1vdW50IjoiMTg2OTc4MjEyNzE0In1dLCJzbGlwcGFnZV90b2xlcmFuY2UiOiIwLjAxIiwiYXV0b19zdGFrZSI6ZmFsc2V9fQ==",
+                    "funds": []
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "75",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 27,
+          "proposal": {
+            "title": "Claim LUNA for additional Creda Deployment",
+            "description": ".",
+            "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+            "start_height": 19090060,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1768303470877024981"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.67"
+                }
+              }
+            },
+            "total_power": "100",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra16st8yfprkdl06kccktshd3p2vccq93xcn9mkhjl8s4jumyjtd4kqye0me5",
+                    "msg": "eyJjbGFpbSI6eyJpZCI6Nzh9fQ==",
+                    "funds": []
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "75",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 28,
+          "proposal": {
+            "title": "Supplying 500k LUNA to Creda",
+            "description": ".",
+            "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+            "start_height": 19118546,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1768468479367696114"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.67"
+                }
+              }
+            },
+            "total_power": "100",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra1y6hfmr3lxxj6srduhlfz96x7sga2984pr757a0nrfuqxa9rqxapqcjv4zz",
+                    "msg": "eyJzdXBwbHkiOnsiY29sbGF0ZXJhbCI6ZmFsc2V9fQ==",
+                    "funds": [
+                      {
+                        "denom": "uluna",
+                        "amount": "500000000000"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "75",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 29,
+          "proposal": {
+            "title": "Claim LUNA",
+            "description": ".",
+            "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+            "start_height": 19862427,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1772787864805248919"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.67"
+                }
+              }
+            },
+            "total_power": "100",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra16st8yfprkdl06kccktshd3p2vccq93xcn9mkhjl8s4jumyjtd4kqye0me5",
+                    "msg": "eyJjbGFpbSI6eyJpZCI6ODZ9fQ==",
+                    "funds": []
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "75",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 30,
+          "proposal": {
+            "title": "Supplying 500k LUNA to Creda",
+            "description": ".",
+            "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+            "start_height": 20119710,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1774290389740311406"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.67"
+                }
+              }
+            },
+            "total_power": "100",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra1y6hfmr3lxxj6srduhlfz96x7sga2984pr757a0nrfuqxa9rqxapqcjv4zz",
+                    "msg": "eyJzdXBwbHkiOnsiY29sbGF0ZXJhbCI6ZmFsc2V9fQ==",
+                    "funds": [
+                      {
+                        "denom": "uluna",
+                        "amount": "500000000000"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "rejected",
+            "votes": {
+              "yes": "50",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 31,
+          "proposal": {
+            "title": "[REDO] Supplying 500k LUNA to Creda",
+            "description": ".",
+            "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+            "start_height": 20438331,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1776127826774605184"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.67"
+                }
+              }
+            },
+            "total_power": "100",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra1y6hfmr3lxxj6srduhlfz96x7sga2984pr757a0nrfuqxa9rqxapqcjv4zz",
+                    "msg": "eyJzdXBwbHkiOnsiY29sbGF0ZXJhbCI6ZmFsc2V9fQ==",
+                    "funds": [
+                      {
+                        "denom": "uluna",
+                        "amount": "500000000000"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "75",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 32,
+          "proposal": {
+            "title": "Supplying 500k LUNA to Creda",
+            "description": ".",
+            "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+            "start_height": 20651519,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1777363121171152669"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.67"
+                }
+              }
+            },
+            "total_power": "100",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra1y6hfmr3lxxj6srduhlfz96x7sga2984pr757a0nrfuqxa9rqxapqcjv4zz",
+                    "msg": "eyJzdXBwbHkiOnsiY29sbGF0ZXJhbCI6ZmFsc2V9fQ==",
+                    "funds": [
+                      {
+                        "denom": "uluna",
+                        "amount": "500000000000"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "75",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 33,
+          "proposal": {
+            "title": "Withdraw wBTC.osmo liquidity",
+            "description": ".",
+            "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+            "start_height": 20900603,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1778803666157223013"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.67"
+                }
+              }
+            },
+            "total_power": "100",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra12n33revwgv7t83duq3enffwgcpyrj4jmkvvevd6z7nt7jdt9wdds8f5080",
+                    "msg": "eyJzZW5kIjp7ImFtb3VudCI6IjE3NTEyNTA0OSIsImNvbnRyYWN0IjoidGVycmExcmV6YTh2ZHM4enZxeHZ3bHE2cnR4MjZueTJ2bGtsYXlodm10ZXo5bmZsYzV6ZGducTR4c3Nwa2N1bSIsIm1zZyI6ImV5SjNhWFJvWkhKaGQxOXNhWEYxYVdScGRIa2lPbnQ5ZlE9PSJ9fQ==",
+                    "funds": []
+                  }
+                }
+              }
+            ],
+            "status": "rejected",
+            "votes": {
+              "yes": "50",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 34,
+          "proposal": {
+            "title": "[REDO] Withdraw wBTC.osmo liquidity",
+            "description": ".",
+            "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+            "start_height": 21039409,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1779607877138696848"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.67"
+                }
+              }
+            },
+            "total_power": "100",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra12n33revwgv7t83duq3enffwgcpyrj4jmkvvevd6z7nt7jdt9wdds8f5080",
+                    "msg": "eyJzZW5kIjp7ImFtb3VudCI6IjE3NTEyNTA0OSIsImNvbnRyYWN0IjoidGVycmExcmV6YTh2ZHM4enZxeHZ3bHE2cnR4MjZueTJ2bGtsYXlodm10ZXo5bmZsYzV6ZGducTR4c3Nwa2N1bSIsIm1zZyI6ImV5SjNhWFJvWkhKaGQxOXNhWEYxYVdScGRIa2lPbnQ5ZlE9PSJ9fQ==",
+                    "funds": []
+                  }
+                }
+              }
+            ],
+            "status": "rejected",
+            "votes": {
+              "yes": "50",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 35,
+          "proposal": {
+            "title": "Claim PAXG + wBTC.atom",
+            "description": "",
+            "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+            "start_height": 21039421,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1779607948576767331"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.67"
+                }
+              }
+            },
+            "total_power": "100",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra16st8yfprkdl06kccktshd3p2vccq93xcn9mkhjl8s4jumyjtd4kqye0me5",
+                    "msg": "eyJjbGFpbSI6eyJpZCI6OTV9fQ==",
+                    "funds": []
+                  }
+                }
+              },
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra16st8yfprkdl06kccktshd3p2vccq93xcn9mkhjl8s4jumyjtd4kqye0me5",
+                    "msg": "eyJjbGFpbSI6eyJpZCI6OTZ9fQ==",
+                    "funds": []
+                  }
+                }
+              }
+            ],
+            "status": "rejected",
+            "votes": {
+              "yes": "50",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 36,
+          "proposal": {
+            "title": "REDO Claim PAXG + wBTC.atom",
+            "description": "",
+            "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+            "start_height": 21312173,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1781187198405252382"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.67"
+                }
+              }
+            },
+            "total_power": "100",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra16st8yfprkdl06kccktshd3p2vccq93xcn9mkhjl8s4jumyjtd4kqye0me5",
+                    "msg": "eyJjbGFpbSI6eyJpZCI6OTV9fQ==",
+                    "funds": []
+                  }
+                }
+              },
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra16st8yfprkdl06kccktshd3p2vccq93xcn9mkhjl8s4jumyjtd4kqye0me5",
+                    "msg": "eyJjbGFpbSI6eyJpZCI6OTZ9fQ==",
+                    "funds": []
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "75",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 37,
+          "proposal": {
+            "title": "[REDO2] Withdraw wBTC.osmo liquidity",
+            "description": ".",
+            "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+            "start_height": 21312179,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1781187231397427932"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.67"
+                }
+              }
+            },
+            "total_power": "100",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra12n33revwgv7t83duq3enffwgcpyrj4jmkvvevd6z7nt7jdt9wdds8f5080",
+                    "msg": "eyJzZW5kIjp7ImFtb3VudCI6IjE3NTEyNTA0OSIsImNvbnRyYWN0IjoidGVycmExcmV6YTh2ZHM4enZxeHZ3bHE2cnR4MjZueTJ2bGtsYXlodm10ZXo5bmZsYzV6ZGducTR4c3Nwa2N1bSIsIm1zZyI6ImV5SjNhWFJvWkhKaGQxOXNhWEYxYVdScGRIa2lPbnQ5ZlE9PSJ9fQ==",
+                    "funds": []
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "75",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 38,
+          "proposal": {
+            "title": "Transfer wBTC.osmo to PD Ops",
+            "description": "",
+            "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+            "start_height": 21354021,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1781429842954024469"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.67"
+                }
+              }
+            },
+            "total_power": "100",
+            "msgs": [
+              {
+                "bank": {
+                  "send": {
+                    "to_address": "terra1d4pvkg4skggnzcd6twx8qt6vsfaf0auw4dr9v9",
+                    "amount": [
+                      {
+                        "denom": "ibc/CF57A83CED6CEC7D706631B5DC53ABC21B7EDA7DF7490732B4361E6D5DD19C73",
+                        "amount": "70839298"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "75",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 39,
+          "proposal": {
+            "title": "Add Liquidity",
+            "description": "- Adds liquidity to WBTC-USDC\n- Adds liqudity to WBTC-PAXG",
+            "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+            "start_height": 21363710,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1781486000168254986"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.67"
+                }
+              }
+            },
+            "total_power": "100",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra10ajq9xv7q00e33ysym68j8y09yj6dd5s0k0v7qfwj8dypcs9mk9qunm0nn",
+                    "msg": "eyJwcm92aWRlX2xpcXVpZGl0eSI6eyJhc3NldHMiOlt7ImluZm8iOnsibmF0aXZlX3Rva2VuIjp7ImRlbm9tIjoiaWJjLzJDOTYyREFCOUY1N0ZFMDkyMTQzNTQyNkFFNzUxOTYwMDlGQUExOTgxQkY4Njk5MTIwM0M4NDExRjg5ODBGREIifX0sImFtb3VudCI6IjUxMTEwMTA5Mzg4In0seyJpbmZvIjp7Im5hdGl2ZV90b2tlbiI6eyJkZW5vbSI6ImliYy84ODM4NkFDNDgxNTJENDhCMzRCMDgyNjQ4REY4MzZGOTc1NTA2RjBCNTdEQkJGQzEwQTU0MjEzQjFCRjQ4NENCIn19LCJhbW91bnQiOiI3MDM1NTM4MyJ9XSwic2xpcHBhZ2VfdG9sZXJhbmNlIjoiMC4wMiIsImF1dG9fc3Rha2UiOmZhbHNlfX0=",
+                    "funds": [
+                      {
+                        "denom": "ibc/2C962DAB9F57FE0921435426AE75196009FAA1981BF86991203C8411F8980FDB",
+                        "amount": "51110109388"
+                      },
+                      {
+                        "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+                        "amount": "70355383"
+                      }
+                    ]
+                  }
+                }
+              },
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra1g55qjcptzqgdyqfgzu5mj8x82955rvlxy4c37z5t6ldgz7cz033q0xr2lx",
+                    "msg": "eyJwcm92aWRlX2xpcXVpZGl0eSI6eyJhc3NldHMiOlt7ImluZm8iOnsibmF0aXZlX3Rva2VuIjp7ImRlbm9tIjoiaWJjLzBFRjU2MzA1NzZDNjY5NjhFRjA3ODc4NjhDRjA5RkQ4NjZGQUQxMzFCQzE0OEQyNEExNDgzNThBODVGMEVCNjIifX0sImFtb3VudCI6Ijk5OTk5OTkwMDAwMDAwMDAwMDAifSx7ImluZm8iOnsibmF0aXZlX3Rva2VuIjp7ImRlbm9tIjoiaWJjLzg4Mzg2QUM0ODE1MkQ0OEIzNEIwODI2NDhERjgzNkY5NzU1MDZGMEI1N0RCQkZDMTBBNTQyMTNCMUJGNDg0Q0IifX0sImFtb3VudCI6IjYwMjAyNTI0In1dLCJzbGlwcGFnZV90b2xlcmFuY2UiOiIwLjAyIiwiYXV0b19zdGFrZSI6ZmFsc2V9fQ==",
+                    "funds": [
+                      {
+                        "denom": "ibc/0EF5630576C66968EF0787868CF09FD866FAD131BC148D24A148358A85F0EB62",
+                        "amount": "9999999000000000000"
+                      },
+                      {
+                        "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+                        "amount": "60202524"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "75",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 40,
+          "proposal": {
+            "title": "Claim LUNA",
+            "description": "",
+            "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+            "start_height": 22055186,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1785502634721849761"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.67"
+                }
+              }
+            },
+            "total_power": "100",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra16st8yfprkdl06kccktshd3p2vccq93xcn9mkhjl8s4jumyjtd4kqye0me5",
+                    "msg": "eyJjbGFpbSI6eyJpZCI6MTAzfX0=",
+                    "funds": []
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "75",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 41,
+          "proposal": {
+            "title": "Copy of Supplying 400k LUNA to Creda",
+            "description": ".",
+            "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+            "start_height": 22092206,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1785720226072352999"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.67"
+                }
+              }
+            },
+            "total_power": "100",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra1y6hfmr3lxxj6srduhlfz96x7sga2984pr757a0nrfuqxa9rqxapqcjv4zz",
+                    "msg": "eyJzdXBwbHkiOnsiY29sbGF0ZXJhbCI6ZmFsc2V9fQ==",
+                    "funds": [
+                      {
+                        "denom": "uluna",
+                        "amount": "400000000000"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "75",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 42,
+          "proposal": {
+            "title": "Transfer 100k LUNA to PD Ops",
+            "description": "Deployment as Concentrated Liquidity (0-0.3) on Osmosis",
+            "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+            "start_height": 22092235,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1785720390204359284"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.67"
+                }
+              }
+            },
+            "total_power": "100",
+            "msgs": [
+              {
+                "bank": {
+                  "send": {
+                    "to_address": "terra1d4pvkg4skggnzcd6twx8qt6vsfaf0auw4dr9v9",
+                    "amount": [
+                      {
+                        "denom": "uluna",
+                        "amount": "100000000000"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "75",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 43,
+          "proposal": {
+            "title": "Supplying 400k LUNA to Creda",
+            "description": ".",
+            "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+            "start_height": 22324968,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1787061441138161772"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.67"
+                }
+              }
+            },
+            "total_power": "100",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra1y6hfmr3lxxj6srduhlfz96x7sga2984pr757a0nrfuqxa9rqxapqcjv4zz",
+                    "msg": "eyJzdXBwbHkiOnsiY29sbGF0ZXJhbCI6ZmFsc2V9fQ==",
+                    "funds": [
+                      {
+                        "denom": "uluna",
+                        "amount": "400000000000"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "75",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 44,
+          "proposal": {
+            "title": "Claim USDC for Transmuter seeding",
+            "description": "",
+            "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+            "start_height": 22844050,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1790044711248396382"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.67"
+                }
+              }
+            },
+            "total_power": "100",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra16st8yfprkdl06kccktshd3p2vccq93xcn9mkhjl8s4jumyjtd4kqye0me5",
+                    "msg": "eyJjbGFpbSI6eyJpZCI6MTEwfX0=",
+                    "funds": []
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "75",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 45,
+          "proposal": {
+            "title": "[Test] Deposit 100 USDC.n into Transmuter",
+            "description": "",
+            "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+            "start_height": 22860072,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1790137246642232267"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.67"
+                }
+              }
+            },
+            "total_power": "100",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra1p3sea2vjewtr9ap4hv7nc75k5jc852ftf0w5u06wsk420y5urc9s9xtxdj",
+                    "msg": "eyJwcm92aWRlX2xpcXVpZGl0eSI6eyJhc3NldHMiOlt7ImluZm8iOnsibmF0aXZlX3Rva2VuIjp7ImRlbm9tIjoiaWJjLzJDOTYyREFCOUY1N0ZFMDkyMTQzNTQyNkFFNzUxOTYwMDlGQUExOTgxQkY4Njk5MTIwM0M4NDExRjg5ODBGREIifX0sImFtb3VudCI6IjEwMDAwMDAwMCJ9XSwic2xpcHBhZ2VfdG9sZXJhbmNlIjoiMC4wMSJ9fQ==",
+                    "funds": [
+                      {
+                        "denom": "ibc/2C962DAB9F57FE0921435426AE75196009FAA1981BF86991203C8411F8980FDB",
+                        "amount": "100000000"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "75",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 46,
+          "proposal": {
+            "title": "Provide remaining $ 99900 to transmuter",
+            "description": "",
+            "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+            "start_height": 22860284,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1790138473873392849"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.67"
+                }
+              }
+            },
+            "total_power": "100",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra1p3sea2vjewtr9ap4hv7nc75k5jc852ftf0w5u06wsk420y5urc9s9xtxdj",
+                    "msg": "eyJwcm92aWRlX2xpcXVpZGl0eSI6eyJhc3NldHMiOlt7ImluZm8iOnsibmF0aXZlX3Rva2VuIjp7ImRlbm9tIjoiaWJjLzJDOTYyREFCOUY1N0ZFMDkyMTQzNTQyNkFFNzUxOTYwMDlGQUExOTgxQkY4Njk5MTIwM0M4NDExRjg5ODBGREIifX0sImFtb3VudCI6Ijk5OTAwMDAwMDAwIn1dLCJzbGlwcGFnZV90b2xlcmFuY2UiOiIwLjAxIn19",
+                    "funds": [
+                      {
+                        "denom": "ibc/2C962DAB9F57FE0921435426AE75196009FAA1981BF86991203C8411F8980FDB",
+                        "amount": "99900000000"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "75",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 47,
+          "proposal": {
+            "title": "Withdraw USDC.n - wBTC liquidity to migrate to USDC.inj - wBTC",
+            "description": "",
+            "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+            "start_height": 23144748,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1791786590061644192"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.67"
+                }
+              }
+            },
+            "total_power": "100",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra1thdhgul6w7m5g7ucladc5q928macdjewad82y6632f2xxhf4agks4a888g",
+                    "msg": "eyJzZW5kIjp7ImNvbnRyYWN0IjoidGVycmExMGFqcTl4djdxMDBlMzN5c3ltNjhqOHkwOXlqNmRkNXMwazB2N3Fmd2o4ZHlwY3M5bWs5cXVubTBubiIsImFtb3VudCI6IjU2NjIxODE0OCIsIm1zZyI6ImV5SjNhWFJvWkhKaGQxOXNhWEYxYVdScGRIa2lPbnQ5ZlE9PSJ9fQ==",
+                    "funds": []
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "75",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 48,
+          "proposal": {
+            "title": "Migrate 90000 USDC.n",
+            "description": "",
+            "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+            "start_height": 23145247,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1791789463457286786"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.67"
+                }
+              }
+            },
+            "total_power": "100",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra1p3sea2vjewtr9ap4hv7nc75k5jc852ftf0w5u06wsk420y5urc9s9xtxdj",
+                    "msg": "eyJzd2FwIjp7Im9mZmVyX2Fzc2V0Ijp7ImluZm8iOnsibmF0aXZlX3Rva2VuIjp7ImRlbm9tIjoiaWJjLzJDOTYyREFCOUY1N0ZFMDkyMTQzNTQyNkFFNzUxOTYwMDlGQUExOTgxQkY4Njk5MTIwM0M4NDExRjg5ODBGREIifX0sImFtb3VudCI6IjkwMDAwMDAwMDAwIn0sImFza19hc3NldF9pbmZvIjp7Im5hdGl2ZV90b2tlbiI6eyJkZW5vbSI6ImliYy9FODQ4MUFEODM4QzMxRDRGQzEyQTUwNEIxMEY5QjRFMkY4MzBGODgxOEQyNzM1QzJGRkM3MDc1NzlCNUZBNjBCIn19LCJiZWxpZWZfcHJpY2UiOiIxIiwibWF4X3NwcmVhZCI6IjAifX0=",
+                    "funds": [
+                      {
+                        "denom": "ibc/2C962DAB9F57FE0921435426AE75196009FAA1981BF86991203C8411F8980FDB",
+                        "amount": "90000000000"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "75",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 49,
+          "proposal": {
+            "title": "[2] Migrate 77,895.672245 USDC.n",
+            "description": "",
+            "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+            "start_height": 23145262,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1791789549424752496"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.67"
+                }
+              }
+            },
+            "total_power": "100",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra1p3sea2vjewtr9ap4hv7nc75k5jc852ftf0w5u06wsk420y5urc9s9xtxdj",
+                    "msg": "eyJzd2FwIjp7Im9mZmVyX2Fzc2V0Ijp7ImluZm8iOnsibmF0aXZlX3Rva2VuIjp7ImRlbm9tIjoiaWJjLzJDOTYyREFCOUY1N0ZFMDkyMTQzNTQyNkFFNzUxOTYwMDlGQUExOTgxQkY4Njk5MTIwM0M4NDExRjg5ODBGREIifX0sImFtb3VudCI6Ijc3ODk1NjcyMjQ1In0sImFza19hc3NldF9pbmZvIjp7Im5hdGl2ZV90b2tlbiI6eyJkZW5vbSI6ImliYy9FODQ4MUFEODM4QzMxRDRGQzEyQTUwNEIxMEY5QjRFMkY4MzBGODgxOEQyNzM1QzJGRkM3MDc1NzlCNUZBNjBCIn19LCJiZWxpZWZfcHJpY2UiOiIxIiwibWF4X3NwcmVhZCI6IjAifX0=",
+                    "funds": [
+                      {
+                        "denom": "ibc/2C962DAB9F57FE0921435426AE75196009FAA1981BF86991203C8411F8980FDB",
+                        "amount": "77895672245"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "75",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 50,
+          "proposal": {
+            "title": "Provide wBTC - USDC.inj Liquidity",
+            "description": "",
+            "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+            "start_height": 23279370,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1792567759244641774"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.67"
+                }
+              }
+            },
+            "total_power": "100",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra18kh9wmswjdspz2wrgax9f4m3j5695nk25c7lack3f42d275gkwzsf45tk4",
+                    "msg": "eyJwcm92aWRlX2xpcXVpZGl0eSI6eyJhc3NldHMiOlt7ImluZm8iOnsibmF0aXZlX3Rva2VuIjp7ImRlbm9tIjoiaWJjLzg4Mzg2QUM0ODE1MkQ0OEIzNEIwODI2NDhERjgzNkY5NzU1MDZGMEI1N0RCQkZDMTBBNTQyMTNCMUJGNDg0Q0IifX0sImFtb3VudCI6IjIwMTUwODg2OSJ9LHsiaW5mbyI6eyJuYXRpdmVfdG9rZW4iOnsiZGVub20iOiJpYmMvRTg0ODFBRDgzOEMzMUQ0RkMxMkE1MDRCMTBGOUI0RTJGODMwRjg4MThEMjczNUMyRkZDNzA3NTc5QjVGQTYwQiJ9fSwiYW1vdW50IjoiMTY3ODk1NjcyMjQ1In1dLCJzbGlwcGFnZV90b2xlcmFuY2UiOiIwLjAyIiwiYXV0b19zdGFrZSI6ZmFsc2V9fQ==",
+                    "funds": [
+                      {
+                        "denom": "ibc/88386AC48152D48B34B082648DF836F975506F0B57DBBFC10A54213B1BF484CB",
+                        "amount": "201508869"
+                      },
+                      {
+                        "denom": "ibc/E8481AD838C31D4FC12A504B10F9B4E2F830F8818D2735C2FFC707579B5FA60B",
+                        "amount": "167895672245"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "75",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        }
+      ]
+    }
+  ]
+}

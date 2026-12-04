@@ -1,0 +1,146 @@
+{
+  "dao_name": "subdao_legal_contingency_fund_fqr650",
+  "dao_core": "terra1fnyxf85yd7z5wvwa2fxxspynh40ex9ajlgjr4dg7s9f6rhjma0uqfqr650",
+  "modules": [
+    {
+      "prefix": "B",
+      "proposal_module": "terra13c4jappcc4yz6tx44589stazrhdwy02vvaguctxy8n98tjpc2tfqcdqza2",
+      "status": "enabled",
+      "proposal_count": 0,
+      "proposals": []
+    },
+    {
+      "prefix": "A",
+      "proposal_module": "terra1jg8tqy2jwrgt4tfwwxwcmf6t58njw8utff88jh87ndj3uj7g2klqlkjqh6",
+      "status": "enabled",
+      "proposal_count": 3,
+      "proposals": [
+        {
+          "id": 1,
+          "proposal": {
+            "title": "Claim Contingency Fund",
+            "description": ".",
+            "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+            "start_height": 13447995,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1735117541740562012"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.75"
+                }
+              }
+            },
+            "total_power": "4",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra16st8yfprkdl06kccktshd3p2vccq93xcn9mkhjl8s4jumyjtd4kqye0me5",
+                    "msg": "eyJjbGFpbSI6eyJpZCI6MTZ9fQ==",
+                    "funds": []
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "3",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 2,
+          "proposal": {
+            "title": "[legal contingency] Replace member wallet",
+            "description": ".",
+            "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+            "start_height": 14903686,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1743714555982810669"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.75"
+                }
+              }
+            },
+            "total_power": "4",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra1dktjlfwtgmcqtselamgh6s7vg0ek6araxl5ftk5nj5y4zrxafkdsxz7nws",
+                    "msg": "eyJ1cGRhdGVfbWVtYmVycyI6eyJhZGQiOlt7ImFkZHIiOiJ0ZXJyYTF2djl6YXlndDdjc2M0d251ZndrNHNucTJqbGUyc2RoNzN2bWw3MyIsIndlaWdodCI6MX1dLCJyZW1vdmUiOlsidGVycmExNXZ3bWdhYzl0bGNna3Jram40cnEzcjBtZDAwM3Vmc3FwNjR2YXciXX19",
+                    "funds": []
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "3",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 3,
+          "proposal": {
+            "title": "Convert USDC.n to USDC.inj",
+            "description": "",
+            "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+            "start_height": 23351361,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1792983360810761890"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.75"
+                }
+              }
+            },
+            "total_power": "4",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra1p3sea2vjewtr9ap4hv7nc75k5jc852ftf0w5u06wsk420y5urc9s9xtxdj",
+                    "msg": "eyJzd2FwIjp7Im9mZmVyX2Fzc2V0Ijp7ImluZm8iOnsibmF0aXZlX3Rva2VuIjp7ImRlbm9tIjoiaWJjLzJDOTYyREFCOUY1N0ZFMDkyMTQzNTQyNkFFNzUxOTYwMDlGQUExOTgxQkY4Njk5MTIwM0M4NDExRjg5ODBGREIifX0sImFtb3VudCI6IjcwMDAwMDAwMDAwIn0sImFza19hc3NldF9pbmZvIjp7Im5hdGl2ZV90b2tlbiI6eyJkZW5vbSI6ImliYy9FODQ4MUFEODM4QzMxRDRGQzEyQTUwNEIxMEY5QjRFMkY4MzBGODgxOEQyNzM1QzJGRkM3MDc1NzlCNUZBNjBCIn19LCJiZWxpZWZfcHJpY2UiOiIxIiwibWF4X3NwcmVhZCI6IjAifX0=",
+                    "funds": [
+                      {
+                        "denom": "ibc/2C962DAB9F57FE0921435426AE75196009FAA1981BF86991203C8411F8980FDB",
+                        "amount": "70000000000"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "3",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        }
+      ]
+    }
+  ]
+}

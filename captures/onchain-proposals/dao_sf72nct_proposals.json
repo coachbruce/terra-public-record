@@ -1,0 +1,64 @@
+{
+  "dao_name": "dao_sf72nct",
+  "dao_core": "terra1ta0c59hrnwkskepp0ysz05dj0k5et8mtnlmvkts8mhe2e6da2u9sf72nct",
+  "modules": [
+    {
+      "prefix": "A",
+      "proposal_module": "terra1zym8x3v8dnpltzwnth03lh4zcawj2yc7e3yqkp5t27ss66ky846saw86k9",
+      "status": "enabled",
+      "proposal_count": 1,
+      "proposals": [
+        {
+          "id": 1,
+          "proposal": {
+            "title": "Test Multi Sig - Refund 1 LUNA",
+            "description": "",
+            "proposer": "terra1vm5azhvaxeanc7auxh02y8jmxrk8tj93f6aywp",
+            "start_height": 23979860,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1796614213781370374"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.8"
+                }
+              }
+            },
+            "total_power": "100",
+            "msgs": [
+              {
+                "bank": {
+                  "send": {
+                    "to_address": "terra1vm5azhvaxeanc7auxh02y8jmxrk8tj93f6aywp",
+                    "amount": [
+                      {
+                        "denom": "uluna",
+                        "amount": "1000000"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "open",
+            "votes": {
+              "yes": "70",
+              "no": "0",
+              "abstain": "0"
+            },
+            "individual_votes": {
+              "yes": "70",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null,
+            "delegation_module": null
+          }
+        }
+      ]
+    }
+  ]
+}

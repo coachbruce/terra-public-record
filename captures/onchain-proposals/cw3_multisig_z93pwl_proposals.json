@@ -1,0 +1,36 @@
+{
+  "contract": "terra1cddmq5gaej45j8dh87c8sksrw3acdj6jsdzdyf2gz6jsjwr6r8uqz93pwl",
+  "proposal_count": 1,
+  "proposals": [
+    {
+      "id": 1,
+      "title": "Refund 1 LUNA",
+      "description": "",
+      "msgs": [
+        {
+          "bank": {
+            "send": {
+              "to_address": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+              "amount": [
+                {
+                  "denom": "uluna",
+                  "amount": "1000000"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "status": "executed",
+      "expires": {
+        "at_time": "1722839529119060149"
+      },
+      "threshold": {
+        "absolute_percentage": {
+          "percentage": "0.75",
+          "total_weight": 100
+        }
+      }
+    }
+  ]
+}

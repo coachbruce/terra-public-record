@@ -1,0 +1,263 @@
+{
+  "dao_name": "subdao_delegation_program_2r6ndt",
+  "dao_core": "terra1zfd09ncxfusp0eh3wg3w8kvyaserf8gng8tzq42mv778elgqxzqq2r6ndt",
+  "modules": [
+    {
+      "prefix": "A",
+      "proposal_module": "terra1thdyuaz4q53x7d5ry5pjk97ueeqxmfuffjtfr4jeep2v5kckvglssh0hlx",
+      "status": "enabled",
+      "proposal_count": 5,
+      "proposals": [
+        {
+          "id": 1,
+          "proposal": {
+            "title": "Make it a Sub Dao",
+            "description": ".",
+            "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+            "start_height": 17050651,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1756375645074272756"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.67"
+                }
+              }
+            },
+            "total_power": "100",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra1zfd09ncxfusp0eh3wg3w8kvyaserf8gng8tzq42mv778elgqxzqq2r6ndt",
+                    "msg": "eyJub21pbmF0ZV9hZG1pbiI6eyJhZG1pbiI6InRlcnJhMWs4dWc2ZGt6bnRjemZ6bjc2d3NoMjR0ZGpteDk0NHlqNm1rMDYzd3VtN24yMGN3ZDdseHE0bHBwamcifX0=",
+                    "funds": []
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "75",
+              "no": "0",
+              "abstain": "0"
+            },
+            "individual_votes": {
+              "yes": "75",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null,
+            "delegation_module": null
+          }
+        },
+        {
+          "id": 2,
+          "proposal": {
+            "title": "Claim for Delegation",
+            "description": ".",
+            "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+            "start_height": 17445576,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1758693813547377472"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.67"
+                }
+              }
+            },
+            "total_power": "100",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra16st8yfprkdl06kccktshd3p2vccq93xcn9mkhjl8s4jumyjtd4kqye0me5",
+                    "msg": "eyJjbGFpbSI6eyJpZCI6NjF9fQ==",
+                    "funds": []
+                  }
+                }
+              }
+            ],
+            "status": "rejected",
+            "votes": {
+              "yes": "50",
+              "no": "0",
+              "abstain": "0"
+            },
+            "individual_votes": {
+              "yes": "50",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null,
+            "delegation_module": null
+          }
+        },
+        {
+          "id": 3,
+          "proposal": {
+            "title": "Claim for Delegation",
+            "description": ".",
+            "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+            "start_height": 17567635,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1759409821188170725"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.67"
+                }
+              }
+            },
+            "total_power": "100",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "terra16st8yfprkdl06kccktshd3p2vccq93xcn9mkhjl8s4jumyjtd4kqye0me5",
+                    "msg": "eyJjbGFpbSI6eyJpZCI6NjF9fQ==",
+                    "funds": []
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "75",
+              "no": "0",
+              "abstain": "0"
+            },
+            "individual_votes": {
+              "yes": "75",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null,
+            "delegation_module": null
+          }
+        },
+        {
+          "id": 4,
+          "proposal": {
+            "title": "Stake 2M LUNA",
+            "description": ".",
+            "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+            "start_height": 17786449,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1760693467571553753"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.67"
+                }
+              }
+            },
+            "total_power": "100",
+            "msgs": [
+              {
+                "stargate": {
+                  "type_url": "/cosmos.staking.v1beta1.MsgDelegate",
+                  "value": "CkB0ZXJyYTF6ZmQwOW5jeGZ1c3AwZWgzd2czdzhrdnlhc2VyZjhnbmc4dHpxNDJtdjc3OGVsZ3F4enFxMnI2bmR0EjN0ZXJyYXZhbG9wZXIxdm01YXpodmF4ZWFuYzdhdXhoMDJ5OGpteHJrOHRqOTNmNDNlN2oaFQoFdWx1bmESDDUwMDAwMDAwMDAwMA=="
+                }
+              },
+              {
+                "stargate": {
+                  "type_url": "/cosmos.staking.v1beta1.MsgDelegate",
+                  "value": "CkB0ZXJyYTF6ZmQwOW5jeGZ1c3AwZWgzd2czdzhrdnlhc2VyZjhnbmc4dHpxNDJtdjc3OGVsZ3F4enFxMnI2bmR0EjN0ZXJyYXZhbG9wZXIxbGVsaHhkenduOWRkZWN2NnN2MGtjeGo1dGd1dXJ4bnpjZnM1d2YaFQoFdWx1bmESDDUwMDAwMDAwMDAwMA=="
+                }
+              },
+              {
+                "stargate": {
+                  "type_url": "/cosmos.staking.v1beta1.MsgDelegate",
+                  "value": "CkB0ZXJyYTF6ZmQwOW5jeGZ1c3AwZWgzd2czdzhrdnlhc2VyZjhnbmc4dHpxNDJtdjc3OGVsZ3F4enFxMnI2bmR0EjN0ZXJyYXZhbG9wZXIxMGMwNHlzejl1em54Mm1rZW51azNqM2VzamN6eXFoMGo3ODNuenQaFQoFdWx1bmESDDUwMDAwMDAwMDAwMA=="
+                }
+              },
+              {
+                "stargate": {
+                  "type_url": "/cosmos.staking.v1beta1.MsgDelegate",
+                  "value": "CkB0ZXJyYTF6ZmQwOW5jeGZ1c3AwZWgzd2czdzhrdnlhc2VyZjhnbmc4dHpxNDJtdjc3OGVsZ3F4enFxMnI2bmR0EjN0ZXJyYXZhbG9wZXIxaHRleTRnY2RjYXNzMjl2bjRkd2pjdXE1OG1ydnY4cmE1cGp6NGsaFQoFdWx1bmESDDUwMDAwMDAwMDAwMA=="
+                }
+              }
+            ],
+            "status": "rejected",
+            "votes": {
+              "yes": "25",
+              "no": "0",
+              "abstain": "0"
+            },
+            "individual_votes": {
+              "yes": "25",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null,
+            "delegation_module": null
+          }
+        },
+        {
+          "id": 5,
+          "proposal": {
+            "title": "Transfer to Liquidity Alliance Multi-Sig for Liquidity Deployment",
+            "description": ".",
+            "proposer": "terra1gaxzcygjyz7gq8gq9tjy02qq38kcf84um9wy0a",
+            "start_height": 18689109,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1765978378904243355"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.67"
+                }
+              }
+            },
+            "total_power": "100",
+            "msgs": [
+              {
+                "bank": {
+                  "send": {
+                    "to_address": "terra1l0ny38guhwrzczesgvk2zwj7xcen63jzmpusjv9hemvua9vptcyqwqy7pl",
+                    "amount": [
+                      {
+                        "denom": "uluna",
+                        "amount": "2000000000000"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "75",
+              "no": "0",
+              "abstain": "0"
+            },
+            "individual_votes": {
+              "yes": "75",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null,
+            "delegation_module": null
+          }
+        }
+      ]
+    }
+  ]
+}

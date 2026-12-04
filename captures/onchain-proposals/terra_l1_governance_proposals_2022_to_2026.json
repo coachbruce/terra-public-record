@@ -1,0 +1,1095 @@
+[
+  {
+    "id": 3460,
+    "title": "ERIS Protocol Grant Proposal",
+    "status": "PROPOSAL_STATUS_REJECTED",
+    "proposer": "",
+    "submit_time": "2022-11-30T16:40:17.561208497Z",
+    "voting_start_time": "2022-11-30T16:40:17.561208497Z",
+    "voting_end_time": "2022-12-07T16:40:17.561208497Z",
+    "final_tally_result": {
+      "yes_count": "140724864414964",
+      "abstain_count": "29498377036071",
+      "no_count": "167613343563142",
+      "no_with_veto_count": "4950783205358"
+    },
+    "summary": "",
+    "metadata": "",
+    "messages": [
+      {
+        "@type": "/cosmos.gov.v1.MsgExecLegacyContent",
+        "content": {
+          "@type": "/cosmos.distribution.v1beta1.CommunityPoolSpendProposal",
+          "title": "ERIS Protocol Grant Proposal",
+          "description": "ERIS is a liquid staking and slow burn arbitrage protocol. We will provide the Terra community with a product suite for a stable LSD economy, a fair delegation and governance framework and a Liquid Staking Derivative Liquidity Hub on Terra.\n\nOver the last six months we have built: Amplifier, Amp Extractor, Amp Compounder, Manual Arb\n\nWe would like to continue building and shipping with our focus on the Terra economy and are requesting 450,000 LUNA (@ $1.60 = $720,000) for finishing the product portfolio around our LSD. The requested 450,000 LUNA are ~0.15 % of the community pool and will be taken from the 100,000,000 LUNA earmarked for developers.\n\nThe $720,000 will be used as follows: \n- $100,000 for audits\n- $50,000 for marketing\n- $12,000 for infrastructure\n- $558,000 for past expenses and salaries for the last 6 months as well as the next 6-12.\n\nThe funds will be payed out to a 4-out-of-5 community multi-signature wallet and be distributed milestone based.\n- Milestone 0: With passing of the proposal (225,000 LUNA)\n- Milestone 1: Launch of Amp Governance (90,000 LUNA)\n- Milestone 2: Launch of Arb Repeater (90,000 LUNA)\n- Milestone 3: Reach $10,000,000 USD TVL over all products (45,000 LUNA)\n\nMore info about what we will be building can be found in the agora discussion: https://agora.terra.money/discussion/7788-eris-protocol-grant-proposal",
+          "recipient": "terra18997xdg3mkrw5kl7jddpje687ude4j6y0cz4e3q6kfsl7037lk8qpcvavn",
+          "amount": [
+            {
+              "denom": "uluna",
+              "amount": "450000000000"
+            }
+          ]
+        },
+        "authority": "terra10d07y265gmmuvt4z0w9aw880jnsr700juxf95n"
+      }
+    ]
+  },
+  {
+    "id": 3796,
+    "title": "ERIS Protocol Revised Grant Proposal",
+    "status": "PROPOSAL_STATUS_PASSED",
+    "proposer": "",
+    "submit_time": "2023-01-13T09:01:21.129060153Z",
+    "voting_start_time": "2023-01-13T09:01:21.129060153Z",
+    "voting_end_time": "2023-01-20T09:01:21.129060153Z",
+    "final_tally_result": {
+      "yes_count": "190229239230640",
+      "abstain_count": "41844767918077",
+      "no_count": "69661108163091",
+      "no_with_veto_count": "50923046059"
+    },
+    "summary": "",
+    "metadata": "",
+    "messages": [
+      {
+        "@type": "/cosmos.gov.v1.MsgExecLegacyContent",
+        "content": {
+          "@type": "/cosmos.distribution.v1beta1.CommunityPoolSpendProposal",
+          "title": "ERIS Protocol Revised Grant Proposal",
+          "description": "ERIS is a liquid staking and slow burn arbitrage protocol. We will provide the Terra community with a product suite for a stable LSD economy, a fair delegation and governance framework and a Liquid Staking Derivative Liquidity Hub on Terra.\n\nOver the last six months we have built: Amplifier, Amp Extractor, Amp Compounder, Manual Arb\n\nWe would like to continue building and shipping with our focus on Terra and are requesting 312,500 LUNA (@ $1.60 = $500,000) for finishing the product portfolio around our LSD.\n\nThe $500,000 will be used as follows:\n\n$100,000 for audits\n$35,000 for marketing\n$15,000 for infrastructure\n$350,000 for salaries\nThe funds will be payed out to a 4-out-of-5 community multi-signature wallet and be distributed milestone based.\n\nMilestone 0: With passing of the proposal\nMilestone 1: Launch of Amp Governance\nMilestone 2: Launch of Arb Repeater\nMilestone 3: Integration of Warp Protocol\n\nWith passing of the proposal 50% of the funding will be paid out to cover audits, marketing, infrastructure and a small part of salaries. The remaining 50% will start vesting when all milestones are reached. The vesting will span over 10 months.\n\nMore information can be found in the agora discussion: https://agora.terra.money/discussion/8789-revised-eris-grant-proposal",
+          "recipient": "terra18997xdg3mkrw5kl7jddpje687ude4j6y0cz4e3q6kfsl7037lk8qpcvavn",
+          "amount": [
+            {
+              "denom": "uluna",
+              "amount": "312500000000"
+            }
+          ]
+        },
+        "authority": "terra10d07y265gmmuvt4z0w9aw880jnsr700juxf95n"
+      }
+    ]
+  },
+  {
+    "id": 4717,
+    "title": "Phoenix Software Upgrade 2.3.0",
+    "status": "PROPOSAL_STATUS_PASSED",
+    "proposer": "",
+    "submit_time": "2023-04-12T16:17:11.898805894Z",
+    "voting_start_time": "2023-04-12T16:24:30.708889054Z",
+    "voting_end_time": "2023-04-19T16:24:30.708889054Z",
+    "final_tally_result": {
+      "yes_count": "333793372941819",
+      "abstain_count": "8918613",
+      "no_count": "3469514",
+      "no_with_veto_count": "0"
+    },
+    "summary": "",
+    "metadata": "",
+    "messages": [
+      {
+        "@type": "/cosmos.gov.v1.MsgExecLegacyContent",
+        "content": {
+          "@type": "/cosmos.upgrade.v1beta1.SoftwareUpgradeProposal",
+          "title": "Phoenix Software Upgrade 2.3.0",
+          "description": "# Title\\n## Phoenix Software Upgrade Proposal - Terra Core v2.3.0\\n\\n# Description\\n- On 21 March 2023, Terra upgraded Pisco (Terra's testnet chain) and incorporated several new and important updates, including:\\n- Upgrading Cosmos-SDK to v0.46.x\\n- Updating Wasm to use v0.30.0\\n- Updating IBC and packet-forwarding-middleware from v3 to v6\\n- Adding IBC-hooks as a custom module\\n- Adding the token-factory module\\n- Enabling the ICA-controller module\\n- Adding the Alliance module\\n\\nFollowing testing, this software upgrade proposal will halt Phoenix at block height 4711800 (2023-04-20 5:00:00 GMT+0) to incorporate these updates into mainnet and upgrade Terra Core to v2.3.0.\\n\\nSee Agora for full upgrade details, including helpful resources: https://agora.terra.money/discussion/10960-phoenix-software-upgrade-proposal",
+          "plan": {
+            "name": "2.3.0",
+            "time": "0001-01-01T00:00:00Z",
+            "height": "4711800",
+            "info": "{\"binaries\":{\"linux/amd64\":\"https://github.com/terra-money/core/releases/download/v2.3.0/terra_2.3.0_Linux_x86_64.tar.gz?checksum=sha256:d3bd1bd7bf6bd8d59b3a85ac39f1e532a950da2773638e9ca9b60bb1af400aef\",\"linux/arm64\":\"https://github.com/terra-money/core/releases/download/v2.3.0/terra_2.3.0_Linux_arm64.tar.gz?checksum=sha256:0723910a733de2a6173109ba3c839c8bac01a114426a52bc62774ee97aa68899\"}}",
+            "upgraded_client_state": null
+          }
+        },
+        "authority": "terra10d07y265gmmuvt4z0w9aw880jnsr700juxf95n"
+      }
+    ]
+  },
+  {
+    "id": 4735,
+    "title": "\"Revitalizing Terra: A Backbone Labs and Eris Protocol Collaboration\" (Not a Grant)",
+    "status": "PROPOSAL_STATUS_REJECTED",
+    "proposer": "",
+    "submit_time": "2023-07-03T16:38:24.916585345Z",
+    "voting_start_time": "2023-07-03T16:38:24.916585345Z",
+    "voting_end_time": "2023-07-10T16:38:24.916585345Z",
+    "final_tally_result": {
+      "yes_count": "219457228553",
+      "abstain_count": "11782689422354",
+      "no_count": "201236721891143",
+      "no_with_veto_count": "18496157"
+    },
+    "summary": "",
+    "metadata": "",
+    "messages": [
+      {
+        "@type": "/cosmos.gov.v1.MsgExecLegacyContent",
+        "content": {
+          "@type": "/cosmos.distribution.v1beta1.CommunityPoolSpendProposal",
+          "title": "\"Revitalizing Terra: A Backbone Labs and Eris Protocol Collaboration\" (Not a Grant)",
+          "description": "Attention LUNAtics!\n\nBackbone Labs and Eris Protocol present an exciting proposal for the Terra Community, uniting 4 of the most active projects in our space.  Join us in injecting 5m $LUNA tokens into ampLUNA-LUNA and bLUNA-LUNA LPs on White Whale and Astroport.\n\nTLDR-Proposal:\n2.5m LUNA per LST\nbLUNA-LUNA liquidity deployed to WhiteWhale (100%)\nampLUNA-LUNA liquidity deployed to WhiteWhale and Astroport (50:50)\n\nThis injection of on-chain liquidity, will fuel growth, enhance $LUNA's value, and generate returns for the community pool fund. \n\nToday, we have the chance to be part of something extraordinary. Together, we can revitalize the ecosystem and spearhead innovations that empower the Terra community. Let's shape the future of decentralized finance and unleash the full potential of Terra DeFi!\n\nFor your viewing pleasure\nhttps://www.youtube.com/watch?v=7dblD4rjwcM\n\nIf you have benefitted from the work of these projects or identify with our mission of LUNA's resurrection, please consider supporting us during this time.\n\n*For a full breakdown and the evolution of this proposal please refer to: \nhttps://agora.terra.money/discussion/11807-revitalizing-terra-a-backbone-labs-and-eris-protocol-collaboration-not-a-grant",
+          "recipient": "terra1zsxq90mrkxjnr9zgev4ulyg3vs0fk4afcrw9zy6agzrdnwv7yevser7pye",
+          "amount": [
+            {
+              "denom": "uluna",
+              "amount": "512000000"
+            }
+          ]
+        },
+        "authority": "terra10d07y265gmmuvt4z0w9aw880jnsr700juxf95n"
+      }
+    ]
+  },
+  {
+    "id": 4736,
+    "title": "OFFICIAL \"Revitalizing Terra: A Backbone Labs and Eris Protocol Collaboration\" (Not a Grant)",
+    "status": "PROPOSAL_STATUS_PASSED",
+    "proposer": "",
+    "submit_time": "2023-07-03T17:49:05.431971558Z",
+    "voting_start_time": "2023-07-03T17:49:05.431971558Z",
+    "voting_end_time": "2023-07-10T17:49:05.431971558Z",
+    "final_tally_result": {
+      "yes_count": "135229413055468",
+      "abstain_count": "69252584445164",
+      "no_count": "24636129925216",
+      "no_with_veto_count": "900000"
+    },
+    "summary": "",
+    "metadata": "",
+    "messages": [
+      {
+        "@type": "/cosmos.gov.v1.MsgExecLegacyContent",
+        "content": {
+          "@type": "/cosmos.distribution.v1beta1.CommunityPoolSpendProposal",
+          "title": "OFFICIAL \"Revitalizing Terra: A Backbone Labs and Eris Protocol Collaboration\" (Not a Grant)",
+          "description": "Please disregard the previous submission.  There was a typo in the amount requested. This is the official vote. \n\nThank you for your understanding. \n\nAttention LUNAtics!\n\nBackbone Labs and Eris Protocol present an exciting proposal for the Terra Community, uniting 4 of the most active projects in our space. Join us in injecting 5m $LUNA tokens into ampLUNA-LUNA and bLUNA-LUNA LPs on White Whale and Astroport.\n\nTLDR-Proposal:\n\n2.5m LUNA per LST\n\nbLUNA-LUNA liquidity deployed to WhiteWhale (100%)\n\nampLUNA-LUNA liquidity deployed to WhiteWhale and Astroport (50:50)\n\nThis injection of on-chain liquidity, will fuel growth, enhance $LUNA's value, and generate returns for the community pool fund.\n\nToday, we have the chance to be part of something extraordinary. Together, we can revitalize the ecosystem and spearhead innovations that empower the Terra community. Let's shape the future of decentralized finance and unleash the full potential of Terra DeFi!\n\nFor your viewing pleasure\n\nhttps://www.youtube.com/watch?v=7dblD4rjwcM\nIf you have benefitted from the work of these projects or identify with our mission of LUNA's resurrection, please consider supporting us during this time.\n\n*For a full breakdown and the evolution of this proposal please refer to:\n\nhttps://agora.terra.money/discussion/11807-revitalizing-terra-a-backbone-labs-and-eris-protocol-collaboration-not-a-grant",
+          "recipient": "terra1zsxq90mrkxjnr9zgev4ulyg3vs0fk4afcrw9zy6agzrdnwv7yevser7pye",
+          "amount": [
+            {
+              "denom": "uluna",
+              "amount": "5000000000000"
+            }
+          ]
+        },
+        "authority": "terra10d07y265gmmuvt4z0w9aw880jnsr700juxf95n"
+      }
+    ]
+  },
+  {
+    "id": 4737,
+    "title": "Phoenix Software Upgrade v2.4",
+    "status": "PROPOSAL_STATUS_PASSED",
+    "proposer": "",
+    "submit_time": "2023-07-10T08:11:29.247775204Z",
+    "voting_start_time": "2023-07-10T08:11:29.247775204Z",
+    "voting_end_time": "2023-07-17T08:11:29.247775204Z",
+    "final_tally_result": {
+      "yes_count": "255650917512723",
+      "abstain_count": "27433647",
+      "no_count": "4629988002104",
+      "no_with_veto_count": "900000"
+    },
+    "summary": "",
+    "metadata": "",
+    "messages": [
+      {
+        "@type": "/cosmos.gov.v1.MsgExecLegacyContent",
+        "content": {
+          "@type": "/cosmos.upgrade.v1beta1.SoftwareUpgradeProposal",
+          "title": "Phoenix Software Upgrade v2.4",
+          "description": "On 30 June 2023, Terra upgraded Pisco (Terra's testnet chain) and incorporated several new and important updates, including:\\n\\n1. Allow amino messages to be used for signing alliance messages. This change allows Ledger to be used with the alliance module.\\n2. Fixed an issue with authz not validating messages when executing Exec transactions.\\n3. Fixed an issue with DonateAllVestingTokensMsg failing when users had dust delegations that could not be undelegated.\\n4. Fixed an issue with ibc-hooks in which callbacks were not triggering smart contracts as expected.\\n\\nFollowing testing, this software upgrade proposal will incorporate these updates into Phoenix-1 (mainnet).\\n\\nSee Agora for full upgrade details, including helpful resources: https://agora.terra.money/discussion/12010-phoenix-software-upgrade-proposal",
+          "plan": {
+            "name": "v2.4",
+            "time": "0001-01-01T00:00:00Z",
+            "height": "5994365",
+            "info": "{\"binaries\":{\"linux/amd64\":\"https://github.com/terra-money/core/releases/download/v2.4.1/terra_2.4.1_Linux_x86_64.tar.gz?checksum=d106fcbd99eaa8aa604d857c0ee63465d905e20e889f5afb3803e34db32ec5a4\",\"linux/arm64\":\"https://github.com/terra-money/core/releases/download/v2.4.1/terra_2.4.1_Linux_arm64.tar.gz?checksum=3477b49f3fdde0c55707cc5ca8f9772d40aa51b066a2cbaae860ff5f337ae5f5\"}}",
+            "upgraded_client_state": null
+          }
+        },
+        "authority": "terra10d07y265gmmuvt4z0w9aw880jnsr700juxf95n"
+      }
+    ]
+  },
+  {
+    "id": 4739,
+    "title": "Deploy LUNA to the stLUNA liquidity pool",
+    "status": "PROPOSAL_STATUS_REJECTED",
+    "proposer": "",
+    "submit_time": "2023-07-21T17:05:50.893666143Z",
+    "voting_start_time": "2023-07-21T17:30:33.098638708Z",
+    "voting_end_time": "2023-07-28T17:30:33.098638708Z",
+    "final_tally_result": {
+      "yes_count": "79053185366341",
+      "abstain_count": "70916135319315",
+      "no_count": "101245922654560",
+      "no_with_veto_count": "461204594508"
+    },
+    "summary": "",
+    "metadata": "",
+    "messages": [
+      {
+        "@type": "/cosmos.gov.v1.MsgExecLegacyContent",
+        "content": {
+          "@type": "/cosmos.distribution.v1beta1.CommunityPoolSpendProposal",
+          "title": "Deploy LUNA to the stLUNA liquidity pool",
+          "description": "This proposal aims to deploy 2.5M LUNA to the stLUNA liquidity pool on Astroport. This LUNA would be stewarded by a multisig of trusted Terra community members, and would not be spent in any way. At any time, Terra governance could pass a signaling proposal to order the LUNA returned.\n\nstLUNA is a key LUNA liquid staking token, with integrations on Cavern and Demex. stLUNA is also stakable on the Alliance chain Carbon, and contingent on this proposal passing will be supported as collateral on Shade, to back the SILK stablecoin. Crucially, stLUNA is a strongly decentralized LUNA LST. As a Cosmos chain with Tendermint consensus, the Stride codebase can only be altered through an open, transparent, decentralized governance process.   \n\nPreviously, Terra governance deployed 2.5M LUNA to ampLUNA liquidity pools and 2.5M to bLUNA liquidity pools. By extending the same treatment to stLUNA, governance would level the playing field, and increase the diversity and resilience of the Terra DeFi ecosystem.\n\nhttps://agora.terra.money/discussion/12174-deploy-luna-to-the-stluna-liquidity-pool",
+          "recipient": "terra164axm975pxtlnd0l09k3l02er0pedgg2qmq7sd3d9p8enm8zdexqe9tnn5",
+          "amount": [
+            {
+              "denom": "uluna",
+              "amount": "2500000000000"
+            }
+          ]
+        },
+        "authority": "terra10d07y265gmmuvt4z0w9aw880jnsr700juxf95n"
+      }
+    ]
+  },
+  {
+    "id": 4785,
+    "title": "Phoenix Upgrade to 2.5.1",
+    "status": "PROPOSAL_STATUS_PASSED",
+    "proposer": "",
+    "submit_time": "2023-10-09T12:33:14.646715847Z",
+    "voting_start_time": "2023-10-09T12:50:28.633906260Z",
+    "voting_end_time": "2023-10-16T12:50:28.633906260Z",
+    "final_tally_result": {
+      "yes_count": "281553080149410",
+      "abstain_count": "6638914955749",
+      "no_count": "0",
+      "no_with_veto_count": "900000"
+    },
+    "summary": "",
+    "metadata": "",
+    "messages": [
+      {
+        "@type": "/cosmos.gov.v1.MsgExecLegacyContent",
+        "content": {
+          "@type": "/cosmos.upgrade.v1beta1.SoftwareUpgradeProposal",
+          "title": "Phoenix Upgrade to 2.5.1",
+          "description": " Agora Post: https://agora.terra.money/discussion/13551-phoenix-software-upgrade-proposal-v25 \\n Source Code: https://github.com/terra-money/core/releases/tag/v2.5.1 \\n Changes since last release: https://github.com/terra-money/core/compare/v2.4.2...v2.5.1 \\n Upgrade estimation time: https://ping.pub/terra2/block/7316000",
+          "plan": {
+            "name": "v2.5",
+            "time": "0001-01-01T00:00:00Z",
+            "height": "7316000",
+            "info": "{\"binaries\": {\"linux/amd64\": \"https://github.com/terra-money/core/releases/download/v2.5.1/terra_2.5.1_Linux_x86_64.tar.gz?checksum=sha256:c2d5ad5156cc3849cacfa41dd1c2083ddd1295f1f3e44eb1bc4894bd9a48b2a1\"}}",
+            "upgraded_client_state": null
+          }
+        },
+        "authority": "terra10d07y265gmmuvt4z0w9aw880jnsr700juxf95n"
+      }
+    ]
+  },
+  {
+    "id": 4801,
+    "title": "ALLY Alliance Asset Proposal",
+    "status": "PROPOSAL_STATUS_PASSED",
+    "proposer": "terra10glt90m6m5pz0gmcfwxezzp3cynmtt78kd7p87",
+    "submit_time": "2024-02-16T20:03:08.971222249Z",
+    "voting_start_time": "2024-02-16T20:06:33.896280162Z",
+    "voting_end_time": "2024-02-23T20:06:33.896280162Z",
+    "final_tally_result": {
+      "yes_count": "442841176598403",
+      "abstain_count": "4853573534726",
+      "no_count": "4909408954632",
+      "no_with_veto_count": "33329368"
+    },
+    "summary": "This is a proposal to add the ALLY token to the Terra blockchain as an Alliance asset, allowing the AllianceDAO NFT contract to stake ALLY to Terra validators and accrue LUNA staking rewards. LUNA staking rewards accrued by ALLY will be distributed to and locked into unbroken AllianceDAO NFTs. The proposed reward weight is .008 (A projected 0.72% of LUNA staking rewards) with a 0% take rate. By adding ALLY as an Alliance asset, this prop seeks to establish a unique role for AllianceDAO in promoting the adoption and evolution of the Alliance module for Terra and its community. As a leading force driving the success of Alliance throughout Cosmos, AllianceDAO\u2019s ultimate goal is to draw new users and activity back to Terra for the benefit of the Terra ecosystem. For full details on this proposal, visit https://commonwealth.im/terra/discussion/15252-ally-alliance-asset-proposal-updated",
+    "metadata": "",
+    "messages": [
+      {
+        "@type": "/cosmos.gov.v1.MsgExecLegacyContent",
+        "content": {
+          "@type": "/alliance.alliance.MsgCreateAllianceProposal",
+          "title": "ALLY Alliance Asset Proposal",
+          "description": "This is a proposal to add the ALLY token to the Terra blockchain as an Alliance asset, allowing the AllianceDAO NFT contract to stake ALLY to Terra validators and accrue LUNA staking rewards. LUNA staking rewards accrued by ALLY will be distributed to and locked into unbroken AllianceDAO NFTs. The proposed reward weight is .008 (A projected 0.72% of LUNA staking rewards) with a 0% take rate. By adding ALLY as an Alliance asset, this prop seeks to establish a unique role for AllianceDAO in promoting the adoption and evolution of the Alliance module for Terra and its community. As a leading force driving the success of Alliance throughout Cosmos, AllianceDAO\u2019s ultimate goal is to draw new users and activity back to Terra for the benefit of the Terra ecosystem. For full details on this proposal, visit https://commonwealth.im/terra/discussion/15252-ally-alliance-asset-proposal-updated",
+          "denom": "factory/terra1phr9fngjv7a8an4dhmhd0u0f98wazxfnzccqtyheq4zqrrp4fpuqw3apw9/AllianceNFT",
+          "reward_weight": "0.008000000000000000",
+          "take_rate": "0.000000000000000000",
+          "reward_change_rate": "1.000000000000000000",
+          "reward_change_interval": "0s",
+          "reward_weight_range": {
+            "min": "0.008000000000000000",
+            "max": "0.008000000000000000"
+          }
+        },
+        "authority": "terra10d07y265gmmuvt4z0w9aw880jnsr700juxf95n"
+      }
+    ]
+  },
+  {
+    "id": 4802,
+    "title": "ampROAR Alliance Asset Proposal",
+    "status": "PROPOSAL_STATUS_PASSED",
+    "proposer": "terra1kefa2zgjn45ctj32d3tje5jdwus7px6n2klgzl",
+    "submit_time": "2024-02-21T01:08:19.816924282Z",
+    "voting_start_time": "2024-02-21T01:33:26.988740132Z",
+    "voting_end_time": "2024-02-28T01:33:26.988740132Z",
+    "final_tally_result": {
+      "yes_count": "404378267064542",
+      "abstain_count": "24921537329041",
+      "no_count": "14223187682053",
+      "no_with_veto_count": "96876274"
+    },
+    "summary": "This is a proposal to add the ampROAR token to the Terra blockchain as an Alliance asset, allowing ampROAR holders to stake ampROAR to Terra validators and accrue LUNA staking rewards. ampROAR is an autocompounding liquid staking token of ROAR, the Lion DAO governance token, developed by Eris Protocol who are a prominent LST provider across Cosmos but born on Terra. The proposed reward weight is .004 (A projected 0.36% of LUNA staking rewards) with a 0% take rate and includes a 21 day unbonding period. By adding ampROAR as an alliance asset, this prop seeks to establish a unique role for Lion DAO in promoting the adoption and evolution of the Alliance module for Terra and its community by demonstrating the ability to form internal alliances on a chain to support active projects that bring value to the chain. Lion DAO has demonstrated it's value to the Terra blockchain by having the widest token distribution, deepest liquidity and highest Market Cap of any Terra native token as well as being associated with ~5% of all on-chain txs in the last 12 months. For full details on this proposal, visit https://commonwealth.im/terra/discussion/15355-amproar-alliance-asset-proposal",
+    "metadata": "",
+    "messages": [
+      {
+        "@type": "/cosmos.gov.v1.MsgExecLegacyContent",
+        "content": {
+          "@type": "/alliance.alliance.MsgCreateAllianceProposal",
+          "title": "ampROAR Alliance Asset Proposal",
+          "description": "This is a proposal to add the ampROAR token to the Terra blockchain as an Alliance asset, allowing ampROAR holders to stake ampROAR to Terra validators and accrue LUNA staking rewards. ampROAR is an autocompounding liquid staking token of ROAR, the Lion DAO governance token, developed by Eris Protocol who are a prominent LST provider across Cosmos but born on Terra. The proposed reward weight is .004 (A projected 0.36% of LUNA staking rewards) with a 0% take rate and includes a 21 day unbonding period. By adding ampROAR as an alliance asset, this prop seeks to establish a unique role for Lion DAO in promoting the adoption and evolution of the Alliance module for Terra and its community by demonstrating the ability to form internal alliances on a chain to support active projects that bring value to the chain. Lion DAO has demonstrated it's value to the Terra blockchain by having the widest token distribution, deepest liquidity and highest Market Cap of any Terra native token as well as being associated with ~5% of all on-chain txs in the last 12 months. For full details on this proposal, visit https://commonwealth.im/terra/discussion/15355-amproar-alliance-asset-proposal",
+          "denom": "factory/terra1vklefn7n6cchn0u962w3gaszr4vf52wjvd4y95t2sydwpmpdtszsqvk9wy/ampROAR",
+          "reward_weight": "0.004000000000000000",
+          "take_rate": "0.000000000000000000",
+          "reward_change_rate": "1.000000000000000000",
+          "reward_change_interval": "0s",
+          "reward_weight_range": {
+            "min": "0.004000000000000000",
+            "max": "0.004000000000000000"
+          }
+        },
+        "authority": "terra10d07y265gmmuvt4z0w9aw880jnsr700juxf95n"
+      }
+    ]
+  },
+  {
+    "id": 4807,
+    "title": "v2.11.0",
+    "status": "PROPOSAL_STATUS_PASSED",
+    "proposer": "terra16qtc3vuc8fum7rsx0k3ps3vfyj9ru3vwrwztfz",
+    "submit_time": "2024-04-22T06:36:00.817202246Z",
+    "voting_start_time": "2024-04-22T06:36:00.817202246Z",
+    "voting_end_time": "2024-04-29T06:36:00.817202246Z",
+    "final_tally_result": {
+      "yes_count": "398396825391015",
+      "abstain_count": "4106819482923",
+      "no_count": "149524321",
+      "no_with_veto_count": "2760134390"
+    },
+    "summary": "This proposal aims to increase the stability of the chain upgrading Terra's Phoenix mainnet to v2.11. The upgrade will include: \n\n - Core Dependency Upgrades \n - Alliance: v0.3.5 -> v0.3.6 \n - CosmosSDK: v0.47.5-terra.0 => v0.47.10-terra.0 \n - CometBFT: v0.37.2 => v0.37.4 \n\n Features \n - Alliance module increases the rounding sensitivity such that we round up more often when there are small discrepancies. \n - Implement CosmWasm bindings for Alliance module to enable querying the module from wasm smart contracts. \n\n Bug Fixes: \n - Included a bug fix that addresses block production halting temporarily during high traffic periods. \n - Alliance module include new rewards calculation algorithms for each alliance and new algorithm distribution for each validator. \n - Execute BlockBeforeSend and TrackBeforeSend bank hooks when minting and burning TokenFactory tokens. \n - Recalculate PFM EscrowAccounts to avoid missing funds when sending from one chain to another due a bug that was addressed in the previous release. \n\n - CommonWealth: https://commonwealth.im/terra/discussion/17041-terra-chain-upgrade-v211 \n - Source Code: https://github.com/terra-money/core/releases/tag/v2.11.0 \n - Changes since last release: https://github.com/terra-money/core/compare/v2.10.5...v2.11.0 \n - Upgrade time estimation: https://terra.stakebin.io/terra/tools",
+    "metadata": "",
+    "messages": [
+      {
+        "@type": "/cosmos.upgrade.v1beta1.MsgSoftwareUpgrade",
+        "authority": "terra10d07y265gmmuvt4z0w9aw880jnsr700juxf95n",
+        "plan": {
+          "name": "v2.11",
+          "time": "0001-01-01T00:00:00Z",
+          "height": "10136000",
+          "info": "{\"binaries\": {\"linux/amd64\": \"https://github.com/terra-money/core/releases/download/v2.11.0/terra_2.11.0_Linux_x86_64.tar.gz?checksum=sha256:a8cfdb6311c9e43b14f23b46f3da92df32a42494a1cad9d9ac4fe737fac989d3\"}}",
+          "upgraded_client_state": null
+        }
+      }
+    ]
+  },
+  {
+    "id": 4812,
+    "title": "Whitelisting ATOM - LUNA LP Token as an Alliance Asset",
+    "status": "PROPOSAL_STATUS_REJECTED",
+    "proposer": "terra1js3w6ca0xs5ye37xkjsu4k0n9j3kkqa9l3l3rk",
+    "submit_time": "2024-05-29T09:22:36.640942385Z",
+    "voting_start_time": "2024-05-29T09:22:36.640942385Z",
+    "voting_end_time": "2024-06-05T09:22:36.640942385Z",
+    "final_tally_result": {
+      "yes_count": "45094345945357",
+      "abstain_count": "43430828350390",
+      "no_count": "289055031251609",
+      "no_with_veto_count": "2238420663"
+    },
+    "summary": "This proposal aims to whitelist the ATOM-LUNA factory LP token in order to give Terra some immediate much needed liquidity. I believe the alliance module (natively functional with URA) is the best tool we have currently, which allows us to incentivize liquidity provision with a small portion of Luna inflation, a function so far unutilized on Terra. This pool is set for a 0.66% reward weight. For full details and why ATOM-LUNA specifically, visit https://commonwealth.im/terra/discussion/17349-whitelisting-atom-luna-lp-token-as-an-alliance-asset",
+    "metadata": "ipfs://bafkreiftax43cgtshthnymnr34x4uqbtf6x3iohd3hhwyalmylpnyhsvca",
+    "messages": [
+      {
+        "@type": "/alliance.alliance.MsgCreateAlliance",
+        "authority": "terra10d07y265gmmuvt4z0w9aw880jnsr700juxf95n",
+        "denom": "factory/terra1djk2zl83dspt696ex5crhfacu8vm6934576t4zdd2592fzyahr2qma6guq/ULUN-IBC/-LP",
+        "reward_weight": "0.006600000000000000",
+        "take_rate": "0.000000000000000000",
+        "reward_change_rate": "1.000000000000000000",
+        "reward_change_interval": "0s",
+        "reward_weight_range": {
+          "min": "0.006600000000000000",
+          "max": "0.006600000000000000"
+        }
+      }
+    ]
+  },
+  {
+    "id": 4813,
+    "title": "Terra Liquidity Alliance Proposal",
+    "status": "PROPOSAL_STATUS_PASSED",
+    "proposer": "terra1kefa2zgjn45ctj32d3tje5jdwus7px6n2klgzl",
+    "submit_time": "2024-05-31T16:21:35.788277180Z",
+    "voting_start_time": "2024-05-31T16:21:35.788277180Z",
+    "voting_end_time": "2024-06-07T16:21:35.788277180Z",
+    "final_tally_result": {
+      "yes_count": "281882876392247",
+      "abstain_count": "78370016712643",
+      "no_count": "13052936398",
+      "no_with_veto_count": "173942998"
+    },
+    "summary": "This proposal aims to enhance liquidity within the Terra ecosystem by establishing a bribe market for incentives, distributed via the Alliance Module.\\n\\nERIS is asking USD 200,000 for development and USD 50,000 for auditing, to be paid in 384,615 LUNA at the current price of USD 0.65, to support the development of this solution.\\n\\nThe initiative seeks to bootstrap deep onchain LUNA stablecoin liquidity, thereby increasing chain activity. It creates new utility for LUNA holders by reducing the circulating supply through lockups and generating revenue for voters. Additionally, it creates PoL by implementing a take rate for LPs and creating a fair, market-based distribution mechanism for DEXes to compete for incentives. Furthermore, it will deliver the components required for the URA DEX roadmap.\\n\\nWe strongly believe that the success of this proposal will create a central building block for Terras future ecosystem development.\\n\\nSee https://commonwealth.im/terra/discussion/20123-terra-liquidity-alliance",
+    "metadata": "",
+    "messages": [
+      {
+        "@type": "/cosmos.distribution.v1beta1.MsgCommunityPoolSpend",
+        "authority": "terra10d07y265gmmuvt4z0w9aw880jnsr700juxf95n",
+        "recipient": "terra1vm5azhvaxeanc7auxh02y8jmxrk8tj93f6aywp",
+        "amount": [
+          {
+            "denom": "uluna",
+            "amount": "384615000000"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4816,
+    "title": "The Phoenix Directive - A Path Forward",
+    "status": "PROPOSAL_STATUS_PASSED",
+    "proposer": "terra1kefa2zgjn45ctj32d3tje5jdwus7px6n2klgzl",
+    "submit_time": "2024-07-29T15:00:01.655050308Z",
+    "voting_start_time": "2024-07-29T15:00:01.655050308Z",
+    "voting_end_time": "2024-08-05T15:00:01.655050308Z",
+    "final_tally_result": {
+      "yes_count": "181057816607906",
+      "abstain_count": "106051229911058",
+      "no_count": "59792989296413",
+      "no_with_veto_count": "383005493"
+    },
+    "summary": "This proposal seeks to establish the Phoenix Directive Organization and garner support for future chain development initiatives.\\n\\nWe request $100,000 (243,902 LUNA @0.41) in funding, allocated as follows:\\n\\n- $60,000 for the creation of the BORG entity framework and legal documents through MetaLeX\\n\\n- $40,000 for the initial infrastructure setup costs, development and audit of the BORG treasury contract and to buffer against price volatility\\n\\nThese funds will cover the incorporation of the BORG structure, the provision of infrastructure services currently managed by TFL, development and audit of the BORG treasury contract. The BORG will offer these services as a public good for the Terra chain.\\n\\nThis proposal aims to bootstrap the Phoenix Directive and will be followed by an Alliance Listing proposal once the treasury contracts have been developed, audited and deployed.\\n\\nSee https://commonwealth.im/terra/discussion/23826-the-phoenix-directive",
+    "metadata": "",
+    "messages": [
+      {
+        "@type": "/cosmos.distribution.v1beta1.MsgCommunityPoolSpend",
+        "authority": "terra10d07y265gmmuvt4z0w9aw880jnsr700juxf95n",
+        "recipient": "terra1865jh4k8783l7jewnjhfmjc0hnu69yl5ve092xyqc4zekdqt44ss8phq83",
+        "amount": [
+          {
+            "denom": "uluna",
+            "amount": "243902000000"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4817,
+    "title": "Launching Terra Liquidity Alliance",
+    "status": "PROPOSAL_STATUS_PASSED",
+    "proposer": "terra1kefa2zgjn45ctj32d3tje5jdwus7px6n2klgzl",
+    "submit_time": "2024-08-20T06:02:52.053534550Z",
+    "voting_start_time": "2024-08-20T06:02:52.053534550Z",
+    "voting_end_time": "2024-08-27T06:02:52.053534550Z",
+    "final_tally_result": {
+      "yes_count": "197385400782839",
+      "abstain_count": "43171768598160",
+      "no_count": "125500000",
+      "no_with_veto_count": "0"
+    },
+    "summary": "Consistent with the objectives outlined in the Terra Liquidity Alliance (https://commonwealth.im/terra/discussion/20123-terra-liquidity-alliance), which Terra governance approved, this follow-on proposal aims to create three Alliances for Liquidity. \\n\\n\\n\\n1. LUNA-Stable Liquidity Alliance with a Reward Weight of 10% will incrementally increase by ~25.9 % each week for 13 weeks from 0.5% to its final target of 10%.\\n\\n2. LUNA-Project Liquidity Alliance with a Reward Weight of 5% will incrementally increase by ~12.2 % each week for 26 weeks from 0.25% to its final target of 5%.\\n\\n2. LUNA-Blue Chip Liquidity Alliance with a Reward Weight of 5% will incrementally increase by ~12.2 % each week for 26 weeks from 0.25% to its final target of 5%.\\n\\n\\n\\nFor full details on this proposal, including helpful links, please see our post on Agora: https://commonwealth.im/terra/discussion/24385-launching-terra-liquidity-alliance",
+    "metadata": "ipfs://CID",
+    "messages": [
+      {
+        "@type": "/alliance.alliance.MsgCreateAlliance",
+        "authority": "terra10d07y265gmmuvt4z0w9aw880jnsr700juxf95n",
+        "denom": "factory/terra1ym2495f63mdx63tu96085x2vf3xpy9z9k5urxwhvmf9jldm99q5qr4q6n8/vt",
+        "reward_weight": "0.005000000000000000",
+        "take_rate": "0.000000000000000000",
+        "reward_change_rate": "1.259160000000000000",
+        "reward_change_interval": "604800s",
+        "reward_weight_range": {
+          "min": "0.005000000000000000",
+          "max": "0.100000000000000000"
+        }
+      },
+      {
+        "@type": "/alliance.alliance.MsgCreateAlliance",
+        "authority": "terra10d07y265gmmuvt4z0w9aw880jnsr700juxf95n",
+        "denom": "factory/terra1x8v9fujf3c78q2we23x0vgzmxgtt0hgvuvfsxy4w3ar9kcua4c6qqcnhyh/vt",
+        "reward_weight": "0.002500000000000000",
+        "take_rate": "0.000000000000000000",
+        "reward_change_rate": "1.122120000000000000",
+        "reward_change_interval": "604800s",
+        "reward_weight_range": {
+          "min": "0.002500000000000000",
+          "max": "0.050000000000000000"
+        }
+      },
+      {
+        "@type": "/alliance.alliance.MsgCreateAlliance",
+        "authority": "terra10d07y265gmmuvt4z0w9aw880jnsr700juxf95n",
+        "denom": "factory/terra16l43xt2uq09yvz4axg73n8rtm0qte9lremdwm6ph0e35r2jnm43qnl8h53/vt",
+        "reward_weight": "0.002500000000000000",
+        "take_rate": "0.000000000000000000",
+        "reward_change_rate": "1.122120000000000000",
+        "reward_change_interval": "604800s",
+        "reward_weight_range": {
+          "min": "0.002500000000000000",
+          "max": "0.050000000000000000"
+        }
+      }
+    ]
+  },
+  {
+    "id": 4819,
+    "title": "Phoenix Directive - Terra Recovery Proposal",
+    "status": "PROPOSAL_STATUS_PASSED",
+    "proposer": "terra1kefa2zgjn45ctj32d3tje5jdwus7px6n2klgzl",
+    "submit_time": "2024-08-23T13:57:19.426377245Z",
+    "voting_start_time": "2024-08-23T13:57:19.426377245Z",
+    "voting_end_time": "2024-08-30T13:57:19.426377245Z",
+    "final_tally_result": {
+      "yes_count": "240388486802385",
+      "abstain_count": "44066408707494",
+      "no_count": "4070570817326",
+      "no_with_veto_count": "0"
+    },
+    "summary": "This proposal is asking for 12m LUNA to reverse the impact of the IBC Hooks Exploit.\\n\\nSee https://commonwealth.im/terra/discussion/24504-phoenix-directive-terra-recovery-proposal",
+    "metadata": "",
+    "messages": [
+      {
+        "@type": "/cosmos.distribution.v1beta1.MsgCommunityPoolSpend",
+        "authority": "terra10d07y265gmmuvt4z0w9aw880jnsr700juxf95n",
+        "recipient": "terra1uh34jacuacgzlc7tmd99txafk29g22zqkdervya9nktzhu2q3hlsenfcyq",
+        "amount": [
+          {
+            "denom": "uluna",
+            "amount": "12000000000000"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4822,
+    "title": "Launching the Phoenix Directive Treasury",
+    "status": "PROPOSAL_STATUS_PASSED",
+    "proposer": "terra1kefa2zgjn45ctj32d3tje5jdwus7px6n2klgzl",
+    "submit_time": "2024-10-07T12:11:43.809049614Z",
+    "voting_start_time": "2024-10-07T12:11:43.809049614Z",
+    "voting_end_time": "2024-10-14T12:11:43.809049614Z",
+    "final_tally_result": {
+      "yes_count": "201616654754568",
+      "abstain_count": "70318692168445",
+      "no_count": "40169469160",
+      "no_with_veto_count": "10000000"
+    },
+    "summary": "In line with the approved Phoenix Directive Proposal (Proposal 4816) on Terra governance (https://commonwealth.im/terra/discussion/23826-the-phoenix-directive-updated), this follow-up proposal seeks to establish the Alliance for funding Phoenix Directive.\\n\\n\\n\\nThe Alliance will have a reward weight of 14%, allocating 10% of chain staking rewards to the Phoenix Directive. These funds will be utilized to create Phoenix Task Forces and achieve the objectives outlined in the proposal (https://commonwealth.im/terra/discussion/25020-phoenix-directive-launching-treasury).",
+    "metadata": "ipfs://CID",
+    "messages": [
+      {
+        "@type": "/alliance.alliance.MsgCreateAlliance",
+        "authority": "terra10d07y265gmmuvt4z0w9aw880jnsr700juxf95n",
+        "denom": "factory/terra16st8yfprkdl06kccktshd3p2vccq93xcn9mkhjl8s4jumyjtd4kqye0me5/vt",
+        "reward_weight": "0.140000000000000000",
+        "take_rate": "0.000000000000000000",
+        "reward_change_rate": "1.000000000000000000",
+        "reward_change_interval": "0s",
+        "reward_weight_range": {
+          "min": "0.140000000000000000",
+          "max": "0.140000000000000000"
+        }
+      }
+    ]
+  },
+  {
+    "id": 4823,
+    "title": "Phoenix Directive - Alliance Reform and Ecosystem Growth Initiative",
+    "status": "PROPOSAL_STATUS_PASSED",
+    "proposer": "terra1kefa2zgjn45ctj32d3tje5jdwus7px6n2klgzl",
+    "submit_time": "2024-10-08T06:41:40.177143250Z",
+    "voting_start_time": "2024-10-08T06:41:40.177143250Z",
+    "voting_end_time": "2024-10-15T06:41:40.177143250Z",
+    "final_tally_result": {
+      "yes_count": "98328491850087",
+      "abstain_count": "107516132313465",
+      "no_count": "23086674648713",
+      "no_with_veto_count": "2171826866"
+    },
+    "summary": "This proposal aims to set the reward weight for both the chain alliance contract and ampROAR to 0%. In its place, a new Liquidity Alliance with a reward weight of 5% will be introduced. This Liquidity Alliance will be a single-asset bucket, which includes Liquid Staking Token (LST) LPs. See: https://commonwealth.im/terra/discussion/25019-phoenix-directive-alliance-reform-and-ecosystem-growth-initiative",
+    "metadata": "ipfs://CID",
+    "messages": [
+      {
+        "@type": "/alliance.alliance.MsgUpdateAlliance",
+        "authority": "terra10d07y265gmmuvt4z0w9aw880jnsr700juxf95n",
+        "denom": "factory/terra1vklefn7n6cchn0u962w3gaszr4vf52wjvd4y95t2sydwpmpdtszsqvk9wy/ampROAR",
+        "reward_weight": "0.000000000000000000",
+        "take_rate": "0.000000000000000000",
+        "reward_change_rate": "1.000000000000000000",
+        "reward_change_interval": "0s",
+        "reward_weight_range": {
+          "min": "0.000000000000000000",
+          "max": "0.004000000000000000"
+        }
+      },
+      {
+        "@type": "/alliance.alliance.MsgUpdateAlliance",
+        "authority": "terra10d07y265gmmuvt4z0w9aw880jnsr700juxf95n",
+        "denom": "factory/terra1jwyzzsaag4t0evnuukc35ysyrx9arzdde2kg9cld28alhjurtthq0prs2s/ualliance",
+        "reward_weight": "0.000000000000000000",
+        "take_rate": "0.000000000000000000",
+        "reward_change_rate": "1.000000000000000000",
+        "reward_change_interval": "0s",
+        "reward_weight_range": {
+          "min": "0.000000000000000000",
+          "max": "0.030000000000000000"
+        }
+      },
+      {
+        "@type": "/alliance.alliance.MsgCreateAlliance",
+        "authority": "terra10d07y265gmmuvt4z0w9aw880jnsr700juxf95n",
+        "denom": "factory/terra1u72y7gppxrsncctvgfyqduv3md6pgq77pqhz9rxgwl3dqgye00cq7vmf8u/vt",
+        "reward_weight": "0.005000000000000000",
+        "take_rate": "0.000000000000000000",
+        "reward_change_rate": "1.778280000000000000",
+        "reward_change_interval": "604800s",
+        "reward_weight_range": {
+          "min": "0.005000000000000000",
+          "max": "0.050000000000000000"
+        }
+      }
+    ]
+  },
+  {
+    "id": 4830,
+    "title": "Reinstigate SWTH-rSWTH in TLA for now and decentralize TLA pool whitelisting",
+    "status": "PROPOSAL_STATUS_REJECTED",
+    "proposer": "terra1js3w6ca0xs5ye37xkjsu4k0n9j3kkqa9l3l3rk",
+    "submit_time": "2025-02-15T21:21:44.448194800Z",
+    "voting_start_time": "2025-02-15T21:21:44.448194800Z",
+    "voting_end_time": "2025-02-22T21:21:44.448194800Z",
+    "final_tally_result": {
+      "yes_count": "16892467806974",
+      "abstain_count": "140975811092217",
+      "no_count": "116419453264796",
+      "no_with_veto_count": "10490278474"
+    },
+    "summary": "Vote Yes on this proposal if you desire whitelisting and de-whitelisting Liquidity Alliance pools to be decided by collective governance rather than a single entity. And to reinstigate Carbon/Demex for now because it was removed without first passing a proposal. For full details, visit https://common.xyz/terra/discussion/26655-reinstigate-swthrswth-in-tla-and-decentralize-tla-pool-whitelisting ",
+    "metadata": "ipfs://CID",
+    "messages": []
+  },
+  {
+    "id": 4832,
+    "title": "Suspension of Single Asset LP Incentives for ampWHALE-WHALE LP and boneWHALE-WHALE LP",
+    "status": "PROPOSAL_STATUS_PASSED",
+    "proposer": "terra1vm5azhvaxeanc7auxh02y8jmxrk8tj93f6aywp",
+    "submit_time": "2025-02-18T09:27:29.020718735Z",
+    "voting_start_time": "2025-02-18T09:27:29.020718735Z",
+    "voting_end_time": "2025-02-25T09:27:29.020718735Z",
+    "final_tally_result": {
+      "yes_count": "164322024563583",
+      "abstain_count": "132066182448021",
+      "no_count": "13111154534099",
+      "no_with_veto_count": "5909633154"
+    },
+    "summary": "This measure is intended to encourage White Whale to clarify its strategic direction and assess whether it seeks to remain an integral part of Terra.\n\nhttps://common.xyz/terra/discussion/26632-optimizing-terras-liquidity-incentives",
+    "metadata": "",
+    "messages": [
+      {
+        "@type": "/cosmos.gov.v1.MsgExecLegacyContent",
+        "content": {
+          "@type": "/cosmos.gov.v1beta1.TextProposal",
+          "title": "Suspension of Single Asset LP Incentives for ampWHALE-WHALE LP and boneWHALE-WHALE LP",
+          "description": "This measure is intended to encourage White Whale to clarify its strategic direction and assess whether it seeks to remain an integral part of Terra.\n\nhttps://common.xyz/terra/discussion/26632-optimizing-terras-liquidity-incentives"
+        },
+        "authority": "terra10d07y265gmmuvt4z0w9aw880jnsr700juxf95n"
+      }
+    ]
+  },
+  {
+    "id": 4836,
+    "title": "TLA Optimization - Relocate non-LUNA Pools to SA & Elevate LUNA Pools from SA",
+    "status": "PROPOSAL_STATUS_REJECTED",
+    "proposer": "terra1js3w6ca0xs5ye37xkjsu4k0n9j3kkqa9l3l3rk",
+    "submit_time": "2025-03-31T15:47:12.829812098Z",
+    "voting_start_time": "2025-03-31T15:47:12.829812098Z",
+    "voting_end_time": "2025-04-07T15:47:12.829812098Z",
+    "final_tally_result": {
+      "yes_count": "44466561228016",
+      "abstain_count": "86145538950155",
+      "no_count": "71311608848376",
+      "no_with_veto_count": "215550945"
+    },
+    "summary": "This proposal optimizes the Terra Liquidity Alliance (TLA) by redistributing inflation more efficiently. It moves non-LUNA\u2013non-LUNA pools to the Single Asset category and ensures LUNA-Asset pools are categorized correctly to support long-term Terra liquidity and growth.\n\nhttps://common.xyz/terra/discussion/996880-tla-optimization-relocate-nonluna-pools-to-single-asset-elevate-luna-pools-from-single-asset",
+    "metadata": "ipfs://CID",
+    "messages": [
+      {
+        "@type": "/cosmos.gov.v1.MsgExecLegacyContent",
+        "content": {
+          "@type": "/cosmos.gov.v1beta1.TextProposal",
+          "title": "TLA Optimization - Relocate non-LUNA Pools to SA & Elevate LUNA Pools from SA",
+          "description": "This proposal optimizes the Terra Liquidity Alliance (TLA) by redistributing inflation more efficiently. It moves non-LUNA\u2013non-LUNA pools to the Single Asset category and ensures LUNA-Asset pools are categorized correctly to support long-term Terra liquidity and growth.\n\nhttps://common.xyz/terra/discussion/996880-tla-optimization-relocate-nonluna-pools-to-single-asset-elevate-luna-pools-from-single-asset"
+        },
+        "authority": "terra10d07y265gmmuvt4z0w9aw880jnsr700juxf95n"
+      }
+    ]
+  },
+  {
+    "id": 4844,
+    "title": "Phoenix Directive - Revenue Generating PoL Deployment",
+    "status": "PROPOSAL_STATUS_PASSED",
+    "proposer": "terra1kefa2zgjn45ctj32d3tje5jdwus7px6n2klgzl",
+    "submit_time": "2025-11-25T08:59:23.933464659Z",
+    "voting_start_time": "2025-11-25T10:01:40.616155411Z",
+    "voting_end_time": "2025-12-02T10:01:40.616155411Z",
+    "final_tally_result": {
+      "yes_count": "160661628795407",
+      "abstain_count": "63388308073444",
+      "no_count": "19009246233654",
+      "no_with_veto_count": "13086009"
+    },
+    "summary": "This proposal requests 30M LUNA (~$2.2M at $0.073) to deploy protocol-owned liquidity into USDC\u2013ampLUNA and LUNA\u2013ampLUNA on Astroport. Only 25% is swapped to USDC via OTC, minimizing sell pressure while deepening ampLUNA liquidity and strengthening validator alignment. All LP fees return to the community: reinvested if LUNA > $1, burned if \u2264 $1. This creates sustainable fee revenue, improves peg stability, and builds a long-term liquidity flywheel for Terra.\n\nSee https://forum.phoenix.money/t/draft-revenue-generating-pol-deployment-a-flywheel-for-terra-s-long-term-success",
+    "metadata": "",
+    "messages": [
+      {
+        "@type": "/cosmos.distribution.v1beta1.MsgCommunityPoolSpend",
+        "authority": "terra10d07y265gmmuvt4z0w9aw880jnsr700juxf95n",
+        "recipient": "terra1kzkrm2a8qquer9dgztg4a3fvhh8d7fudsd7ualae843wsv9plhksv8ea3g",
+        "amount": [
+          {
+            "denom": "uluna",
+            "amount": "30000000000000"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4847,
+    "title": "TLA Recalibration: Remove WBTC.axl-WBTC.osmo Single-Asset Pool",
+    "status": "PROPOSAL_STATUS_PASSED",
+    "proposer": "terra1js3w6ca0xs5ye37xkjsu4k0n9j3kkqa9l3l3rk",
+    "submit_time": "2026-03-07T14:27:57.334336119Z",
+    "voting_start_time": "2026-03-07T14:27:57.334336119Z",
+    "voting_end_time": "2026-03-14T14:27:57.334336119Z",
+    "final_tally_result": {
+      "yes_count": "54925824398682",
+      "abstain_count": "126485009011893",
+      "no_count": "34767250421033",
+      "no_with_veto_count": "0"
+    },
+    "summary": "This proposal removes the WBTC.axl-WBTC.osmo single-asset pool from the Liquidity Alliance incentive program. This pool provides no meaningful Terra utility, contributes minimal aligned liquidity, and primarily functions as an external extraction point that diverts LUNA emissions to non-LUNA holders. Please read the forum post carefully.\n\nhttps://forum.phoenix.money/t/liquidity-alliance-recalibration-removal-of-wbtc-axl-wbtc-osmo-single-asset-pool",
+    "metadata": "ipfs://CID",
+    "messages": [
+      {
+        "@type": "/cosmos.gov.v1.MsgExecLegacyContent",
+        "content": {
+          "@type": "/cosmos.gov.v1beta1.TextProposal",
+          "title": "TLA Recalibration: Remove WBTC.axl-WBTC.osmo Single-Asset Pool",
+          "description": "This proposal removes the WBTC.axl-WBTC.osmo single-asset pool from the Liquidity Alliance incentive program. This pool provides no meaningful Terra utility, contributes minimal aligned liquidity, and primarily functions as an external extraction point that diverts LUNA emissions to non-LUNA holders. Please read the forum post carefully.\n\nhttps://forum.phoenix.money/t/liquidity-alliance-recalibration-removal-of-wbtc-axl-wbtc-osmo-single-asset-pool"
+        },
+        "authority": "terra10d07y265gmmuvt4z0w9aw880jnsr700juxf95n"
+      }
+    ]
+  },
+  {
+    "id": 4852,
+    "title": "Upgrade Terra to v2.22.0",
+    "status": "PROPOSAL_STATUS_PASSED",
+    "proposer": "terra1d4pvkg4skggnzcd6twx8qt6vsfaf0auw4dr9v9",
+    "submit_time": "2026-10-05T03:11:31.778556032Z",
+    "voting_start_time": "2026-10-05T03:11:31.778556032Z",
+    "voting_end_time": "2026-10-06T03:11:31.778556032Z",
+    "final_tally_result": {
+      "yes_count": "192096723645320",
+      "abstain_count": "12204752952868",
+      "no_count": "0",
+      "no_with_veto_count": "0"
+    },
+    "summary": "This security release introduces an ante-handler restriction preventing transactions from identified compromised addresses, alongside additional security fixes.",
+    "metadata": "",
+    "messages": [
+      {
+        "@type": "/cosmos.upgrade.v1beta1.MsgSoftwareUpgrade",
+        "authority": "terra10d07y265gmmuvt4z0w9aw880jnsr700juxf95n",
+        "plan": {
+          "name": "v2.22",
+          "time": "0001-01-01T00:00:00Z",
+          "height": "23165000",
+          "info": "{\"binaries\":{\"linux/amd64\":\"https://github.com/phoenix-directive/core/releases/download/v2.22.0/terra_2.22.0_Linux_x86_64.tar.gz?checksum=sha256:4e4786a4e8545061203dce3b14652e2787f5d3cd2e0952b0b1e8e10cecdf7e98\"}}",
+          "upgraded_client_state": null
+        }
+      }
+    ]
+  },
+  {
+    "id": 4853,
+    "title": "Phoenix Foundation: Appoint Martin as Emergency Supervisor",
+    "status": "PROPOSAL_STATUS_REJECTED",
+    "proposer": "terra1vm5azhvaxeanc7auxh02y8jmxrk8tj93f6aywp",
+    "submit_time": "2026-10-24T03:40:11.691077293Z",
+    "voting_start_time": "2026-10-24T03:40:11.691077293Z",
+    "voting_end_time": "2026-10-31T03:40:11.691077293Z",
+    "final_tally_result": {
+      "yes_count": "29452545419130",
+      "abstain_count": "94474695611297",
+      "no_count": "59206468614064",
+      "no_with_veto_count": "30055480011262"
+    },
+    "summary": "Terra Governance is asked to:\n\n1. Recognize the persistent Stewardship dysfunction surrounding Proposal A272 and the inability to resolve the underlying disputes internally as an Adverse Event under the Phoenix Foundation Bylaws.\n\n2. Appoint Martin (TG: @EmmenQc) as Emergency Supervisor under Article 2.6.1.\n\n3. Instruct the Emergency Supervisor to independently investigate the Adverse Event, hear all four Directors, review relevant internal records, examine the conduct of any Director where relevant, and determine appropriate remedies.\n\n4. Confirm the applicable powers under Article 2.4.5.4, including instructing Stewardship Multisig Members to facilitate removal where necessary or desirable to resolve the Adverse Event, subject to the Bylaws.\n\n5. Limit the appointment to a maximum of four weeks from written acceptance, which must include a declaration of independence. Any extension requires explicit approval by Terra Governance.\n\n6. Approve compensation of up to USD 10,000 under Article 2.6.6.\n\nThe Emergency Supervisor must act independently and impartially. This proposal does not predetermine findings, assign liability, or directly remove any Director. All actions remain subject to the powers and limitations established by the Bylaws.\n\nFull discussion: https://forum.phoenix.money/t/phoenix-foundation-appointment-of-an-emergency-supervisor/47",
+    "metadata": "https://forum.phoenix.money/t/phoenix-foundation-appointment-of-an-emergency-supervisor/47",
+    "messages": []
+  },
+  {
+    "id": 4854,
+    "title": "Restrict CosmWasm Code Uploads to Governance and Whitelisted Addresses",
+    "status": "PROPOSAL_STATUS_PASSED",
+    "proposer": "terra1vm5azhvaxeanc7auxh02y8jmxrk8tj93f6aywp",
+    "submit_time": "2026-11-03T04:08:25.865258849Z",
+    "voting_start_time": "2026-11-03T04:08:25.865258849Z",
+    "voting_end_time": "2026-11-10T04:08:25.865258849Z",
+    "final_tally_result": {
+      "yes_count": "188097228990703",
+      "abstain_count": "32428288236204",
+      "no_count": "792257530073",
+      "no_with_veto_count": "0"
+    },
+    "summary": "This proposal strengthens Terra network security by restricting CosmWasm code uploads to an initial whitelist of approved developer addresses. The change reduces the attack surface associated with unrestricted contract uploads while allowing established protocols to continue development. Existing smart contracts remain unaffected, and contract instantiation remains permissionless. Future additions or removals of authorized uploaders require governance approval. A potential third-party KYC process for uploaders is subject to separate community discussion and is not introduced by this proposal.",
+    "metadata": "",
+    "messages": [
+      {
+        "@type": "/cosmwasm.wasm.v1.MsgUpdateParams",
+        "authority": "terra10d07y265gmmuvt4z0w9aw880jnsr700juxf95n",
+        "params": {
+          "code_upload_access": {
+            "permission": "AnyOfAddresses",
+            "addresses": [
+              "terra137d4mxc78fcsw70mfha0l63x030q6gr6gtxxyw",
+              "terra136k9wsvxg5gqdljydzyluepk4h8ufnlu5p9sy6",
+              "terra1kefa2zgjn45ctj32d3tje5jdwus7px6n2klgzl",
+              "terra1cqc26lnatzxvu0z5nd4yx8m4ecllkm7jlj6nna",
+              "terra18xcx0vq9szk4kczgk289g3l9t9yt70t4ygkg9z",
+              "terra1m5e8x8m60s4545kfqfzfxfqq78dxmcdjeeq3zq",
+              "terra18gvnge5wvrmfynu6kep96hel9p8xmqzljerxqr"
+            ]
+          },
+          "instantiate_default_permission": "Everybody"
+        }
+      }
+    ]
+  },
+  {
+    "id": 4855,
+    "title": "Phoenix Foundation: community selection of a fifth director and future appointments",
+    "status": "PROPOSAL_STATUS_PASSED",
+    "proposer": "terra1hr7svdp2rga9vf3ry95sx7g5wyspgwmg94qac8",
+    "submit_time": "2026-11-05T03:13:34.744529711Z",
+    "voting_start_time": "2026-11-05T03:16:22.108530845Z",
+    "voting_end_time": "2026-11-12T03:16:22.108530845Z",
+    "final_tally_result": {
+      "yes_count": "178719201503619",
+      "abstain_count": "24907252672622",
+      "no_count": "18756227458283",
+      "no_with_veto_count": "11353378845604"
+    },
+    "summary": "# Phoenix Foundation: community selection of a fifth director and future appointments\n\nThis proposal opens a public process to select one additional independent director for the Phoenix Foundation. The intended result is five equally weighted directors, with three approvals required for Stewardship multisig decisions.\n\n**A YES vote opens nominations for a fifth director, approves the election process and Treasury-funded ballot deposits, and requests appointment of the selected eligible candidate with three affirmative multisig approvals required out of five. It also approves the specific bylaw amendment below requiring community elections for future director appointments, for adoption under \u00a77.3.**\n\n## Purpose and authority\n\n[Proposal 4853][proposal4853] brought a dispute over the Stewardship's composition to Terra governance. It was rejected. This proposal offers a community-selected fifth director as a way to address the disagreement over the Board\u2019s composition, without asking voters to decide the underlying allegations or declare an emergency.\n\nThis proposal makes no findings about any current Director and grants no special investigative, disciplinary or removal powers. Any such action must follow its own applicable authority and procedure.\n\nThe fifth director would hold a full director and Stewardship multisig seat with the same responsibilities and voting weight as the others. They would have no additional casting vote or unilateral authority, consistent with [\u00a72.2.1.1][bylaws-board].\n\nThe [founding discussion][founding] linked from approved [proposal 4816][proposal4816] assigns ultimate decision or veto power over the Phoenix Directive to Terra stakers and validators through governance. [Bylaw \u00a71.4.1][bylaws-principles] refers to that Directive. This founding commitment supports community selection; the actual appointment must also follow the Foundation's governing documents.\n\nThe published bylaws provide the appointment route:\n\n- **[\u00a72.2.2][bylaws-board]:** the initial four-director board can change size through Stewardship multisig membership changes.\n- **[\u00a72.2.3.2][bylaws-appointment] and [\u00a72.4.2.2][bylaws-onboarding]:** subsequent directors and multisig members are appointed through the corresponding multisig upgrade.\n- **[\u00a72.1][bylaws-board] and [\u00a72.4.3.1][bylaws-onboarding]:** the candidate must meet eligibility, participation-agreement, identity-information and legal requirements.\n- **[\u00a73.1.3.2(c)][bylaws-quorum]:** actions requiring the Stewardship multisig must meet its signing threshold and be successfully executed.\n- **[\u00a73.2.1.3(d) and \u00a73.2.1.4][bylaws-schedule]:** Schedule 3 records the signing threshold and must be updated following multisig changes.\n\nThese provisions support expanding the board through the existing appointment procedure. This non-executable proposal establishes the requested selection process; it does not itself execute a multisig change or complete a legal appointment. The new standing election requirement below must also be adopted through the applicable bylaw procedure.\n\n## Three approvals out of five\n\nThe voting configuration would change alongside appointment of the fifth equally weighted member to require affirmative approval from at least three of the five members. A percentage setting alone is not sufficient proof of this requirement: formal abstentions reduce the denominator in the percentage calculation in the [DAO DAO v2.4.0 source][threshold-source], matching the version reported by the Foundation\u2019s proposal module. Keeping a 75% percentage threshold with five equally weighted members would require four affirmative approvals when no formal abstentions are cast, allowing two members to block the other three.\n\nThe membership and voting-configuration changes must be tested and executed together through an authorized procedure. The resulting configuration, and any intermediate state introduced by implementation, must not permit execution with fewer than three affirmative member approvals. Testing must cover formal abstentions, recusals and membership changes. The implementation plan must also address pending proposals that retain earlier membership or threshold snapshots. Existing conflict-of-interest obligations continue to apply.\n\n## Call for volunteers\n\nFor this fifth-director election, nominations open when this proposal passes Terra governance and remain open for 14 days. People may nominate themselves or another person who publicly accepts the nomination.\n\nEach candidate should post:\n\n- Relevant governance, financial oversight, security or technical experience.\n- Their availability and ability to review proposals and sign transactions securely.\n- Material financial, employment and business relationships with current directors, funded teams and applicants, including any interests that could require recusal.\n- How they would fulfil the responsibilities of a director and contribute to board decisions.\n- Any requested compensation or expenses.\n- Their public acceptance of the nomination and the candidate declaration below, with their public name and date.\n\nAppointment checks must address the eligibility requirements in \u00a72.1 and the participation agreement, required identity information and legal requirements in [\u00a72.4.3.1][bylaws-onboarding]. Identity documents must be verified privately, respecting [\u00a7\u00a75.1\u20135.2][bylaws-confidentiality]. This proposal authorizes no compensation; the Board sets director compensation under [\u00a72.2.7][bylaws-appointment], and any requested terms must be disclosed before candidate voting through an authorized process.\n\n**By nominating themselves, or accepting another person's nomination, candidates acknowledge that this is a Foundation director and Stewardship multisig position requiring KYC/identity verification. They commit to completing the required checks, signing the Multisig Participation Agreement and satisfying the same applicable legal and bylaw obligations as other stewards before taking office.** A nomination is complete only when the candidate publishes the following declaration:\n\n> I nominate myself, or accept this nomination, for a Phoenix Foundation director and Stewardship multisig seat. I have read the eligibility and onboarding requirements in \u00a7\u00a72.1 and 2.4.3.1. I commit to completing the required KYC/identity verification, signing the Multisig Participation Agreement, providing accurate and complete information through the designated secure process, and satisfying the same applicable legal and bylaw obligations as other stewards before taking office. I will disclose material conflicts and cooperate with the published eligibility and review process. I understand that withdrawal, refusal to complete required onboarding, or a final finding of ineligibility under that process forfeits my eligibility for appointment, and the next qualifying candidate may be considered under the election rules. If appointed, I will exercise independent judgment and fulfil the responsibilities of the role.\n\n**Accepted by:** candidate public name and public account or wallet confirming acceptance.\n\n**Date:** UTC date.\n\nThe checks include legal capacity and conflicting obligations (\u00a7\u00a72.1.1\u20132), applicable sanctions restrictions (\u00a72.1.3), the convictions or findings of liability specified in \u00a72.1.4, and the blockchain knowledge and experience required by \u00a72.1.5. References to \u201cgood character\u201d mean these identified eligibility requirements and any specifically identified applicable legal requirement; they do not authorize a subjective reputation or political-alignment test.\n\nBefore candidate voting, publish the full checklist, secure submission route, named person or body responsible for the initial eligibility determination, and the independent person or body reviewing a disputed determination. Publish their respective roles and the review procedure. Apply the same criteria to every candidate. Candidates must supply requested onboarding documents within 14 calendar days after receiving the complete requirements and a secure submission route. Give at least seven calendar days to answer an adverse assessment or correct a remediable omission. Publish any reasonable extension and its basis. Delay by the Foundation or its reviewer is not candidate refusal or failure. Identity documents and protected background-check information must remain private.\n\nCandidates must exercise independent judgment, without pledging support to an existing director or a predetermined finding about past conduct.\n\n## Candidate votes\n\nAllow seven days after nominations for public questions. Before voting, publish the candidate list, appointment route and tested membership and threshold changes. Publish authorised, non-confidential summaries of eligibility concerns and the candidate\u2019s response, without disclosing protected identity documents, background-check information or confidential deliberations. Any disqualification must cite an objective requirement and allow a response.\n\nBefore the ballot batch enters voting, publish the required appointment approvals, the eligibility reviewer and review process, and the secured deposit funding. Identify any later bylaw amendment or Charter provision affecting the appointment. If a required step remains unresolved, publish the specific obstacle and proposed resolution.\n\nFor this election, the proposal author will coordinate one non-executable proposal per candidate and an option to appoint none and reopen nominations. Publish the authorized submitter address and complete ballot register before funding the batch into voting; each proposal must link both this process and the register. Only registered proposals count.\n\nUse equal voting periods starting within one hour across the complete batch. If this condition is missed, rerun the complete ballot. Determine the result only after every proposal closes.\n\nThe election rules are:\n\n1. Voters may vote YES for every candidate they consider suitable. This is approval voting; there is no one-candidate-only restriction.\n2. Each option must pass Terra's normal governance requirements to qualify. NO, NO WITH VETO and ABSTAIN retain their normal effects.\n3. Among qualifying candidates, the candidate receiving the greatest absolute amount of final YES voting power is provisionally selected, subject to completing the required onboarding. Use voting power, not wallet count or YES percentage.\n4. If the reopen-nominations option passes and receives at least as much YES voting power as the leading qualifying candidate, no candidate is selected. If no candidate qualifies, reopen nominations.\n5. An exact tie between leading candidates triggers one runoff including those candidates and the reopen-nominations option, using the same rules. If no unique candidate wins, reopen nominations.\n6. **If the leading candidate withdraws, refuses the required KYC or other onboarding, or is finally found ineligible under the published requirements, that candidate forfeits eligibility for appointment in this election. The next-highest qualifying candidate is then considered under the same rules.** A final adverse determination requires a documented, specific basis and completion of the response/review process. Unresolved allegations or delay caused by the Foundation do not justify forfeiture.\n7. Reapply the passing-proposal, eligibility, reopen-nominations and tie rules after each exclusion. The successor must have passed their own candidate vote and must complete the same checks. If the passing reopen-nominations option equals or exceeds that successor's YES voting power, or no qualifying candidate remains, reopen nominations. Votes remain on the public record; votes for an excluded candidate are not transferred to another candidate.\n8. If a runoff was needed but its candidates are later excluded, return to the original ballot's remaining qualifying candidates and apply these rules again. A candidate who failed the runoff's normal governance requirements is also excluded. If the reopen-nominations option already won the runoff, the election has ended and nominations reopen. The limit of one runoff per election remains; an unresolved later tie reopens nominations.\n\nDelegators must vote separately on each proposal where they want to override their validator's vote. Voting on one candidate does not override the other ballots.\n\n## Treasury funding of nomination-vote deposits\n\nThe Phoenix Treasury will pay the required governance deposits for every registered candidate proposal, the reopen-nominations option and any runoff or replacement ballot conducted under this process, including future elections governed by the standing rule below. Candidates will not be required to fund these deposits personally.\n\nFunding is limited to the minimum deposit required for each registered proposal, after accounting for deposits already supplied by others. Before each batch is submitted, publish the number of proposals, required deposit per proposal and total Treasury funding, and complete the applicable Treasury approvals. This text proposal does not itself transfer funds or bypass the signing and execution requirements in [\u00a73.1.3.2(c)][bylaws-quorum].\n\nAll returned Treasury-funded deposits must return to the Treasury. If an authorized submitter receives a refund, they must remit it to the Treasury and publish the transaction. Deposits not returned under Terra's governance rules are a Treasury cost, not a personal cost imposed on candidates. Publish a reconciliation of amounts deposited, returned and not returned for each batch.\n\n## Completing the appointment\n\nWithin seven calendar days of this proposal passing, the Foundation is asked to identify those responsible for onboarding, deposit funding and appointment, and the approvals needed to complete them. Any objection should identify the specific bylaw, legal or technical requirement and a proposed resolution.\n\nAfter selection and completion of onboarding, the Foundation is asked to execute the membership and threshold changes within seven calendar days, then publish the transaction and updated Schedule 3 under [\u00a73.2.1.4][bylaws-schedule]. If implementation remains incomplete, publish the outstanding step and expected completion date through an authorized summary consistent with [Article 5][bylaws-confidentiality].\n\nThis proposal uses the existing board-expansion route and requests the corresponding Schedule 3 update. The standing election amendment below requires adoption under [\u00a77.3][bylaws-amendment], subject to applicable governing documents and veto requirements. If any further amendment or waiver is needed specifically for this appointment or voting configuration, identify its exact text and obtain the applicable approval. This vote grants no unspecified waiver. The election rules and timelines are proposed requirements; they are not presented as provisions already contained in the published bylaws.\n\n## Future director appointments: specific bylaw amendment\n\nThe community election procedure should also apply when a director leaves or an additional seat is lawfully created. This proposal therefore approves the following addition to **\u00a72.2.3.2**, for adoption under \u00a77.3:\n\n> **Community selection of subsequent Directors**\n>\n> Every subsequent appointment of a Director, including an appointment to fill a vacancy or an additional seat, shall first undergo public nomination and selection through Terra Governance using the election procedure approved by this proposal, or a replacement procedure expressly approved by Terra Governance. This requirement includes temporary and interim appointments.\n>\n> Each election shall be separately announced, identifying the seat, election coordinator and nomination timetable. Nominations shall remain open for 14 calendar days from the announced opening date, followed by at least seven calendar days for public questions before candidate voting. The approved rules for candidate declarations, eligibility checks and review, separate candidate ballots, reopening nominations, ties, succession following disqualification, and Treasury-funded deposits shall apply. Where several seats are vacant, fill them through separately identified, sequential elections using the approved single-seat procedure. A person already serving as a Director may not fill a second seat.\n>\n> The selected candidate must satisfy Articles 2.1 and 2.4.3.1 before appointment. Appointment shall then be completed through the Stewardship Multisig upgrade required by Articles 2.2.3.2 and 2.4.2.2. Following a final result and completed onboarding, the BORG shall seek to complete appointment within seven calendar days or publish an authorized summary of the remaining requirement and expected completion date.\n>\n> This requirement does not end or renew any serving Director\u2019s term, authorize additional seats, or change the voting threshold for a different board configuration. Amendment or waiver of this community-selection requirement requires express Terra Governance approval in addition to the approvals required by Article 7.3.\n\nAdd the following sentence to **\u00a72.4.2.2**:\n\n> Appointment to the Stewardship Multisig as a Director is also subject to the community-selection requirement in Article 2.2.3.2.\n\nFor adoption, the amendment must identify this governance proposal by its on-chain ID and preserve an immutable copy of its election procedure. Publish the adoption record, effective date and updated bylaws under [\u00a71.5][bylaws-publication]. Until validly adopted, the standing requirement must not be represented as already legally operative. The initial fifth-director selection remains subject to the existing appointment requirements described above.\n\nThis is a standing rule for director selection. It leaves existing directors in office and requires an election even for a temporary or urgent vacancy.\n\n## Voting on this process proposal\n\n**YES:** Approve the nomination and selection process, Treasury-funded ballot deposits, and appointment of the selected eligible candidate as a fifth equal director with three affirmative multisig approvals required out of five. Also approve the exact additions to \u00a7\u00a72.2.3.2 and 2.4.2.2 above requiring community elections for future director appointments, for adoption under \u00a77.3.\n\n**NO:** Oppose this proposal, including its election process, board configuration or standing election requirement.\n\n**ABSTAIN / NO WITH VETO:** These retain their normal Terra governance meanings and effects.\n\n## Precedent and adaptation\n\nOsmosis used a process proposal followed by separate option votes for its April 2022 bridge selection: [205](https://www.mintscan.io/osmosis/proposals/205) and [206](https://www.mintscan.io/osmosis/proposals/206). This adaptation retains ordinary Terra pass requirements and uses an exact-tie runoff, rather than Osmosis's special quorum and runoff rules.\n\nBylaw references are to the published Phoenix Foundation bylaws, which state that they were adopted on 22 December 2025. Before candidate voting, the implementation plan must identify the effective Charter, any subsequent bylaw amendments and other governing documents that affect the appointment or adoption of the standing election requirement.\n\n[bylaws-board]: https://raw.githubusercontent.com/phoenix-directive/docs/main/Phoenix%20Foundation%20-%20Bylaws.pdf#page=6\n[bylaws-appointment]: https://raw.githubusercontent.com/phoenix-directive/docs/main/Phoenix%20Foundation%20-%20Bylaws.pdf#page=7\n[bylaws-onboarding]: https://raw.githubusercontent.com/phoenix-directive/docs/main/Phoenix%20Foundation%20-%20Bylaws.pdf#page=8\n[bylaws-quorum]: https://raw.githubusercontent.com/phoenix-directive/docs/main/Phoenix%20Foundation%20-%20Bylaws.pdf#page=15\n[bylaws-conflicts]: https://raw.githubusercontent.com/phoenix-directive/docs/main/Phoenix%20Foundation%20-%20Bylaws.pdf#page=23\n[bylaws-confidentiality]: https://raw.githubusercontent.com/phoenix-directive/docs/main/Phoenix%20Foundation%20-%20Bylaws.pdf#page=24\n[bylaws-amendment]: https://raw.githubusercontent.com/phoenix-directive/docs/main/Phoenix%20Foundation%20-%20Bylaws.pdf#page=27\n[bylaws-principles]: https://raw.githubusercontent.com/phoenix-directive/docs/main/Phoenix%20Foundation%20-%20Bylaws.pdf#page=3\n[bylaws-schedule]: https://raw.githubusercontent.com/phoenix-directive/docs/main/Phoenix%20Foundation%20-%20Bylaws.pdf#page=17\n[proposal4853]: https://terra2.tdrsys.com/cosmos/gov/v1/proposals/4853\n[proposal4816]: https://terra2.tdrsys.com/cosmos/gov/v1/proposals/4816\n[founding]: https://github.com/phoenix-directive/docs/blob/7cebbd26048f0e1568a2aed55177090b90788d8b/common_backup/2024-06-29_23826_the-phoenix-directive-updated.md\n\n[bylaws-publication]: https://raw.githubusercontent.com/phoenix-directive/docs/main/Phoenix%20Foundation%20-%20Bylaws.pdf#page=4\n[threshold-source]: https://github.com/DA0-DA0/dao-contracts/blob/v2.4.0/contracts/proposal/dao-proposal-single/src/proposal.rs#L135-L157\n",
+    "metadata": "https://gist.github.com/PFC-developer/e3ac3425ef97b0e4df3d1191d9e8fdc8/7a0554a86ae595bda227e2731e46a6949983e726",
+    "messages": []
+  },
+  {
+    "id": 4856,
+    "title": "Removal of 0xPhilipp and a controlled transition",
+    "status": "PROPOSAL_STATUS_PASSED",
+    "proposer": "terra1hr7svdp2rga9vf3ry95sx7g5wyspgwmg94qac8",
+    "submit_time": "2026-11-17T14:19:34.411489073Z",
+    "voting_start_time": "2026-11-17T14:24:37.688877709Z",
+    "voting_end_time": "2026-11-24T14:24:37.688877709Z",
+    "final_tally_result": {
+      "yes_count": "127139171304985",
+      "abstain_count": "65382705614151",
+      "no_count": "17173044418904",
+      "no_with_veto_count": "37515827777458"
+    },
+    "summary": "# Proposal 1 \u2014 Removal of 0xPhilipp and a controlled transition\n\nIn this proposal, **PD** means the Phoenix Foundation and its relevant PD Stewardship officeholders. This proposal is independent of Proposal 2. Passage establishes the community mandate; legal removal and contract changes require their applicable implementation steps.\n\n## Decision requested\n\nWithdraw confidence in 0xPhilipp as a Foundation director and direct his removal from that office and the Stewardship Multisig through the applicable lawful procedures. Approve the exact limited transitional amendment in Appendix A and direct PD to carry out the implementation work below. This is a prospective confidence decision, not a finding of fraud, unlawful profit, liability or criminal conduct. It neither exonerates other directors nor determines the outcome of any investigation.\n\nThe published [bylaws] establish separate corporate and technical steps. This proposal cannot use this amendment or any powers proposed in Proposal 2 to authorize its own adoption, removal or activation. PD must establish and pursue the lawful implementation route after passage. An unresolved legal or technical step must be identified and addressed through the implementation process below.\n\n## 1. Post-vote directions to PD\n\nThe \"Passage Date\" is the date this proposal is recorded as finally passed on chain. From that date, PD is directed to start implementation work within its existing lawful authority and publish progress weekly. Within 21 calendar days of passage, publish an implementation dossier covering the records, route, schedules, appointments, funding and completion dates specified in this section and Section 3. The Board is responsible for coordinating the response with the relevant records custodians and publishing the responsible implementers. This community reporting deadline starts at passage and does not wait for bylaw adoption, the appointment of counsel, or a preferred set of records. Where a required item is unavailable, identify its custodian, the request made, the exact gap, next action, responsible person and dated completion plan. Missing material is not deemed supplied.\n\nWithin seven calendar days of passage, PD must publicly acknowledge the passed decision, name the responsible implementers and confirm that it will comply with the mandate through the applicable lawful procedures and provide the required documents and implementation response within 21 calendar days of passage. The acknowledgement records the community decision; it is not a second approval or an opportunity to reopen its merits. Late or withheld acknowledgement does not postpone or restart the 21-day deadline. A specific legal or technical obstacle must be identified and handled under Section 5, with unaffected work continuing.\n\nThe dossier must publish the effective Charter and relevant amendments, or an authorized explanation of any publication restriction with the operative provisions made available for independent verification. Identify the exact removal and amendment instruments, applicable thresholds and vetoes, legal-effective-date rules, required notices, authorized signers, and required contract transactions. Seek independent Cayman advice on the interaction of \u00a7\u00a72.2.6, 2.4.4.1, 2.4.5, 7.2 and 7.3 and the participation agreements. A routine contract membership transaction and a blockchain software upgrade are different mechanisms; establish which is actually required. No unspecified system upgrade is approved.\n\nIdentify the person or office with standing to instruct counsel and pursue the applicable notice, arbitration, corporate or court process if signatures are withheld, including a lawful alternate for conflict or refusal. Seek and publish the acceptance, independence disclosures, scope and quotations of technical and conflict/commercial reviewers, counsel and an enforcement coordinator. State records-access arrangements, capped costs, the proposed funding source, existing funding authority and any further approval required. The conflict reviewer's remit includes historical \u00a74.6.2 records, disinterested participation approvals and disputed milestone/commercial evidence, with lawful access and response rights. One qualified provider may cover more than one remit if its competence and independence are established. These appointments do not depend on Proposal 2. A new title or community designation alone supplies neither legal standing nor signing authority.\n\nPD may obtain records, request quotations and perform preparatory work within existing authority. A paid engagement may proceed only within a specific existing valid budget and approval route that covers it, with the required disinterested approvals. This proposal appropriates no unspecified amount and authorizes no unfunded commitment. Where further funding or appointment approval is needed, PD must publish the proposed provider, scope, amount or cap, duration, funding source and approval route within the same 21-day period and promptly put the specific request to the competent approver, including Terra Governance where required. Missing funding does not suspend records disclosure, available preparatory work or weekly reporting.\n\nUse an existing competent, disinterested authority for independent appointments. If none is available, put the provider and bounded engagement to Terra Governance for express selection and obtain any required legal approvals. Subjects of the review may supply records and request quotations but may not control substantive reviewer selection, findings, publication, dismissal or fee releases. Required formal signatures are distinct from those discretionary decisions. An incomplete appointment or funding process does not postpone an otherwise lawful removal, amendment, election or transfer that can safely proceed without it; identify any genuine dependency on the affected act specifically.\n\nThe 21-day dossier must also identify the lawful contingency for too few disinterested signers, refusal to execute, or resignations or disqualifications leaving fewer than three directors. State the existing authority, authorized actors and necessary approvals. If no such route is available, disclose the precise missing authority and promptly seek the specific further approval; do not invent a lower quorum or suspend an existing duty to resign.\n\nThe dossier is an implementation record produced after passage, not an undisclosed document incorporated into this vote. It may specify factual details and conforming execution steps within this mandate; it may not change the removal decision, eligible successor arrangements, powers, thresholds, safeguards, expenditure authority or deadlines. Publish the dated versions and exact instruments before using them. Any material departure or additional authorization requires a fresh express governance decision and applicable legal approvals. If no lawful route is available for an act, publish the specific obstacle and proposed lawful alternative under Section 5; do not substitute a different policy privately.\n\nThe adopted instruments must expressly give Sections 1\u20135 and Appendix A their intended legal effect and identify the persons they bind; adoption of the quoted threshold clause alone is insufficient. Until those steps are completed, the post-passage directions are the community's mandate to PD to act through its existing powers. Amendments and contracts take legal effect through their applicable adoption and execution procedures. The \"Adoption Date\" is the objectively evidenced date on which the last required approval, consent, notice or other condition for those instruments' effectiveness is completed, subject to independent verification and any competent authority's jurisdiction. Publish the event and evidence promptly; delayed publication does not postpone or restart a clock. The broader \"Transition Period\" runs from that Adoption Date until the authorized removal, scheduled handover and community appointments restoring the five-director target are completed, evidenced separately and independently checked. The new Section 4 transaction controls apply throughout this period, including when four or five directors serve; they then cease unless separately adopted as continuing rules. Existing \u00a74.6.2 and other pre-existing duties remain in force. The 60-day discretionary period may end much earlier; an incomplete handover never extends it. Handover, accrued reporting and enforcement duties survive until discharged or lawfully varied. The Passage Date reporting mandate is not postponed by any of these later events.\n\nPublish the case in this proposal and invite 0xPhilipp to respond during discussion and the on-chain voting period. Publish his response or a faithful linked summary alongside the proposal, identify disputed facts and permit factual corrections without silently changing the operative text under vote. Non-response does not establish an allegation. Preserve any notice and response rights required for legal removal, earned contractual rights, accrued rights including any applicable indemnity, and lawful confidentiality. A subsequent independent review must give affected persons at least seven calendar days to respond to proposed adverse findings; it does not presume this confidence vote established wrongdoing.\n\n## 2. Removal, elections and continuity\n\nBegin lawful preparatory removal steps promptly after passage. Once the resolution has been validly adopted under the existing instruments, begin any remaining approved removal steps within seven calendar days and complete them without undue delay by the dated implementation timetable published under Section 1. The timetable may allow only the time reasonably necessary for identified legal or technical requirements; it cannot confer a discretionary right to defer removal. Publish the legal effective date, membership-removal transaction, revised Schedule 3 and verification evidence separately. Disclose and remedy any gap between legal removal and technical removal. Do not transfer private keys; replace authority through authorized transactions and secure credential rotation.\n\nPreserve proposal [4855]'s election rules, existing nominations, completed stages, eligibility and onboarding requirements, Treasury deposit approvals and refund accounting. Do not restart the fifth-director process. Its specific seven-day appointment timetable after selection and onboarding is unchanged. Within seven calendar days of effective removal, announce the separate replacement-seat timetable. Multiple vacancies are filled by separately identified, sequential elections. Incumbents execute the community-selected eligible candidate's appointment; they do not choose substitutes.\n\nIf the fifth director joins before removal, removal normally leaves four directors and requires at least three approvals thereafter. If removal leaves three, the ongoing 4855 election supplies the next serving director, and the separate replacement election fills the remaining seat. A delay or dispute in one process does not erase a valid result in the other. Any different composition requires a separately authorized plan. Two-member governance is not authorized.\n\nBefore removal, verify continuity arrangements for chain/security operations, Treasury access, incident response, records and contract administration. Identify accepted operators, access requirements, funded obligations, backup coverage and transition steps. No outgoing director is compelled by this vote to provide indefinite or unpaid services. Any continuing engagement requires independently approved, bounded terms and the conflict controls below.\n\n## 3. Original handover commitments and completion\n\nPreserve the [TLA launch commitment]: contract administration was to transfer to PD Stewardship after one month and contract ownership after three months. The source describes ownership permissions over technical configuration; it does not establish ownership of all software, intellectual property or independent ERIS infrastructure. This resolution neither waives that commitment nor retrospectively approves a departure from it, and preserves any associated rights and obligations without pre-judging their legal enforceability. Any claimed prior amendment must be identified with its approving authority and evidence.\n\nAny proposed variation must separately identify the contracts, powers, assets, reasons, original commitment and exact change, and obtain the applicable express governance and legal approvals. Treasury investment alone does not establish protocol ownership. A general label such as \"ERIS-owned infrastructure\" does not determine whether administrative permissions were promised for transfer. This proposal authorizes no blanket return of administration or new Treasury exposure.\n\nWithin 21 calendar days of passage, PD must publish a contract-by-contract schedule stating: chain and address; code/version; migration administrator; internal owner; controllers; pending transfers; role-granting and upgrade permissions; current holder and evidence block/time; direct and indirect control paths; intended successor; basis for transfer; required transaction, approvals and acceptance; dependencies; and independent verification tests. Identify uncertain attribution or disputed scope explicitly and provide the Section 1 completion plan for missing entries. The schedule documents the original commitments and this mandate; it cannot create a new entitlement to unrelated assets or waive an existing commitment. Do not label an incomplete or historical schedule as current or verified. Preserve off-chain credential/access dependencies in a secure counterpart with a useful public summary. Verify the relevant entries before executing the corresponding transfer.\n\nThe same 21-day schedule must explicitly cover TLA global configuration and the Treasury and v3 contracts used by the Foundation, where applicable. Trace who can change owners, administrators, role grants, fee settings, asset destinations or upgrade permissions, including through shared configuration contracts. Identify retained privileged control and its basis; a transfer of one local role is not evidence that upstream control has also transferred. Inventorying a contract does not establish a right to take ownership of it.\n\nFor each in-scope deployment, record the matching source repository and commit, deployed code identifier and checksum, build instructions and toolchain, licence, operating documentation and maintenance dependencies. Identify whether the Foundation and an independent replacement operator have the access and rights needed to inspect, reproduce, maintain and, where authorized, upgrade it without continuing dependence on the outgoing provider. Publish materials where rights permit; explain restrictions and provide lawful independent verification of protected material. A missing public repository alone does not establish what rights or access exist. Distinguish existing delivery obligations from any new licence or service that would require negotiation and separate approval. Before reporting software handover or independent operating readiness complete, publish the independent verifier's build and operational checks and any unresolved dependency. This is a separate milestone from director removal and permission-transfer transactions.\n\nWithin the same 21-day period, publish a costed contingency plan for unavailable cooperation, code, permissions or operating support. Compare feasible continued operation, replacement operators, migration and orderly withdrawal options; identify Treasury and user-fund exposure, dependencies, costs, funding, timescales, approvals and service risks. If an option is not yet costable, identify the missing evidence and a dated plan to obtain it. Explain whether any option would require reconsidering the Alliance or its incentives. Put any proposed material change to Treasury exposure, custody, protocol arrangements or Alliance incentives to Terra Governance with its exact scope and required lawful approvals. This planning direction authorizes no automatic withdrawal, shutdown, incentive change, new commitment or waiver of an existing handover claim. Continue unaffected implementation and weekly reporting; the plan does not postpone removal or extend temporary authority.\n\nComplete scheduled transfers within 30 calendar days of valid adoption, subject to identified lawful prerequisites and the enforcement process below. Publish each transaction and a fresh independent check that the predecessor retains no direct or indirect privileged route to restore or override the transferred authority without fresh authorization. Trace upstream administrators, role-granting contracts, successor multisig control and pending ownership claims. Preserve evidence of completed transfers and exceptions. This is a bounded verification of the specified control paths, not a guarantee against every vulnerability or unknown key compromise.\n\nRemoval from office, removal from the multisig and completion of the wider handover are separate milestones. Do not delay reporting a valid removal merely because a separate handover remains disputed; do not report the overall handover complete while scheduled authority remains outstanding. Publish unresolved acts, responsible parties, the specific obstacle, remedy and completion date, and pursue the approved enforcement route. A report alone does not satisfy the transfer duty.\n\n## 4. Conflicts and spending during the transition\n\nWithin seven calendar days of valid adoption, every director exercising transition authority must publish a declaration of ongoing material financial conflicts, the dated disclosures previously made to both Board and community, the majority-of-disinterested-directors approval for continued participation under \u00a74.6.2, and its conditions. The register covers project ownership, paid roles, validator operations, commissions, protocol fees and other material economic relationships relevant to Foundation decisions. State when a required record cannot be located; a new disclosure does not prove earlier compliance, and visible transfers alone do not establish adequate disclosure. Protected material goes to an authorized independent reviewer, with a useful public summary.\n\nApply the existing \u00a74.6.2 according to its terms, including awareness of an ongoing material conflict and its resignation requirement unless the disclosure and continued-participation conditions are met. Give an affected director an opportunity to supply the records and respond. Distinguish absence of evidence from an established failure. A notice under this proposal does not itself remove a key, adjudicate past liability, or erase a past failure through later approval. If the applicable rule requires action, publish that action and its lawful implementation route. Proposal 2 is not a prerequisite to existing duties.\n\nFrom valid adoption, a beneficiary may not approve their own project budget, milestone acceptance or payment release. Any new discretionary grant, increased fee, Treasury allocation or payment amendment benefiting a director or a business they own, control or materially benefit from requires public conflict disclosure, stated commercial justification and the applicable disinterested approvals. Affiliation alone is not proof that all transactions are improper. Approval to remain a director is distinct from approval of a transaction; neither supplies the other's threshold.\n\nDuring the three-director interim configuration, new related-party funding, increased director compensation and new long-term commitments are prohibited. Existing enforceable obligations and minimum essential continuity arrangements require documented necessity, bounded duration/cost and independent approval; they may not be used to relabel a new grant, increase or extension. If a genuinely necessary new arrangement falls within a prohibition, obtain a separate specific community authorization and required legal approvals before committing it. Identify the contracts and limits in the continuity dossier rather than leave \"long-term\" or \"essential\" open-ended.\n\nRecusal never lowers the applicable approval requirement. If the required approvals cannot be obtained, use an available lawful contingency or disclose the missing authority and seek a specific further authorization; no beneficiary may count their own signature or grant an exception. No transaction is authorized merely because an independent reviewer considers it reasonable.\n\n## 5. Accountability and refusal\n\nThe responsible implementer must promptly publish any material obstacle or missed deadline, identifying the unfinished act, responsible officeholder, precise obstacle, evidence and remedy. This reporting direction covers the post-passage implementation work as well as acts following legal adoption. The notice refers any claimed obstruction to the appointed assessor; the independent coordinator must promptly transmit available records and initiate the referral even if the implementer withholds a notice. Until those appointments are available, the Board must publish the referral and appointment requests and notify the standing Supervisor and secretary within their existing remits. Their receipt gives them no additional signing power. Record disagreement fairly; a missed deadline alone does not prove bad faith. Continue unaffected work and report weekly until completion.\n\nThe independently appointed legal or technical specialist must publish an assessment or specific provisional assessment within 21 calendar days after identification of the obstacle or the missed implementation deadline, whichever occurs first. Where no obstacle has been identified, assess the unfinished act and the available explanation for non-completion. Within that same 21-day period, refer any unresolved refusal or obstacle requiring a legal remedy to independent Cayman counsel and publish an authorized explanation of the proposed next step and timetable. These are concurrent requirements, not successive extensions. Withholding notice, referral or records, or delivering a late assessment, does not postpone either deadline. The funded engagement must provide records access and an alternate if the first assessor is unavailable or conflicted. Missing records must be identified in a provisional assessment and pursued. Publish any unavoidable delay and revised delivery date; delay is not automatic approval or an excuse to abandon the act. Follow any applicable \u00a77.2 notice/arbitration requirements and any competent court process; do not assume all disputes can go directly to court or that an emergency Supervisor can replace a signature. This assessment period does not extend an implementation deadline or the temporary authority in Appendix A.\n\nA bylaw restriction does not itself establish that an agreement with a third party is void; use actual transaction controls and appropriate contractual terms, and obtain advice on any attempted unauthorized act. No enforcement mandate is an unlimited spending authority. Apply Section 1's budget and approval rules to advice, assessment, litigation and recovery. If independent appointment or funding is still unavailable at an assessment deadline, PD must publish the unavailable item, requests made, quotations or refusals received, proposed lawful next step and dated completion plan. That status report is not an independent assessment or completion of the obligation; the open item remains subject to weekly reporting and further community direction. No private-key takeover, asset seizure or unspecified chain intervention is authorized.\n\n## Appendix A \u2014 Exact temporary bylaw addition and Schedule 3 instruction\n\nAdopt this Article through the current \u00a77.3 and any applicable constitutional/contractual requirements. Incorporate its configurations and restrictions in Schedule 3. It has independent effect if Proposal 2 fails. If Proposal 2 is adopted, these specific transition provisions remain subject to their own scope and spending limits; general language in either proposal does not enlarge them.\n\n> **3.2.1.8 One-time community-authorized transition.** The \"Transition Decision\" is the single Terra Governance decision approving initial adoption of this Article, identified by its final on-chain ID and immutable text in the adoption record. This Article applies only to the removal and transition specified in that decision. It does not authorize a future reduction of Board size or threshold.\n>\n> **(a) Approval requirement.** All directors must approve until a fourth director is appointed, after which three approvals are required. The removal, this amendment and any corresponding configuration change must be validly authorized and executed under the rules then in force. All election and onboarding requirements remain unchanged. The adoption record shall state when the three-director transition begins; that is the activation date for the spending limits below.\n>\n> **(b) Membership changes.** Upon the fourth director taking office, membership and configuration shall be updated together to require at least three affirmative approvals out of four; upon the fifth, at least three out of five. If the specified removal leaves four directors, three approvals are required. This Article does not authorize operation with fewer than three directors. Recusal, formal abstention, weight changes or an earlier proposal snapshot shall not reduce the applicable affirmative-approval minimum.\n>\n> **(c) Permitted business.** Interim acts are limited to the approved mandate, existing valid budgets, conflict controls and the continuity schedule published under the Transition Decision's implementation directions, and faithful execution of specifically approved community decisions through their lawful procedures. A later schedule records permitted execution details; it cannot enlarge the approved powers, expenditure authority or exceptions. Incumbents may not select replacement directors, alter the election process, increase director compensation, grant new related-party funding or incur new long-term commitments. A separate specific community approval and all applicable legal approvals are required for an exception; an incumbent's own determination of necessity is insufficient.\n>\n> **(d) Expiry.** Discretionary interim authority expires 60 calendar days after activation, or earlier when the fourth director takes office. Continuing discretionary authority beyond day 60 requires fresh express Terra Governance approval specifying its fixed duration, powers and controls, followed by applicable legal adoption. Expiry does not change the approval requirement or remove the limited caretaker permission in paragraph (e). No deadline restarts because of a delayed report, a new resolution, a changing signer or adoption of another general governance proposal.\n>\n> **(e) Caretaker permission.** While exactly three directors remain after day 60, all directors must approve, and caretaker acts are limited to completing the already approved election and onboarding, installing the community-selected eligible director, performing necessary security work and discharging enforceable existing obligations within the permitted scope and controls in paragraph (c) and the published continuity schedule. The later schedule cannot add a discretionary power or new spending authorization. No discretionary investment, new grant, increased compensation or new related-party commitment is permitted. Publish weekly evidence of each caretaker act and outstanding appointment step. This permission ends at the fourth appointment, cannot operate with two directors, and cannot be enlarged by calling discretionary business \"security\" or \"continuity\".\n>\n> **(f) Verification and enforcement.** Before activation, publish and test the required transactions and controls, including old proposal snapshots, abstentions, recusals, simultaneous membership/threshold changes, the 60-day restriction and custody of any unrestricted execution path. Distinguish restrictions enforced by code from duties enforced through governance or law. A bylaw alone does not disable a transaction the code still permits. Identify any residual technical ability to act outside the mandate and the independent monitoring and funded remedy; do not represent it as technically prevented. Publish a renewal or exit plan by day 45 without delaying elections. Any materially unsafe or unresolved activation dependency must be corrected through the valid route before execution.\n\n## Reasons and responses\n\nThe confidence case concerns handling of concentrated approval power, outstanding handover commitments and beneficiary participation in approval. It is contestable. Voters may prefer to complete the fifth-director election and assess the Board before removal; this proposal makes that choice explicit and does not delay the election to secure a three-director interval.\n\n[A272] sought removal of another director and a 60% setting. It failed. A 2-of-3 configuration is not itself misconduct. This proposal requires all remaining directors to approve until a fourth director is appointed. [A291]'s proposed requirement for community approval before reducing the Board to three was a relevant safeguard supported by 0xPhilipp and MB; this proposal seeks such express approval. He also [offered a voting restriction] under which he would vote only NO or ABSTAIN during a three-member interim Board, except for onboarding. That proposed safeguard should be acknowledged; the offer alone does not establish a binding or technically enforced restriction. Timing or aligned votes alone do not establish motive.\n\nAt the 14 November 2026 01:44 UTC evidence capture, [A296] was rejected with 50/100 YES from Rose and Vini; neither 0xPhilipp nor MB had a recorded ballot. Absence is not a NO vote, abstention or proof of motive. At that capture #4855's seven-day implementation-owner deadline had not expired. This dated snapshot is background, not a claim that a later deadline was breached. PD's post-passage report must include subsequent status and explanations relevant to implementation.\n\nThe October [ampLUNA hub and CW20-ICS20 administration transfer] was a genuine partial handover. It must be credited without treating it as proof that every other role was transferred. Original TLA commitments concern identified permissions; their current holders and exact coverage require the schedule above.\n\nOther directors approved Estima's original [A266] grant without 0xPhilipp's vote. He subsequently proposed and voted on [A271]'s 45,000-USDC kickoff release. The 125,000-USDC grant included conditional later milestones; it is not established personal profit or a completed payout. The [Superbolt example] involved three YES votes. [A299]'s setup approval is not proof that funds were claimed. 0xPhilipp [says other directors verified milestones] before releases; obtain and assess that evidence. A later page capture does not establish that no work occurred. The proposal does not independently audit every transaction.\n\nHis [5 November response] raises legal adoption, onboarding, Treasury approvals, factional control and due-process objections. The proposal addresses those concerns through the implementation dossier, the preserved election process, independent review, disinterested approvals and an opportunity to respond. The independent review in Proposal 2 must examine relevant decisions by all directors; removal neither establishes guilt nor terminates rights to respond.\n\n## Voting and interaction\n\nYES withdraws confidence, directs the specified removal and approves the exact limited transition package, safeguards and post-passage directions in this text. It does not approve an unseen future dossier, unspecified expenditure or an alternative constitutional settlement. NO rejects that package; it neither repeals #4855 nor waives existing handover or conflict obligations. ABSTAIN and NO WITH VETO retain ordinary Terra effects. Proposal 2 is a separate choice. This proposal neither requires its passage nor imports its proposed general authority. No later general provision shall enlarge the transition mandate absent an express vote identifying the change.\n\n[bylaws]: https://raw.githubusercontent.com/phoenix-directive/docs/main/Phoenix%20Foundation%20-%20Bylaws.pdf\n[4855]: https://terra2.tdrsys.com/cosmos/gov/v1/proposals/4855\n[TLA launch commitment]: https://github.com/phoenix-directive/docs/blob/7cebbd26048f0e1568a2aed55177090b90788d8b/common_backup/2024-08-12_24385_launching-terra-liquidity-alliance.md\n[5 November response]: https://forum.phoenix.money/t/phoenix-foundation-community-selection-of-a-fifth-director-and-future-appointments/70/4\n[A272]: https://dao.phoenix.money/dao/terra1k8ug6dkzntczfzn76wsh24tdjmx944yj6mk063wum7n20cwd7lxq4lppjg/proposals/A272\n[A291]: https://dao.phoenix.money/dao/terra1k8ug6dkzntczfzn76wsh24tdjmx944yj6mk063wum7n20cwd7lxq4lppjg/proposals/A291\n[A296]: https://dao.phoenix.money/dao/terra1k8ug6dkzntczfzn76wsh24tdjmx944yj6mk063wum7n20cwd7lxq4lppjg/proposals/A296\n[A266]: https://dao.phoenix.money/dao/terra1k8ug6dkzntczfzn76wsh24tdjmx944yj6mk063wum7n20cwd7lxq4lppjg/proposals/A266\n[A271]: https://dao.phoenix.money/dao/terra1k8ug6dkzntczfzn76wsh24tdjmx944yj6mk063wum7n20cwd7lxq4lppjg/proposals/A271\n[A299]: https://dao.phoenix.money/dao/terra1k8ug6dkzntczfzn76wsh24tdjmx944yj6mk063wum7n20cwd7lxq4lppjg/proposals/A299\n[offered a voting restriction]: https://forum.phoenix.money/t/phoenix-foundation-appointment-of-an-emergency-supervisor/47/57\n[says other directors verified milestones]: https://forum.phoenix.money/t/phoenix-foundation-appointment-of-an-emergency-supervisor/47/91\n[ampLUNA hub and CW20-ICS20 administration transfer]: https://chainsco.pe/terra2/tx/86E599263604B396BFB0F35F2F4E505E2EA758B024315B1C055C14994E6242D9\n[Superbolt example]: https://rest-archive.neutron.solva.solutions/cosmwasm/wasm/v1/contract/neutron19v3vnv8u67ynumwpltwnhd6umatjys9atmctwh288ummmlds5gms9efm6h/smart/eyJsaXN0X3ZvdGVzIjp7InByb3Bvc2FsX2lkIjozNSwibGltaXQiOjEwMH19\n",
+    "metadata": "https://gist.github.com/PFC-developer/9d3cebae67b5718b3a74699e40d921d9/f5c703162cb9b08a218dcec67aae6fe645d064dd#file-01-removal-and-transition-md",
+    "messages": []
+  },
+  {
+    "id": 4857,
+    "title": "Community governance and independent Foundation accountability",
+    "status": "PROPOSAL_STATUS_PASSED",
+    "proposer": "terra1hr7svdp2rga9vf3ry95sx7g5wyspgwmg94qac8",
+    "submit_time": "2026-11-17T14:21:47.998703273Z",
+    "voting_start_time": "2026-11-17T14:25:58.963411012Z",
+    "voting_end_time": "2026-11-24T14:25:58.963411012Z",
+    "final_tally_result": {
+      "yes_count": "193813460515089",
+      "abstain_count": "15874219304615",
+      "no_count": "7166656053905",
+      "no_with_veto_count": "7378165172014"
+    },
+    "summary": "# Proposal 2 \u2014 Community governance and independent Foundation accountability\n\nIn this proposal, **PD** means the Phoenix Foundation and its relevant PD Stewardship officeholders. This proposal can operate with the existing directors if Proposal 1 fails. It removes no named director and grants no 2-of-3 permission.\n\n## Decision requested\n\nApprove the exact prospective bylaw changes in Appendix A, lawful alignment of the Foundation's governing instruments, a neutral financial and authority review, and consistent conflict controls for all directors. The purpose is accountable community direction over Foundation affairs while preserving the legal responsibilities, private rights and execution safeguards that cannot lawfully be overridden.\n\nA binding decision requires implementation within the Foundation's lawful authority. It does not require directors to carry out an unlawful act or breach a non-waivable duty. Directors must assess a specific legal or execution obstacle case by case under Article 1.11.5, disclose the affected act and reasons, obtain independent assessment through the approved route, and pursue a lawful remedy while continuing unaffected work. This preserves necessary judgment without creating a general discretion to disregard a passed decision because the Board disagrees with its policy.\n\nThe community decision and legal adoption are distinct events. The proposed final-authority rule does not supply the authority to adopt itself. Until adoption is completed, existing documents and legal requirements remain controlling. The proposed ordinary-governance rule neither declares an emergency nor revives rejected emergency-supervisor proposals.\n\n## 1. Post-vote directions to PD and lawful adoption\n\nThe \"Passage Date\" is the date this proposal is recorded as finally passed on chain. From that date, PD is directed to start implementation work within its existing lawful authority and publish progress weekly. Within 21 calendar days of passage, publish an implementation dossier covering the governing instruments, adoption and enforcement route, review arrangements, contract schedule, funding and completion dates specified in Sections 1\u20133. The Board is responsible for coordinating the response with relevant records custodians and publishing the responsible implementers. This community reporting deadline starts at passage and does not wait for bylaw adoption, counsel or a preferred set of records. If an item is unavailable, identify its custodian, the request made, the exact gap, next action, responsible person and dated completion plan. Missing material is not deemed supplied.\n\nWithin seven calendar days of passage, PD must publicly acknowledge the passed decision, name the responsible implementers and confirm that it will comply with the mandate through the applicable lawful procedures and provide the required documents and implementation response within 21 calendar days of passage. The acknowledgement records the community decision; it is not a second approval or an opportunity to reopen its merits. Late or withheld acknowledgement does not postpone or restart the 21-day deadline. A specific legal or technical obstacle must be identified and handled under the reporting and referral procedure below, with unaffected work continuing.\n\nPublish the effective Charter, later amendments and relevant participation/authority agreements, or an authorized explanation of a publication restriction with the operative provisions made available for independent verification. Identify the precise provisions requiring amendment, exact replacement text, competent approvers, current signing thresholds, vetoes, required consents and filing/notice requirements. Seek independent Cayman advice on compatibility with applicable duties and the existing dispute process. An unproduced instrument must be identified, requested and reported under the implementation process.\n\nSeek an independent adoption/enforcement coordinator, counsel and alternate, and publish their proposed scope, acceptance, independence disclosures and quotations. Identify persons with legal standing, records-access arrangements and the legal funding route. Consider the standing Supervisor, secretary or other competent office according to actual powers; community designation alone does not confer them. Identify the route if incumbents refuse necessary signatures, including applicable Article 7.2 notice/arbitration steps and any competent court remedy. No judicial outcome or substitute signing power is assumed.\n\nPD may obtain records, request quotations and perform preparatory work within existing authority. Paid engagements may proceed only within a specific existing valid budget and approval route that covers them, with the required disinterested approvals. This proposal appropriates no unspecified amount and authorizes no unfunded commitment. Where further funding or appointment approval is needed, PD must publish the proposed provider, scope, amount or cap, duration, funding source and approval route within the same 21-day period and promptly put the specific request to the competent approver, including Terra Governance where required. Missing funding does not suspend records disclosure, available preparatory work or weekly reporting.\n\nThe 21-day dossier must also identify the lawful contingency for too few disinterested signers, refusal to execute, or resignations or disqualifications leaving fewer than three directors. State the existing authority, authorized actors and necessary approvals. If no such route is available, disclose the precise missing authority and promptly seek the specific further approval; do not invent a lower quorum or suspend an existing duty to resign.\n\nThe dossier is an implementation record produced after passage, not an undisclosed document incorporated into this vote. It may identify factual details and conforming execution steps within the approved policy. It may not change the allocation of power, expenditure authority, review scope, thresholds, safeguards or deadlines. Publish its dated versions and exact instruments before use. A material departure or additional authorization requires a fresh express governance decision and applicable legal approvals. Authority to prepare implementing documents does not authorize a different constitutional settlement. Continue implementation steps that do not depend on a further approval.\n\nPD must promptly pursue valid adoption of the exact Appendix A amendments through the existing instruments. The new bylaw duties take legal effect only upon valid adoption of the instruments that make them operative (the \"Adoption Date\"). The adopted instruments must expressly give the resolution obligations and Appendix A their intended legal effect and identify the persons bound. The Adoption Date is the objectively evidenced completion of the last condition required for those instruments to take effect, subject to independent verification and any competent authority's jurisdiction. Publish the evidence and exact date promptly; delayed publication does not change the event or restart a clock. Until adoption, the post-passage directions are the community's mandate to PD to act through its existing powers. Amendments and contracts take legal effect through their applicable adoption and execution procedures. The independent review and funding must use valid engagement instruments and cannot use the proposed new powers to authorize themselves. The Passage Date reporting mandate remains applicable throughout.\n\nAn incomplete reviewer appointment or funding process does not postpone adoption of otherwise valid amendments or other unaffected work. Identify a genuine dependency on the affected act specifically. From passage, PD is also directed to follow the reporting, assessment and referral procedure in Appendix A Articles 1.11.5 and 1.11.7 through existing lawful authority. Pending an independent appointment, the Board must publish requests for assessment and notify the standing Supervisor and secretary within their existing remits. At a 21-day assessment deadline, publish the independent assessment or provisional assessment if available; otherwise publish the missing appointment or funding, requests and quotations, proposed lawful next step and dated completion plan. A Board status report is not an independent assessment and does not discharge the open obligation. Withholding a notice, referral or records does not postpone the deadline.\n\n## 2. Independent financial and authority review\n\nWithin 21 calendar days of passage, PD must seek and publish independent reviewer candidates or a proposed firm/team, qualifications, independence disclosures, written availability or acceptance, proposed engagement terms, quotations, cost cap, funding source and lawful appointing/payment route. Directors and funded projects under examination may supply records and request quotations but may not decide the reviewer's substantive selection, findings, publication, dismissal or fee releases. Use an existing competent, disinterested appointing authority where available. Otherwise put the reviewer and bounded engagement to Terra Governance for express selection and obtain any required legal approvals. Any legally unavoidable formal execution by incumbents must be distinguished from those discretionary powers. Publish any absence of a lawful independent arrangement and the proposed remedy; do not invent an office with no authority.\n\nPursue appointment promptly under existing lawful authority; adoption of the new bylaws is not a reason to delay an otherwise authorized engagement. The target is appointment no later than seven calendar days after the Adoption Date. If a specific funding or appointment approval remains outstanding, publish it and pursue the Section 1 approval route; do not incur an unauthorized commitment or silently reset the target. The engagement must protect independent access to records and direct publication of authorized findings; neither favorable findings nor consent from subjects may condition payment or publication. Removal requires documented cause, an independent determination and an accepted replacement under the same approved process, with preservation of work and funds. Publish conflicts, decisions and reasons. The reviewer receives no power to sign Treasury transactions, seize assets, remove directors or exercise Emergency Supervisor powers.\n\nThe review covers Foundation-controlled funds and authority and relevant predecessor TLA commitments from the published TLA launch commitment dated 12 August 2024 through the Passage Date. Include earlier agreements only where necessary to establish opening balances, continuing obligations or authority relevant to that period, and subsequent transactions only to verify implementation or resolution of an in-scope item. PD must publish the corresponding block/date boundaries and entity/contract inventory within the 21-day implementation response; those factual particulars may not narrow the approved scope. Follow assets and counterparties only to the extent necessary to reconcile that scope. Do not imply an unlimited examination of unrelated private businesses. Preserve relevant records from passage, including off-chain agreements and acceptance records; publish a record-request index and report access denials. The approved access route must cover private documents lawfully, without publishing identity documents, keys or privileged advice.\n\nReconcile approved funding, actual transfers and ultimate recipients where verifiable, paid versus conditional amounts, milestone acceptance, fees and commissions, Treasury investments, liquidity positions, lending collateral, and identified claims and liabilities. Review privileged contract operations against the authority, disclosures and approvals applicable when they occurred. Count each economic transfer once and show internal transfers, refunds, overlapping grants and investment positions separately. Publish the complete in-scope transaction/authority population and explain which items receive detailed testing, the selection method, materiality, excluded records and confidence limits. Distinguish the reviewer's own testing from earlier published analyses. Sampled testing must not be represented as an independent audit of every transaction.\n\nApply the same questions and evidence standards to decisions involving every director and funded team in scope, including decisions critical of or supporting any director. A recorded payment is not proof of personal profit or non-delivery. Approval for continued service, approval of a grant, milestone acceptance, payment execution and actual receipt are distinct events. Consider contemporaneous explanations and test delivery claims; subsequent website captures alone do not establish that work was not performed.\n\nPublish preliminary findings within 30 calendar days and a final report within 60 calendar days of the Adoption Date, not appointment or receipt of a preferred set of records. Before adverse findings are finalized, give affected parties the relevant evidence and at least seven calendar days to respond; a fair opportunity may require reporting an item as unresolved at day 60. The day-60 report must identify established facts, disputed matters, unavailable evidence and further work rather than manufacture certainty or silently extend scope. If appointment, funding or access prevents an independent report at either deadline, PD must publish the exact outstanding item, requests and approvals sought, work completed, responsible person and dated remedy. Such a status report is not an independent review or satisfaction of the reporting obligation. The item remains open, with weekly progress reporting and any further timetable or funding approval made expressly. Any additional funded phase requires specific approval with a cap and deadline; findings may be corrected publicly with a dated explanation.\n\nFor each discrepancy, publish the response, analysis, recommended corrective act and the authorized decision on whether to pursue recovery or enforcement. Qualified counsel assesses legal remedies, limitation periods, standing, costs and contractual rights; the reviewer does not declare automatic clawbacks. Preserve rights and evidence while the competent body decides. Identify who must act, its deadline and any unresolved obstacle. No historical conduct is evaluated as a breach of a new rule that was not in force at the time.\n\n## 3. Conflicts, commitments and public accountability\n\nWithin seven calendar days of the Adoption Date, every current director must publish ongoing material financial conflicts, dated disclosures previously supplied to both Board and community, the disinterested-director approvals for continued participation under existing \u00a74.6.2 and their conditions. This covers project ownership, paid roles, validator operations, commissions, protocol fees and other material economic relationships relevant to Foundation decisions. Publish missing records as missing, and supply protected material lawfully to the reviewer. Provide a response opportunity before an adverse compliance conclusion. Subsequent disclosure or approval is not proof of historical compliance or retrospective absolution.\n\nApply \u00a74.6.2 according to its actual awareness, ongoing-material-conflict, disclosure and majority-of-disinterested-directors conditions, including its resignation requirement where applicable. Participation approval is distinct from transaction approval. New grants, fee increases, Treasury allocations and payment amendments benefiting a director or related business require the new public declaration, justification and independent approval controls in Appendix A once validly adopted. Beneficiaries may not approve their budgets, milestone acceptance or releases. Preserve enforceable obligations and independent approval of bounded essential-service arrangements; resolve insufficient disinterested signers through the actual lawful contingency, not a reduced numerical minimum.\n\nPreserve the original TLA administration-after-one-month and ownership-after-three-month commitments in the [launch document]. They concern specified contract powers, not automatic title to all ERIS infrastructure. This proposal neither waives those commitments nor retrospectively approves departures, and it does not adjudicate contested enforceability. Any variation requires its exact scope and applicable separate approvals. A claim of private ownership alone does not resolve a promised transfer. Within 21 calendar days of passage, PD must publish a contract/control schedule identifying chain/address, code/version, migration administrator, internal owner, controllers, pending transfers, role-granting and upgrade powers, current holder with evidence block/time, direct and indirect control paths, intended successor, original commitment or other transfer basis, required transactions/acceptances, dependencies and verification tests. Identify missing entries under Section 1's reporting rule. Distinguish historical captures and unresolved attribution from verified current state. Verify completed transfers through published transactions and independent post-change checks for any retained direct or indirect privileged route to restore or override the authority without fresh authorization. Credit completed handovers and publish the unfinished scope. The schedule, independent access and review appointment must serve this mandate if Proposal 1 fails; no mutable reference to that proposal supplies or changes the approved scope.\n\nThe same 21-day schedule must explicitly cover TLA global configuration and the Treasury and v3 contracts used by the Foundation, where applicable. Trace who can change owners, administrators, role grants, fee settings, asset destinations or upgrade permissions, including through shared configuration contracts. Identify retained privileged control and its basis; a transfer of one local role is not evidence that upstream control has also transferred. Inventorying a contract does not establish a right to take ownership of it.\n\nFor each in-scope deployment, record the matching source repository and commit, deployed code identifier and checksum, build instructions and toolchain, licence, operating documentation and maintenance dependencies. Identify whether the Foundation and an independent replacement operator have the access and rights needed to inspect, reproduce, maintain and, where authorized, upgrade it without continuing dependence on the outgoing provider. Publish materials where rights permit; explain restrictions and provide lawful independent verification of protected material. A missing public repository alone does not establish what rights or access exist. Distinguish existing delivery obligations from any new licence or service that would require negotiation and separate approval. Before reporting software handover or independent operating readiness complete, publish the independent verifier's build and operational checks and any unresolved dependency. This is a separate milestone from director removal and permission-transfer transactions.\n\nWithin the same 21-day period, publish a costed contingency plan for unavailable cooperation, code, permissions or operating support. Compare feasible continued operation, replacement operators, migration and orderly withdrawal options; identify Treasury and user-fund exposure, dependencies, costs, funding, timescales, approvals and service risks. If an option is not yet costable, identify the missing evidence and a dated plan to obtain it. Explain whether any option would require reconsidering the Alliance or its incentives. Put any proposed material change to Treasury exposure, custody, protocol arrangements or Alliance incentives to Terra Governance with its exact scope and required lawful approvals. This planning direction authorizes no automatic withdrawal, shutdown, incentive change, new commitment or waiver of an existing handover claim. Continue unaffected implementation and weekly reporting. Where Proposal 1 separately applies, this planning duty does not postpone its removal process or extend its temporary authority.\n\nThe Board must maintain the public decision register and circulate an accountability report every four calendar months under Article 1.11.9. Reports must cover Board and community decisions, approvals, commitments, payments, milestone acceptance, conflicts and recusals, implementation status and unresolved earlier decisions. They supplement weekly implementation updates and prompt disclosure of material obstacles.\n\nUnder Article 1.11.10, publish a proposed framework for Board versus Terra Governance approval within 60 calendar days of the Adoption Date, allow at least 21 calendar days for public comment, and submit the exact proposed framework to Terra Governance within 90 calendar days of the Adoption Date. It must distinguish routine execution within an approved mandate from decisions requiring a separate community vote, using financial exposure, purpose, duration, conflicts and control risk as well as spending amounts. Related awards and commitments must be assessed together to prevent splitting. This proposal sets no new spending threshold or expanded delegation before the framework is expressly approved and lawfully implemented.\n\n## 4. Deadlines and independence of the votes\n\nFor this proposal, PD must **acknowledge passage within seven calendar days**, name the responsible implementers and confirm compliance and delivery of the required documents and implementation response **within 21 calendar days of passage**. Both deadlines run from passage. Acknowledgement does not restart the clock or provide a second policy approval.\n\nThe standing rule in \u00a71.11.4 likewise requires acknowledgement within **seven calendar days** and implementation and supporting documents within **21 calendar days of passage**, unless the decision specifies another timetable. Where objectively necessary legal or technical prerequisites prevent completion, publish the evidence, outstanding steps, responsible implementers and a dated completion timetable within that same 21-day period. Disclose material obstacles promptly and continue unaffected work. Articles 1.11.5 and 1.11.7 use a **21-calendar-day assessment and escalation period**, with prompt referral and no successive extensions for assessment and legal escalation. That period does not extend the implementation deadline. The specific seven-day appointments/disclosures, 30/60-day review reports, four-calendar-month reporting cycle and 60/90-day delegation-framework timetable above are express exceptions. The public-comment period for that framework is at least 21 calendar days. #4855's existing specific deadlines remain unchanged. Adoption of this proposal cannot reset another validly applicable clock.\n\nIf Proposal 1 fails or is not adopted, this proposal creates no removal direction or temporary threshold. If Proposal 1 is separately adopted, its approval requirement, restrictions and 60-day discretionary spending limit remain intact. A general duty to implement governance decisions cannot be used to enlarge a restricted interim mandate: a further decision must expressly identify and approve that change and receive required legal adoption. A financial or review obligation common to both proposals is performed once with shared evidence and reconciled costs; the earlier applicable deadline controls and no fee is charged twice.\n\nYES approves the exact bylaw amendments, governance-and-accountability policy, review scope, safeguards and post-passage directions in this text, irrespective of the outcome of Proposal 1. It does not approve an unseen future dossier, unspecified expenditure or an alternative constitutional settlement. NO rejects this package; it neither approves misconduct nor removes existing bylaw duties, handover rights or #4855. ABSTAIN and NO WITH VETO retain ordinary Terra effects. Splitting the votes allows independent choices; it does not turn either text into a self-executing legal instrument.\n\n[launch document]: https://github.com/phoenix-directive/docs/blob/7cebbd26048f0e1568a2aed55177090b90788d8b/common_backup/2024-08-12_24385_launching-terra-liquidity-alliance.md\n\n## Appendix A: Proposed bylaw amendments\n\nThese amendments are part of the proposed YES resolution. They take effect only after the required adoption steps.\n\nTerra Governance has the final say over Foundation governance within the Foundation's lawful authority. The Board must implement passed ordinary and emergency decisions, subject to the specific legal and execution safeguards in Article 1.11.5, without a second discretionary policy approval.\n\nAdopt the replacements and additions below as one package. References are to the [published Phoenix Foundation bylaws][bylaws], adopted on 22 December 2025. The adoption record must identify this proposal's assigned on-chain ID and preserve an immutable copy of this schedule and the election procedure approved in proposal 4855.\n\nInitial adoption must follow the **existing** \u00a77.3, effective Charter and applicable approvals. Obtain any required constitutional amendments and agreement changes; publish their exact text and adoption evidence. A governance vote alone does not establish that those steps have occurred. Sections 7, 9, 10 and 12 of the [Cayman Foundation Companies Act][act] are relevant: the constitution can allocate governance powers, constitutional changes have their own requirements, and bylaws operate subject to the constitution and law. This schedule does not purport to override mandatory law, court orders or protected third-party rights.\n\n**1. Replace \u00a71.4.1 with:**\n\n> **1.4.1 Community mandate.** The BORG shall act in accordance with the Phoenix Directive and the binding decisions of Terra Governance under Article 1.11. Terra Governance is the BORG's highest governance authority within its lawful remit and subject to Article 1.11.5. The Board and other BORG Personnel exercise delegated authority subject to those decisions.\n\n**2. Insert \u00a71.11:**\n\n> **1.11 Final authority of Terra Governance.**\n>\n> **1.11.1 Binding decision.** A Binding Governance Decision is a proposal recorded as finally passed by the Cosmos SDK governance module on the Terra blockchain, under its applicable voting requirements, whose operative text expressly directs, approves, prohibits, amends or reverses a specified matter concerning the BORG, its affairs or assets and rights within its lawful control. This prospective rule applies to decisions finally passed on or after the Adoption Date. The only earlier decisions newly carried forward by this package are this proposal, #4855 and Proposal 1 to the extent separately passed and validly adopted. Record their immutable text, outstanding acts and applicable timetables in the adoption schedule; that record cannot add another earlier decision or enlarge an approved mandate. Bringing any other historical decision within this new rule requires fresh express Terra Governance approval and any applicable legal adoption. No historical vote acquires a new retrospective deadline or finding of breach. Existing independently binding obligations and their deadlines remain unaffected. Both executable and non-executable proposals may qualify; an expressly non-binding consultation does not. A reference to a document does not incorporate later edits. Preserve the final passed text, immutable incorporated documents, proposal ID, result and scope in the BORG records. A material ambiguity, inconsistent instruction or attempted action outside lawful authority follows Article 1.11.5; it is not permission to select a preferred policy privately.\n>\n> **1.11.2 Reserved final authority.** Terra Governance has the final governance decision over the BORG's mandate; director selection and removal; Board size and voting thresholds; Bylaws and governance procedures; budgets, Treasury and Ops Fund policy and specifically directed expenditures; delegation and custody of Foundation authority; and the scope, appointment and removal of oversight roles, subject to Article 1.11.5. A director, Board majority, multisig, Supervisor, Emergency Supervisor, committee, contractor or operator has no independent policy veto over a Binding Governance Decision.\n>\n> **1.11.3 Implementation, not reconsideration.** The BORG and BORG Personnel shall perform the corporate acts, signatures, appointments, removals, transfers and other actions within their authority needed to implement a Binding Governance Decision. Any Board or multisig resolution, ratification, acknowledgement or execution required for implementation is an implementation duty; it is not a second discretionary decision on the merits. Opposition to the proposal, absence from its vote, concern about the proposer's motives, or disagreement with its policy does not excuse non-performance. No individual shall be required to sign a transaction that differs materially from the approved decision or is subject to Article 1.11.5.\n>\n> **1.11.4 Deadlines and publication.** For decisions within Article 1.11.1, unless the decision specifies another timetable, publicly acknowledge the passed decision within seven calendar days of passage, name the responsible implementers and confirm that the BORG will comply through the applicable lawful procedures and provide the required implementation and supporting documents within 21 calendar days of passage. Implement without undue delay and within that 21-day period, and publish the completed acts and supporting evidence. The acknowledgement records the community decision; it is not a second discretionary approval. Late or withheld acknowledgement does not postpone or restart any deadline. Where objectively necessary legal or technical prerequisites prevent completion within the 21-day period, publish within the same period the completed steps, outstanding acts, specific prerequisites and supporting reasons, responsible implementers, and a dated completion timetable. Disclose material obstacles promptly upon identification, continue unaffected work and publish weekly updates until completion. Any claimed obstacle remains subject to Article 1.11.5; a completion timetable may allow only the time reasonably necessary to resolve the obstacle and execute the affected act. Resume affected implementation promptly when the obstacle is resolved. Publishing a timetable does not discharge the implementation obligation, authorize indefinite delay or restart the original clock. For expressly carried-forward earlier decisions, the adoption schedule shall identify the applicable existing timetable or expressly approved prospective timetable; it cannot silently reset an existing deadline or retrospectively create a breach of a new duty. No BORG body may create unnecessary prerequisites, restart completed stages or withhold documents to defeat a decision.\n>\n> **1.11.5 Specific legal or execution obstacle.** No act is required that would breach applicable law or a non-waivable duty, the effective constitution, a binding court order, an enforceable third-party right, solvency restrictions, or correct and safe transaction execution. Directors must continue exercising the judgment required to identify those constraints. Pause only the affected act for the time reasonably necessary to resolve the specific obstacle. Identify the legal provision or concrete technical defect and disclose the obstacle promptly. The adopted enforcement coordinator must promptly refer it to the retained independent assessor. Within 21 calendar days of identification, publish an assessment or a provisional assessment specifying missing evidence and next steps, an authorized summary, the proposed remedy and timetable, protecting privileged material, personal information and exploitable security details. Within that same period, refer any unresolved obstacle and proposed lawful remedy to Terra Governance and the person with standing to pursue the required corporate, contractual, arbitration or court process; where a legal remedy is required, instruct the retained independent Cayman counsel through the approved route. Withholding notice, referral or records, or delivering a late assessment, does not postpone these concurrent requirements. If an earlier deadline applies under Article 1.11.7, it controls. Publish any unavoidable assessment delay and use the accepted alternate where needed. A disagreement with policy alone is not an identified legal or execution obstacle. A required constitutional change must be pursued through its competent process. A missed deadline alone is not a finding of bad faith. No deadline requires an unlawful act, and this assessment period does not itself extend an implementation deadline. A report alone does not discharge the implementation obligation.\n>\n> **1.11.6 Priority and ordinary business.** Final community authority over a subject does not by itself require a separate vote for every routine act within an existing lawful delegation. Prior express community approval is required where these Bylaws or a Binding Governance Decision expressly require it, including director selection, discretionary removal, Board-size or signing-threshold changes and substantive bylaw amendments. Ordinary oversight administration otherwise remains with its competent body, subject to express community decisions and the selection, replacement and independence safeguards of adopted engagements. This Article governs the interpretation of all other Bylaws, including Articles 1.2.2, 1.10, 2.4.3.1, 2.4.5.4, 3.1.1, 3.2.1.5, 3.2.5, 4 and 7.3. Internal policies and arrangements shall be brought into conformity through the necessary lawful approvals. Ordinary business that Terra Governance has not reserved or decided remains delegated under the applicable budget, signing threshold and controls. Article 1.11.10 requires an expressly approved framework to make that allocation clear; preparing it grants no additional authority. Governance silence is not approval of an action requiring an express vote. Later Binding Governance Decisions prevail over earlier ones only to the extent of an express change or irreconcilable conflict; seek clarification of a material ambiguity and continue unaffected work.\n>\n> **1.11.7 Compliance and enforcement.** Promptly publish a missed-deadline notice identifying the unfinished act, responsible officeholder, specific obstacle and proposed remedy. Continue unaffected work. The standing Supervisor shall receive reports and seek explanations within its established powers; this Article does not designate it an Emergency Supervisor, automatically give it keys, or assume it can replace a missing signature. A missed implementation deadline triggers independent assessment whether or not a notice is published. The enforcement coordinator must promptly refer the unfinished act to the retained independent assessor and transmit available records. Within 21 calendar days after the missed deadline, publish an assessment or specific provisional assessment and refer any unresolved refusal or obstacle requiring a legal remedy to independent Cayman counsel through the approved route, with an authorized explanation of the next step and timetable. Where an obstacle was identified earlier, the earlier Article 1.11.5 deadline controls. These are concurrent requirements: a withheld notice, delayed referral, missing record or overdue assessment does not postpone either obligation. The assessment period does not extend the missed implementation deadline. If an independent appointment or valid funding is unavailable, the Board must publish the missing item, appointment and funding requests, quotations or refusals, proposed lawful next step and dated remedy by the same deadline. That status report is not an independent assessment or discharge of the obligation. Apply this fallback also to Article 1.11.5, promptly notify the standing Supervisor and secretary within their existing powers, and pursue the lawful appointment and funding route. Preserve the Charter, applicable Article 7.2 dispute processes, contractual rights and the competent jurisdiction of courts. An authorized person with legal standing must instruct and fund each proceeding through the approved route; community designation alone supplies neither. Terra Governance may approve a specific lawful remedy or change of implementer. No unspecified chain intervention, seizure, private-key takeover or unlimited legal expenditure is authorized. Publish the independently approved engagement, caps, access rights, alternate and publication duties in the implementation record; a material change requires the applicable approvals and cannot alter the community-approved mandate without express further approval.\n>\n> **1.11.8 Independent protocols, commitments and Foundation funds.** Terra Governance authority under these Bylaws concerns the BORG, its Personnel acting in that capacity, and assets and rights within its lawful control. It does not create ownership of independent infrastructure. Nothing in this Article waives, releases or retrospectively approves a departure from published handover commitments or associated rights and obligations. A description of infrastructure as independently owned does not determine whether specific administration, configuration or other permissions were committed for transfer. Any proposed variation must identify the affected contracts, permissions, assets, reasons, original commitment and exact change, and receive separate express approval through the applicable governance and legal procedures. Identify any asserted prior variation and its adoption evidence; preserve disputed claims for proper determination. The Foundation shall separately approve the terms of Treasury exposure, fees, reporting, withdrawal, exit and administrative protections through the applicable Treasury and governance procedures. Investment alone does not establish ownership, and this Article authorizes neither new exposure nor return of Foundation authority to a third party.\n>\n> **1.11.9 Public decisions and periodic accountability.** The Board shall maintain a public register of Foundation Board decisions and Terra Governance decisions concerning the Foundation, and their implementation. Record the decision and authority, date, approvals, amounts committed and paid, recipient or counterparty, milestone-acceptance evidence, relevant conflicts and recusals, responsible implementer, status, outstanding act, reason for delay and next dated step, as applicable. Link supporting records and protect information under Article 5.2. Update the register within seven calendar days of a decision or material status change, subject to any earlier disclosure duty. The first consolidated report is due within four calendar months of the Adoption Date, with subsequent reports due at successive four-calendar-month intervals from that date. Publish and circulate each report through the Foundation's public community channels, covering the period and unresolved earlier decisions. Late publication does not reset the schedule. Historical inclusion records status; it does not extend Article 1.11.1 to additional historical decisions or invent a retrospective breach. Periodic reports supplement prompt material disclosures, weekly implementation updates and independent reviews; they do not replace them.\n>\n> **1.11.10 Delegation and reserved-decision framework.** Within 60 calendar days of the Adoption Date, the Board shall publish a proposed framework identifying decisions it may approve under lawful delegation and decisions requiring prior express Terra Governance approval. Allow at least 21 calendar days for public comment and submit the exact proposed framework, with responses to material comments, to Terra Governance within 90 calendar days of the Adoption Date. The framework must specify budget and project limits, purposes, duration, reporting, milestone acceptance, disinterested approvals, and escalation rules. It must distinguish grants and operating expenditure from Treasury investments, loans, guarantees and liquidity commitments, and assess total financial exposure, custody, upgrade and administrative control, fee changes, related-party benefits and strategic significance. Assess related awards, renewals and commitments to the same project or related counterparties together; splitting must not evade a limit or required vote. The framework must identify its aggregation periods, valuation method, thresholds and treatment of budget changes expressly. A monetary amount alone does not determine authority. Existing reserved decisions and stricter safeguards remain controlling. Pending express community approval and lawful implementation, existing lawful delegations continue within their limits; this Article grants no new spending power, exemption or authority to exceed them. A material change to the approved framework requires further express Terra Governance approval and lawful implementation.\n\n**3. Replace \u00a77.3 with:**\n\n> **7.3 Amendment; Waiver.** Following valid initial adoption of this Article, every substantive amendment or waiver of these Bylaws requires prior express approval by Terra Governance of the exact amendment or waiver, its scope and any duration. The Board and Stewardship Multisig shall complete any legally required adoption or execution acts under Article 1.11 without a further discretionary veto. Neither body may substitute materially different text. No Board policy, side agreement, emergency designation or purported interpretation may waive or weaken Terra Governance's final authority. Any corresponding constitutional amendment must follow the constitution's lawful amendment process. Publication, recordkeeping and purely clerical corrections may be made without another vote only where they change no right, duty, power, threshold, deadline or substantive meaning; publish their diff and explanation. This Article does not retrospectively dispense with the approvals required to adopt this amendment package.\n\n**4. Replace \u00a72.2.2 and \u00a72.2.3.2; replace \u00a72.4.2.2; amend \u00a72.4.3.1 as specified:**\n\n> **2.2.2 Number of Directors.** The approved target is five equally weighted directors under proposal 4855. Terra Governance determines a change to that target through express approval and the required lawful implementation. This Article authorizes no reduction in membership or signing threshold. Configurations with three, four or five serving members require at least three affirmative approvals following valid adoption and the tested corresponding configuration update. Existing technical authorizations remain operative until lawfully changed. No two-member governance is authorized. A change in actual membership does not permit incumbent selection of replacements or suspension of the approved elections.\n>\n> **2.2.3.2 Subsequent Directors.** All subsequent directors, including replacements, additional seats and temporary or interim appointments, shall first be selected through the public nomination and on-chain election procedure approved in Terra governance proposal 4855, or a replacement procedure expressly approved by Terra Governance. Preserve an immutable copy of that procedure with these Bylaws. Community selection determines who is to be appointed, subject to objective eligibility and onboarding. The Board shall complete the appointment and corresponding multisig update under Articles 1.11 and 2.4.3.1. It may not substitute its own nominee, impose a political-alignment test or require a second discretionary approval of the selected candidate. Multiple seats shall be filled through separately identified, sequential elections under the approved procedure.\n>\n> **2.4.2.2 Subsequent Stewardship Multisig Members.** Appoint the community-selected eligible director under Article 2.2.3.2 by executing the required multisig membership update. This implements the selection and does not constitute a separate election by incumbent members.\n\nRetain the documentary and legal eligibility requirements in \u00a72.4.3.1. Replace its concluding paragraph authorizing a veto by inaction with:\n\n> A candidate may be held pending only for a specifically identified, unsatisfied eligibility or onboarding requirement under Articles 2.1 or 2.4.3.1 or applicable law, subject to Article 1.11.5 and the published candidate-response and independent-review procedure. Publish the requirement, responsible reviewer and remedial timetable. Apply the same requirements to all candidates. Foundation-caused delay is not candidate refusal or ineligibility. A genuine failure of eligibility shall be handled under the approved election procedure, including its successor and reopening rules. An incumbent's preference or inaction does not constitute an additional appointment condition.\n\n**5. Replace \u00a72.2.6 and \u00a72.4.4.1; replace \u00a72.4.5.4:**\n\n> **2.2.6 Removal of Directors.** Terra Governance may direct the removal of a named Director, with or without a finding of misconduct, through a Binding Governance Decision. The BORG and its Personnel shall perform the acts necessary to give that decision legal and technical effect under Articles 1.11 and 2.4.4.1. Incumbent Directors have no discretionary veto over the removal. Resignation, death and a removal or disqualification required by mandatory law or a binding court order remain effective through their applicable procedures. Removal from office does not itself adjudicate damages, extinguish earned contractual rights or impose a criminal or civil penalty.\n>\n> **2.4.4.1 Removal from the Stewardship Multisig.** Implement an authorized removal by removing every key representing that member from the recognized multisig membership through an authorized contract transaction, migration or, where actually necessary, a blockchain System Upgrade. A routine authorized membership update does not require a blockchain software upgrade merely because it changes membership. Complete any separate corporate acts required for removal. Publish the legal effective date and the key-removal transaction; do not represent an unexecuted text vote as a completed key removal. Any lag between legal and technical effect must be disclosed and promptly resolved. The member targeted for removal need not approve the decision, but the transaction must satisfy the authorization rules actually in force or a separately approved lawful replacement mechanism.\n>\n> **2.4.5.4 Emergency Supervisor recommendations.** An Emergency Supervisor may investigate and recommend a removal within the approved remit. A recommendation alone does not authorize a discretionary removal or change of Board composition. Terra Governance retains the final decision, which may be given in the appointment proposal if it expressly identifies the person and action, or in a subsequent Binding Governance Decision. Implement an approved removal under Articles 1.11 and 2.4.4.1. This Article grants the Supervisor no additional unilateral removal power and does not restrict the operation of mandatory law or a binding court order.\n\nAppend to \u00a7\u00a72.2.5.1 and 2.4.5.2:\n\n> Voluntary-resignation notice periods do not create a discretionary grace period for a separately authorized removal or a resignation required under Article 4.6.2. Complete any legally required separation and key-removal steps promptly under Articles 1.11 and 2.4.4.1. Identify the legal effective date under the applicable instruments and the distinct technical removal date; an outstanding key does not excuse withholding the acts required for separation. Preserve any mandatory notice or contractual right until lawfully aligned; this bylaw alone does not amend an executed participation agreement.\n\nAppend to \u00a7\u00a72.2.6, 2.4.5.3 and 2.4.5.5:\n\n> Objectively established mandatory legal or contractual termination events remain subject to their valid procedures and accrued rights. A list of non-exclusive grounds supplies no independent discretionary removal power. An incumbent decision to invoke an at-will contract termination or disputed ground may not be used to evade the community approval required for discretionary director removal. Distinguish genuinely automatic events, contested facts and discretionary decisions and seek independent assessment of a dispute. Do not represent either a contract allegation or an investigative recommendation as a completed removal.\n\nAppend to the Schedule 1 form of participation agreement, \u00a78.1, and obtain the necessary corresponding amendments or other lawful alignment of executed agreements before relying on the changed rule:\n\n> The voluntary notice period does not apply to an involuntary termination lawfully authorized under the Bylaws or a resignation required under Article 4.6.2, subject to non-waivable law. Accrued rights and obligations survive as otherwise provided. A discretionary termination on behalf of the BORG that removes a serving Director shall follow the Bylaws' community-approval and valid implementation requirements. This addition takes effect for an executed agreement only through its applicable valid amendment or other lawful mechanism.\n\n\n**6. No temporary threshold authorization.**\n\nProposal 2 does not insert or activate \u00a73.2.1.8. Proposal 1 requires its own passage and lawful adoption. Its approval requirement and transition spending limits are not changed by this proposal.\n\n**7. Replace \u00a73.2.5.2 and append to \u00a73.2.5.3:**\n\n> **3.2.5.2 Terra Governance decisions.** Both ordinary and emergency Binding Governance Decisions under Article 1.11 shall be implemented through the relevant Mandatory Autonomous Systems and legally required corporate acts. No declaration of an Adverse Event or appointment of an Emergency Supervisor is a prerequisite to an ordinary Binding Governance Decision.\n\nAppend:\n\n> For a transaction implementing a Binding Governance Decision, the Signature Decision concerns conformity with the passed decision, correct execution and Article 1.11.5. It does not reopen the merits. Intentionally withholding a signature as a policy veto is inconsistent with Article 1.11. Ordinary proposals that do not implement such a decision remain subject to independent substantive evaluation under this Article.\n\n**8. Add the following conforming provisions:**\n\nAppend to \u00a71.10:\n\n> The Veto Multisig retains its safeguards over decisions delegated to the Board. It shall not exercise an independent policy veto over faithful implementation of a specific Binding Governance Decision. A claimed implementation discrepancy shall follow Article 1.11.5. Existing technical vetoes, timelocks and approvals must be satisfied or lawfully changed; this provision does not itself bypass their code. An emergency designation does not suspend Terra Governance's final authority.\n\nAppend to \u00a73.2.5.4:\n\n> A Binding Governance Decision approving an expenditure or funding policy settles the policy choice only within its explicit amount or cap, permitted recipients or eligibility rules, purpose, duration and conditions. It does not authorize unspecified spending. Missing execution details must be published and resolved through a conforming implementation or a further express governance decision where the omission is material. Required Treasury transactions, accounting, solvency checks, token-holder approvals, timelocks and technical controls remain applicable until lawfully changed. No funding-policy label overrides conflict controls or a specific temporary spending restriction without an express approved change. Election deposits under proposal 4855 remain subject to its register, minimum-deposit, Treasury-approval and refund rules. This Article does not itself transfer funds or reopen that approved election policy.\n\nInsert \u00a74.7:\n\n> **4.7 Express governance duties and conflicts.** Article 4's general limitations do not waive the express duties owed to the BORG under Article 1.11 or the existing Article 4.6.2. Maintain a public register of material financial relationships relevant to Foundation decisions, dated Board/community disclosures, the majority-of-disinterested-directors approvals for continued participation and any conditions. Update it within seven calendar days of becoming aware of a new material conflict or material change, and before an affected decision if earlier. This period does not postpone a duty to disclose, recuse or resign. Ordinary token ownership alone is not automatically a disqualifying conflict; material direct and indirect interests relevant to the decision must be assessed. Protected underlying records shall be available to an authorized independent reviewer with useful public summaries. Approval to continue serving is distinct from transaction approval. Public transfers or later disclosure do not establish historical compliance. Apply Article 4.6.2 according to its actual conditions, give affected persons an opportunity to supply records and respond, and publish the resulting action without automatically declaring past transactions unlawful or past payments recoverable.\n>\n> No beneficiary may approve their own project budget, milestone acceptance or payment release. New discretionary grants, fee increases, Treasury allocations or payment amendments benefiting a director or a business they own, control or materially benefit from require a public declaration, commercial justification and the applicable disinterested approvals. Existing enforceable obligations and essential services require documented, independently approved arrangements; that exception does not itself authorize new benefits or override a specific transition prohibition. Recusal does not reduce the applicable transaction minimum. If too few disinterested members can approve, disclose the impasse and use an independently authorized lawful remedy; no beneficiary may create an exception. This Article confers no temporary two-approval permission and does not authorize operation with fewer than three directors.\n\nAppend to \u00a75.2:\n\n> Authorized publication of the governance decisions, implementation status, reasons for delay and non-confidential acceptance evidence required by Article 1.11 is permitted. Protect private keys, protected personal data, legally privileged advice and information whose disclosure would breach an enforceable legal obligation. Provide a useful redacted summary where full publication is restricted. The Board may not classify the existence of a decision, its outcome or all reasons for non-implementation as confidential merely to prevent accountability.\n\nAdd to Schedule 4's Terra Governance entry:\n\n> Final Foundation governance authority under Article 1.11, encompassing ordinary and emergency Binding Governance Decisions. Other Mandatory Autonomous Systems implement that authority subject to the legal and technical requirements expressly preserved in these Bylaws.\n\n**9. Conforming rules for invalid terms, prior commitments and oversight.**\n\nReplace \u00a77.4 with:\n\n> **7.4 Severability.** An invalid or unenforceable provision shall not invalidate an independent remaining provision to the extent permitted by law. Comply with binding decisions of a competent court or tribunal and preserve its lawful powers. The Board may propose a replacement for an invalid provision but may not substantively replace or waive it without the express Terra Governance approval and lawful adoption required by Article 7.3. Pending a valid replacement, identify the affected act, preserve independent duties and pursue the lawful remedy under Article 1.11.5. Severability cannot be used to retain a new power while discarding the safeguards on which its approval depended; seek a further decision where that bargain cannot lawfully be implemented.\n\nAppend to \u00a77.5:\n\n> Adoption of this amendment package does not itself waive, release, retrospectively approve or determine the legal enforceability of an earlier published handover commitment or associated claim. Any asserted prior variation or release must be identified with its legal basis and adoption evidence. No general entire-agreement language in this package is approval of an otherwise unresolved departure.\n\nAppend to \u00a7\u00a72.5.3 and 2.5.5:\n\n> Appointment or removal of a standing Supervisor is subject to Article 1.11 when Terra Governance has expressly decided the matter, with all required constitutional, statutory and contractual steps completed. No reviewer or Supervisor receives additional technical signing authority by designation alone. A change to the reviewer or enforcement arrangement during an open review must follow the independence, replacement and funding conditions expressly approved for that engagement.\n\nAppend to \u00a72.6.2:\n\n> An independent financial or authority review does not itself constitute an Emergency Supervisor appointment or an Adverse Event declaration. Investigative findings do not themselves remove a director or adjudicate civil or criminal liability. Any remedy must follow its identified authority and competent process.\n\n**10. Adoption, prior decisions and verification.**\n\nFollow the post-passage adoption directions in the resolution. Preserve the full passed text and publish the dated implementation dossier, exact execution instruments, effective dates, notices, approvals and resulting governance documents. Later documents may implement only the policy actually approved; they are not retroactively incorporated into the vote. A valid adoption of this package does not retrospectively create a breach of a duty that did not yet exist.\n\nCarry forward the uncompleted directions in #4855 with its original specific timetable, nomination stages, candidate protections, deposit controls and appointment requirements. If Proposal 1 separately passes and is validly adopted, preserve its exact scope and clocks. Otherwise no obligation to remove its named director is imported. Completed work and paid review work are credited; overlapping obligations do not require duplicate payment, and the earlier applicable specific deadline is not restarted by the later adoption. A lawfully required shortfall in access or records is reported and pursued, not treated as completed work.\n\nDemonstrate correct operation at four and five members, after a recusal, with formal abstentions and with old proposal snapshots. No two-signature permission comes from this proposal. Publish gaps between bylaw duties and actual technical powers and the funded remedy. If multiple resignations or disqualifications would leave an unmanageable or inquorate Board, use an available lawful route or disclose the missing authority and seek specific further approval under Section 1. Do not invent a lower quorum or suspend a duty to resign. Do not implement a materially changed constitutional package under a generic instruction to counsel: seek express approval of the changed text.\n\n[bylaws]: https://raw.githubusercontent.com/phoenix-directive/docs/main/Phoenix%20Foundation%20-%20Bylaws.pdf\n[act]: https://legislation.gov.ky/cms/images/LEGISLATION/PRINCIPAL/2017/2017-0029/2017-0029_2025%20Revision.pdf\n\nThese adopted restrictions govern authorized conduct; they do not by themselves establish that a transaction or agreement with a third party is void. The implementation dossier must distinguish legal duties, contractual terms and controls actually enforced by code.\n",
+    "metadata": "https://gist.github.com/PFC-developer/9d3cebae67b5718b3a74699e40d921d9/f5c703162cb9b08a218dcec67aae6fe645d064dd#file-02-governance-and-accountability-md",
+    "messages": []
+  },
+  {
+    "id": 4858,
+    "title": "Suspend Terra Alliance Rewards",
+    "status": "PROPOSAL_STATUS_REJECTED",
+    "proposer": "terra1hr7svdp2rga9vf3ry95sx7g5wyspgwmg94qac8",
+    "submit_time": "2026-11-25T19:32:43.278248288Z",
+    "voting_start_time": "2026-11-25T19:32:43.278248288Z",
+    "voting_end_time": "2026-12-02T19:32:43.278248288Z",
+    "final_tally_result": {
+      "yes_count": "3273381765336",
+      "abstain_count": "78275072520474",
+      "no_count": "37080912086058",
+      "no_with_veto_count": "27569515999"
+    },
+    "summary": "## What the proposal does\n\nKeep AllianceNFT\u2019s reward weight at **0.008**. Cut TLA Stable from **0.10 to 0.001** and disable its scheduled increases. Set TLA Bluechip, Project, Single and the Phoenix Directive Treasury to zero. ampROAR and Chain Alliance are already at zero. The five governance messages update weights while all eight assets remain listed. [Governance messages](https://gist.github.com/PFC-developer/7b5d010f9e6ec303c9c7f030713b0121/382c56da8e4d1db39224c496ad714f4d214b417e#file-02-alliance-messages-review-json)\n\n## Why\n\nThe launch terms assigned two powers to ERIS wallets. [Launch terms and wallet assignments](https://github.com/phoenix-directive/docs/blob/7cebbd26048f0e1568a2aed55177090b90788d8b/common_backup/2024-08-12_24385_launching-terra-liquidity-alliance.md#L140-L169)\n\n| ERIS permission | Exact wording | Handover to PD Stewardship |\n|---|---|---|\n| Owner | \u201cIs allowed to change technical configurations in contracts\u201d | After 3 months |\n| Contract Admin | \u201cIs allowed to migrate contracts\u201d | After 1 month |\n\nOn November 24, 2026, the ERIS owner wallet used its configuration power to move four registry roles from Stewardship to itself. **The three-month handover applied to that action.** Board motion A305 proposed removing end-of-life assets. It contained no role transfer. We found no board decision extending ERIS\u2019s authority or approving the reassignment. Earlier that day, voters passed proposal 4856, which reaffirmed that \u201ccontract administration was to transfer to PD Stewardship after one month and contract ownership after three months.\u201d [Transaction](https://terra-api.polkachu.com/cosmos/tx/v1beta1/txs/C8365D87F99BC1BBA4D0F1B61C4D2DDA87BBB96D6D5500306BF1D0903CA63B8A) \u00b7 [A305](https://terra-api.polkachu.com/cosmwasm/wasm/v1/contract/terra1660g9mle5kfsq8c0p4k4hgr9ujdyr3m48c22cawy0akr98rmwksqehqnup/smart/eyJwcm9wb3NhbCI6eyJwcm9wb3NhbF9pZCI6MzA1fX0=) \u00b7 [4856, \u00a73](https://terra-api.polkachu.com/cosmos/gov/v1/proposals/4856)\n\n## What a YES vote means\n\n**YES approves the five Alliance reward-weight changes.** YES also authorizes Terra Core maintainers to rectify issues with TLA and the Phoenix Directive (PD) through a validator-adopted software update, including the issues raised in proposals [4855](https://terra-api.polkachu.com/cosmos/gov/v1/proposals/4855), [4856](https://terra-api.polkachu.com/cosmos/gov/v1/proposals/4856), and [4857](https://terra-api.polkachu.com/cosmos/gov/v1/proposals/4857).",
+    "metadata": "https://gist.github.com/PFC-developer/7b5d010f9e6ec303c9c7f030713b0121/382c56da8e4d1db39224c496ad714f4d214b417e",
+    "messages": [
+      {
+        "@type": "/alliance.alliance.MsgUpdateAlliance",
+        "authority": "terra10d07y265gmmuvt4z0w9aw880jnsr700juxf95n",
+        "denom": "factory/terra16l43xt2uq09yvz4axg73n8rtm0qte9lremdwm6ph0e35r2jnm43qnl8h53/vt",
+        "reward_weight": "0.000000000000000000",
+        "take_rate": "0.000000000000000000",
+        "reward_change_rate": "1.000000000000000000",
+        "reward_change_interval": "0s",
+        "reward_weight_range": {
+          "min": "0.000000000000000000",
+          "max": "0.000000000000000000"
+        }
+      },
+      {
+        "@type": "/alliance.alliance.MsgUpdateAlliance",
+        "authority": "terra10d07y265gmmuvt4z0w9aw880jnsr700juxf95n",
+        "denom": "factory/terra16st8yfprkdl06kccktshd3p2vccq93xcn9mkhjl8s4jumyjtd4kqye0me5/vt",
+        "reward_weight": "0.000000000000000000",
+        "take_rate": "0.000000000000000000",
+        "reward_change_rate": "1.000000000000000000",
+        "reward_change_interval": "0s",
+        "reward_weight_range": {
+          "min": "0.000000000000000000",
+          "max": "0.000000000000000000"
+        }
+      },
+      {
+        "@type": "/alliance.alliance.MsgUpdateAlliance",
+        "authority": "terra10d07y265gmmuvt4z0w9aw880jnsr700juxf95n",
+        "denom": "factory/terra1u72y7gppxrsncctvgfyqduv3md6pgq77pqhz9rxgwl3dqgye00cq7vmf8u/vt",
+        "reward_weight": "0.000000000000000000",
+        "take_rate": "0.000000000000000000",
+        "reward_change_rate": "1.000000000000000000",
+        "reward_change_interval": "0s",
+        "reward_weight_range": {
+          "min": "0.000000000000000000",
+          "max": "0.000000000000000000"
+        }
+      },
+      {
+        "@type": "/alliance.alliance.MsgUpdateAlliance",
+        "authority": "terra10d07y265gmmuvt4z0w9aw880jnsr700juxf95n",
+        "denom": "factory/terra1x8v9fujf3c78q2we23x0vgzmxgtt0hgvuvfsxy4w3ar9kcua4c6qqcnhyh/vt",
+        "reward_weight": "0.000000000000000000",
+        "take_rate": "0.000000000000000000",
+        "reward_change_rate": "1.000000000000000000",
+        "reward_change_interval": "0s",
+        "reward_weight_range": {
+          "min": "0.000000000000000000",
+          "max": "0.000000000000000000"
+        }
+      },
+      {
+        "@type": "/alliance.alliance.MsgUpdateAlliance",
+        "authority": "terra10d07y265gmmuvt4z0w9aw880jnsr700juxf95n",
+        "denom": "factory/terra1ym2495f63mdx63tu96085x2vf3xpy9z9k5urxwhvmf9jldm99q5qr4q6n8/vt",
+        "reward_weight": "0.001000000000000000",
+        "take_rate": "0.000000000000000000",
+        "reward_change_rate": "1.000000000000000000",
+        "reward_change_interval": "0s",
+        "reward_weight_range": {
+          "min": "0.001000000000000000",
+          "max": "0.001000000000000000"
+        }
+      }
+    ]
+  },
+  {
+    "id": 4860,
+    "title": "Raise Governance Deposits: 100,000 LUNA Expedited, 50,000 LUNA Regular",
+    "status": "PROPOSAL_STATUS_VOTING_PERIOD",
+    "proposer": "terra1vm5azhvaxeanc7auxh02y8jmxrk8tj93f6aywp",
+    "submit_time": "2026-11-27T09:41:11.765927392Z",
+    "voting_start_time": "2026-11-27T09:41:11.765927392Z",
+    "voting_end_time": "2026-12-04T09:41:11.765927392Z",
+    "final_tally_result": {
+      "yes_count": "0",
+      "abstain_count": "0",
+      "no_count": "0",
+      "no_with_veto_count": "0"
+    },
+    "summary": "This proposal raises Terra's governance deposits to deter spam, phishing and potentially malicious proposals, especially those pushed into a 24-hour expedited vote.\n\nChanges to the gov module parameters:\n- Expedited minimum deposit: 50 LUNA -> 100,000 LUNA (50000000uluna -> 100000000000uluna)\n- Regular minimum deposit: 5,000 LUNA -> 50,000 LUNA (5000000000uluna -> 50000000000uluna)\n\nAt the current price of about $0.0326 per LUNA (CoinGecko, 27 November 2026):\n- Expedited: ~$1.63 today -> ~$3,256 proposed\n- Regular: ~$163 today -> ~$1,628 proposed\n\nToday a 24-hour vote costs only 1% of a regular deposit, so a harmful proposal can be rushed through with less backing while giving voters six fewer days to review it. Fake airdrop or refund proposals can also expose users to phishing links as soon as they appear on-chain. Higher deposits make repeated spam and malicious attempts more expensive and keep expedited voting for genuine emergencies, such as patching an actively exploited vulnerability. Deposits remain refundable and can be pooled by multiple contributors. The proposed expedited value sits in line with peer chains such as Osmosis (100,000 OSMO, ~$3,700).\n\nAll other governance parameters (quorum 30%, threshold 50%, veto 33.4%, expedited threshold 66.7%, 7-day voting period, 24-hour expedited voting period, and all burn settings) remain unchanged. MsgUpdateParams replaces the full parameter set, so every other current value is repeated as-is.\n\nThis proposal goes further than the 50,000 LUNA expedited deposit discussed in the forum thread, also raising the regular deposit so the gap between both routes stays meaningful.\n\nVOTE YES to set the expedited deposit to 100,000 LUNA and the regular deposit to 50,000 LUNA.\nVOTE NO to keep the current 50 LUNA / 5,000 LUNA deposits.\n\nForum discussion: https://forum.phoenix.money/t/increase-terras-expedited-governance-deposit-to-50-000-luna/71",
+    "metadata": "https://forum.phoenix.money/t/increase-terras-expedited-governance-deposit-to-50-000-luna/71",
+    "messages": [
+      {
+        "@type": "/cosmos.gov.v1.MsgUpdateParams",
+        "authority": "terra10d07y265gmmuvt4z0w9aw880jnsr700juxf95n",
+        "params": {
+          "min_deposit": [
+            {
+              "denom": "uluna",
+              "amount": "50000000000"
+            }
+          ],
+          "max_deposit_period": "604800s",
+          "voting_period": "604800s",
+          "quorum": "0.3",
+          "threshold": "0.5",
+          "veto_threshold": "0.334",
+          "min_initial_deposit_ratio": "0.0",
+          "proposal_cancel_ratio": "0.500000000000000000",
+          "proposal_cancel_dest": "",
+          "expedited_voting_period": "86400s",
+          "expedited_threshold": "0.667000000000000000",
+          "expedited_min_deposit": [
+            {
+              "denom": "uluna",
+              "amount": "100000000000"
+            }
+          ],
+          "burn_vote_quorum": false,
+          "burn_proposal_deposit_prevote": false,
+          "burn_vote_veto": true,
+          "min_deposit_ratio": "0.010000000000000000"
+        }
+      }
+    ]
+  },
+  {
+    "id": 4862,
+    "title": "Preserve TLA liquidity incentives while removing validator stake and ending PD Treasury Alliance funding",
+    "status": "PROPOSAL_STATUS_VOTING_PERIOD",
+    "proposer": "terra1hr7svdp2rga9vf3ry95sx7g5wyspgwmg94qac8",
+    "submit_time": "2026-11-30T15:52:21.119907930Z",
+    "voting_start_time": "2026-11-30T15:52:21.119907930Z",
+    "voting_end_time": "2026-12-07T15:52:21.119907930Z",
+    "final_tally_result": {
+      "yes_count": "0",
+      "abstain_count": "0",
+      "no_count": "0",
+      "no_with_veto_count": "0"
+    },
+    "summary": "## Summary\n\nOn November 24, 2026, the day Proposal 4856 passed, the ERIS-controlled registry owner reassigned TLA's delegation-controller role from PD Stewardship to itself. The launch terms called for handing configuration ownership to PD Stewardship after three months. I found no published board approval for the reassignment. [Launch terms](https://github.com/phoenix-directive/docs/blob/7cebbd26048f0e1568a2aed55177090b90788d8b/common_backup/2024-08-12_24385_launching-terra-liquidity-alliance.md#L140-L169) \u00b7 [November 24 transaction](https://terra-api.polkachu.com/cosmos/tx/v1beta1/txs/C8365D87F99BC1BBA4D0F1B61C4D2DDA87BBB96D6D5500306BF1D0903CA63B8A)\n\nTwo days later, the same wallet undelegated virtual tokens from three validators. Together those validators lost about 15 million LUNA-equivalent of Alliance stake across that block. The same transaction returned the delegation-controller role to PD Stewardship. As of block 23,987,019, ERIS still owned the registry and could reassign the role. [November 26 transaction](https://terra-api.polkachu.com/cosmos/tx/v1beta1/txs/3CD1342F3E31ECDE94BFF816CECB3A7439B84EF3FAA54139ED045A49E8C61745) \u00b7 [Registry ownership](https://terra-api.polkachu.com/cosmwasm/wasm/v1/contract/terra1hwxg6s732eparz3ys7sa4t5f64ngpd2w8syrca6z7ckv3fs9uqnsvrpcqa/smart/eyJvd25lcnNoaXAiOnt9fQ==)\n\n**Validator stake at block 23,987,253.** The active validator set had about 333 million LUNA-equivalent of voting power. The figures below are approximate. [Validator snapshot](https://terra-rpc.polkachu.com/validators?height=23987253&per_page=100) \u00b7 [Alliance stake calculation](https://github.com/phoenix-directive/alliance/blob/v0.4.5/x/alliance/keeper/asset.go#L108-L227)\n\n- **PD Treasury (`\u2026ye0me5/vt`, weight `0.14`).** Setting its weight to zero stops new Alliance rewards and removes about **39 million LUNA-equivalent** of validator stake on rebalance, roughly **12%** of the snapshot's active voting power. The Treasury retains existing funds and can claim rewards earned before the cutoff.\n- **Four TLA connectors (combined weight `0.25`).** These connectors account for about **70 million LUNA-equivalent**, roughly **21%** of the snapshot's active voting power. TLA continues to earn Alliance rewards at its existing weights, with deposits, withdrawals and claims operating under the current rules. Removing the connectors\u2019 validator stake while preserving liquidity incentives requires the separate Core upgrade.\n- **ampLUNA Hub (`\u20263enk`).** The hub had about **36 million native LUNA** delegated through Terra staking at this block. Those delegations sit outside the Alliance message. [Hub delegations](https://terra-api.polkachu.com/cosmos/staking/v1beta1/delegations/terra10788fkzah89xrdm27zkj5yvhj9x3494lxawzm5qq3vvxcqz2yzaqyd3enk?pagination.limit=500)\n\n**Vote YES** to stop new PD Treasury Alliance rewards and remove the validator stake generated by its virtual token. YES also supports a separate, validator-adopted Core upgrade to remove TLA-supplied validator stake while preserving TLA liquidity incentives. The forum proposal also calls for Core work on the issues raised in Proposals 4855, 4856 and 4857. Validators decide whether to adopt each release.\n\n**Vote NO** if you oppose ending the PD Treasury\u2019s Alliance funding through this proposal.\n\n[Forum discussion](https://forum.phoenix.money/t/preserve-tla-liquidity-incentives-while-removing-validator-stake-and-ending-pd-treasury-alliance-funding/87/1)",
+    "metadata": "",
+    "messages": [
+      {
+        "@type": "/alliance.alliance.MsgUpdateAlliance",
+        "authority": "terra10d07y265gmmuvt4z0w9aw880jnsr700juxf95n",
+        "denom": "factory/terra16st8yfprkdl06kccktshd3p2vccq93xcn9mkhjl8s4jumyjtd4kqye0me5/vt",
+        "reward_weight": "0.000000000000000000",
+        "take_rate": "0.000000000000000000",
+        "reward_change_rate": "1.000000000000000000",
+        "reward_change_interval": "0s",
+        "reward_weight_range": {
+          "min": "0.000000000000000000",
+          "max": "0.000000000000000000"
+        }
+      }
+    ]
+  }
+]

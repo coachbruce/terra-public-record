@@ -1,0 +1,2036 @@
+{
+  "dao_name": "neutron_superbolt_dao_m26rdd",
+  "dao_core": "neutron187tc5jltwwgn25guuwuehq04a4wprg052n6qfh85wl6qm7vmkp8qm26rdd",
+  "modules": [
+    {
+      "prefix": "A",
+      "proposal_module": "neutron19v3vnv8u67ynumwpltwnhd6umatjys9atmctwh288ummmlds5gms9efm6h",
+      "status": "enabled",
+      "proposal_count": 43,
+      "proposals": [
+        {
+          "id": 1,
+          "proposal": {
+            "title": "Test send",
+            "description": "Return 1 NTRN to wallet neutron1yvm0jdvzm5l3e4yecfrh7raz8n9pvm8slvgmrf",
+            "proposer": "neutron1yvm0jdvzm5l3e4yecfrh7raz8n9pvm8slvgmrf",
+            "start_height": 13117477,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1722947429013723374"
+            },
+            "threshold": {
+              "threshold_quorum": {
+                "threshold": {
+                  "majority": {}
+                },
+                "quorum": {
+                  "percent": "0.2"
+                }
+              }
+            },
+            "total_power": "4",
+            "msgs": [
+              {
+                "bank": {
+                  "send": {
+                    "to_address": "neutron1yvm0jdvzm5l3e4yecfrh7raz8n9pvm8slvgmrf",
+                    "amount": [
+                      {
+                        "denom": "untrn",
+                        "amount": "1000000"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "1",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 2,
+          "proposal": {
+            "title": "Rebel Defi invoice: 0001",
+            "description": "Marketing services provided by Rebel Defi for the Superbolt project.",
+            "proposer": "neutron1yvm0jdvzm5l3e4yecfrh7raz8n9pvm8slvgmrf",
+            "start_height": 13718785,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1724470832517038484"
+            },
+            "threshold": {
+              "threshold_quorum": {
+                "threshold": {
+                  "majority": {}
+                },
+                "quorum": {
+                  "percent": "0.2"
+                }
+              }
+            },
+            "total_power": "4",
+            "msgs": [
+              {
+                "bank": {
+                  "send": {
+                    "to_address": "neutron1yvm0jdvzm5l3e4yecfrh7raz8n9pvm8slvgmrf",
+                    "amount": [
+                      {
+                        "denom": "ibc/B559A80D62249C8AA07A380E2A2BEA6E5CA9A6F079C912C3A9E9B494105E4F81",
+                        "amount": "7500000000"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "3",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 3,
+          "proposal": {
+            "title": "0xPhilipp Invoice 2024-002",
+            "description": "Payment",
+            "proposer": "neutron1gjvzkm5hnygc7fzwm53qav9n3ahncl0pkt5epv",
+            "start_height": 13725407,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1724487280949194608"
+            },
+            "threshold": {
+              "threshold_quorum": {
+                "threshold": {
+                  "majority": {}
+                },
+                "quorum": {
+                  "percent": "0.2"
+                }
+              }
+            },
+            "total_power": "4",
+            "msgs": [
+              {
+                "bank": {
+                  "send": {
+                    "to_address": "neutron1nhnenkl8rcqfng0qee9dkgykg7q6k52sj03760",
+                    "amount": [
+                      {
+                        "denom": "ibc/B559A80D62249C8AA07A380E2A2BEA6E5CA9A6F079C912C3A9E9B494105E4F81",
+                        "amount": "7500000000"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "3",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 4,
+          "proposal": {
+            "title": "Making the Multi-Sig a 3/4 multi-sig",
+            "description": "Changing the Multi-Sig to a 3/4 multi-sig, removing quorum, setting passing threshold to 75%.\n\n\"If your DAO has *no quorum*, passing threshold is the percentage of the DAO's voting power that must vote 'yes' for a proposal to pass.\"",
+            "proposer": "neutron1gjvzkm5hnygc7fzwm53qav9n3ahncl0pkt5epv",
+            "start_height": 13725507,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1724487515522360652"
+            },
+            "threshold": {
+              "threshold_quorum": {
+                "threshold": {
+                  "majority": {}
+                },
+                "quorum": {
+                  "percent": "0.2"
+                }
+              }
+            },
+            "total_power": "4",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "neutron19v3vnv8u67ynumwpltwnhd6umatjys9atmctwh288ummmlds5gms9efm6h",
+                    "msg": "eyJ1cGRhdGVfY29uZmlnIjp7InRocmVzaG9sZCI6eyJhYnNvbHV0ZV9wZXJjZW50YWdlIjp7InBlcmNlbnRhZ2UiOnsicGVyY2VudCI6IjAuNzUifX19LCJtYXhfdm90aW5nX3BlcmlvZCI6eyJ0aW1lIjoxNzI4MDB9LCJvbmx5X21lbWJlcnNfZXhlY3V0ZSI6dHJ1ZSwiYWxsb3dfcmV2b3RpbmciOmZhbHNlLCJ2ZXRvIjpudWxsLCJkYW8iOiJuZXV0cm9uMTg3dGM1amx0d3dnbjI1Z3V1d3VlaHEwNGE0d3ByZzA1Mm42cWZoODV3bDZxbTd2bWtwOHFtMjZyZGQiLCJjbG9zZV9wcm9wb3NhbF9vbl9leGVjdXRpb25fZmFpbHVyZSI6dHJ1ZSwibWluX3ZvdGluZ19wZXJpb2QiOm51bGx9fQ==",
+                    "funds": []
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "3",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 5,
+          "proposal": {
+            "title": "Straylight Invoice #1",
+            "description": "Pixels have been created and manoeuvred into place",
+            "proposer": "neutron1rzna4qxaqs708hf2txvl4ss4ltmjqgd2xah7f0",
+            "start_height": 13742387,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1724527441923834464"
+            },
+            "threshold": {
+              "threshold_quorum": {
+                "threshold": {
+                  "majority": {}
+                },
+                "quorum": {
+                  "percent": "0.2"
+                }
+              }
+            },
+            "total_power": "4",
+            "msgs": [
+              {
+                "bank": {
+                  "send": {
+                    "to_address": "neutron1rzna4qxaqs708hf2txvl4ss4ltmjqgd2xah7f0",
+                    "amount": [
+                      {
+                        "denom": "ibc/B559A80D62249C8AA07A380E2A2BEA6E5CA9A6F079C912C3A9E9B494105E4F81",
+                        "amount": "7500000000"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "3",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 6,
+          "proposal": {
+            "title": "Appearance Update",
+            "description": "PFP and info update",
+            "proposer": "neutron1rzna4qxaqs708hf2txvl4ss4ltmjqgd2xah7f0",
+            "start_height": 13743770,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1724530704265634234"
+            },
+            "threshold": {
+              "threshold_quorum": {
+                "threshold": {
+                  "majority": {}
+                },
+                "quorum": {
+                  "percent": "0.2"
+                }
+              }
+            },
+            "total_power": "4",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "neutron187tc5jltwwgn25guuwuehq04a4wprg052n6qfh85wl6qm7vmkp8qm26rdd",
+                    "msg": "eyJ1cGRhdGVfY29uZmlnIjp7ImNvbmZpZyI6eyJuYW1lIjoiU3VwZXJib2x0IFRyZWFzdXJ5IiwiZGFvX3VyaSI6bnVsbCwiaW1hZ2VfdXJsIjoiaXBmczovL1FtUmM4bkw2RUpIcHZxY3lXN0NFbURCY2NrenVxRTFzNDdkYVFZYkZOeDljNVEiLCJkZXNjcmlwdGlvbiI6IlByaW1hcnkgY29tcGFueSB0cmVhc3VyeSBmb3IgU3VwZXJib2x0IiwiYXV0b21hdGljYWxseV9hZGRfY3cyMHMiOnRydWUsImF1dG9tYXRpY2FsbHlfYWRkX2N3NzIxcyI6dHJ1ZX19fQ==",
+                    "funds": []
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "3",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 7,
+          "proposal": {
+            "title": "Replace old MB aejir wallet",
+            "description": "Replace old MB aejir wallet with the new one.",
+            "proposer": "neutron1gjvzkm5hnygc7fzwm53qav9n3ahncl0pkt5epv",
+            "start_height": 13744595,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1724532662240175333"
+            },
+            "threshold": {
+              "threshold_quorum": {
+                "threshold": {
+                  "majority": {}
+                },
+                "quorum": {
+                  "percent": "0.2"
+                }
+              }
+            },
+            "total_power": "4",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "neutron1j3aykws49geqg27j09p3uz4nhvdkkjcg0h80e0efuxv6nmg9e29qh3nhqx",
+                    "msg": "eyJ1cGRhdGVfbWVtYmVycyI6eyJhZGQiOlt7IndlaWdodCI6MSwiYWRkciI6Im5ldXRyb24xaG1qbjl4ajA2a3d1NmdjN2tzazRla3Ezc3Z6c2FyZnJxZXdqNGgifV0sInJlbW92ZSI6WyJuZXV0cm9uMTRlcTRzMGNmeXUzempyY3JwdzZ0enE4YzZ6ZHQ0NGpucWxkd3U3Il19fQ==",
+                    "funds": []
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "3",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 8,
+          "proposal": {
+            "title": "MB aejir Invoice: #10001",
+            "description": "Dragon Cat needs \ud83e\udef4\n\n7,500 $USDC --> neutron1hmjn9xj06kwu6gc7ksk4ekq3svzsarfrqewj4h",
+            "proposer": "neutron1hmjn9xj06kwu6gc7ksk4ekq3svzsarfrqewj4h",
+            "start_height": 13750001,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1724545438517189931"
+            },
+            "threshold": {
+              "threshold_quorum": {
+                "threshold": {
+                  "majority": {}
+                },
+                "quorum": {
+                  "percent": "0.2"
+                }
+              }
+            },
+            "total_power": "4",
+            "msgs": [],
+            "status": "executed",
+            "votes": {
+              "yes": "4",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 9,
+          "proposal": {
+            "title": "MB aejir Invoice: #10001 [re-submit]",
+            "description": "This proposal replaces Proposal A8 which did not execute. \n\nDragon Cat needs \ud83e\udef4",
+            "proposer": "neutron1hmjn9xj06kwu6gc7ksk4ekq3svzsarfrqewj4h",
+            "start_height": 13766908,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1724585454079391526"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.75"
+                }
+              }
+            },
+            "total_power": "4",
+            "msgs": [
+              {
+                "bank": {
+                  "send": {
+                    "to_address": "neutron1hmjn9xj06kwu6gc7ksk4ekq3svzsarfrqewj4h",
+                    "amount": [
+                      {
+                        "denom": "ibc/B559A80D62249C8AA07A380E2A2BEA6E5CA9A6F079C912C3A9E9B494105E4F81",
+                        "amount": "7500000000"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "3",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 10,
+          "proposal": {
+            "title": "Rebel Defi September expenses",
+            "description": "Payments for variety of online services.\n\n$24 + \u00a3270 ($359.14) + \u00a356.35 ($74.95) + \u00a3100.80 ($134.08) + \u00a319.20 ($25.54) = $617.71",
+            "proposer": "neutron1yvm0jdvzm5l3e4yecfrh7raz8n9pvm8slvgmrf",
+            "start_height": 15212821,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1728031720560266823"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.75"
+                }
+              }
+            },
+            "total_power": "4",
+            "msgs": [
+              {
+                "bank": {
+                  "send": {
+                    "to_address": "neutron1yvm0jdvzm5l3e4yecfrh7raz8n9pvm8slvgmrf",
+                    "amount": [
+                      {
+                        "denom": "ibc/B559A80D62249C8AA07A380E2A2BEA6E5CA9A6F079C912C3A9E9B494105E4F81",
+                        "amount": "617710000"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "3",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 11,
+          "proposal": {
+            "title": "Rebel Defi October expenses",
+            "description": "Payments for variety of online services.\n\n$25 + $28.80 = $53.80",
+            "proposer": "neutron1yvm0jdvzm5l3e4yecfrh7raz8n9pvm8slvgmrf",
+            "start_height": 16517288,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1731206334069222362"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.75"
+                }
+              }
+            },
+            "total_power": "4",
+            "msgs": [
+              {
+                "bank": {
+                  "send": {
+                    "to_address": "neutron1yvm0jdvzm5l3e4yecfrh7raz8n9pvm8slvgmrf",
+                    "amount": [
+                      {
+                        "denom": "ibc/B559A80D62249C8AA07A380E2A2BEA6E5CA9A6F079C912C3A9E9B494105E4F81",
+                        "amount": "53800000"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "3",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 12,
+          "proposal": {
+            "title": "Developer payment $1,000",
+            "description": "One off developer payment.",
+            "proposer": "neutron1yvm0jdvzm5l3e4yecfrh7raz8n9pvm8slvgmrf",
+            "start_height": 16532518,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1731244275880736001"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.75"
+                }
+              }
+            },
+            "total_power": "4",
+            "msgs": [
+              {
+                "bank": {
+                  "send": {
+                    "to_address": "neutron156rhs389qghpgk9g6s4xl46qkfj268rgcm85wm",
+                    "amount": [
+                      {
+                        "denom": "ibc/B559A80D62249C8AA07A380E2A2BEA6E5CA9A6F079C912C3A9E9B494105E4F81",
+                        "amount": "1000000000"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "3",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 13,
+          "proposal": {
+            "title": "Rebel Defi November expenses",
+            "description": "Payments for variety of online services.\n\n$25 + $28.80 = $53.80",
+            "proposer": "neutron1yvm0jdvzm5l3e4yecfrh7raz8n9pvm8slvgmrf",
+            "start_height": 17615298,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1733894311195380814"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.75"
+                }
+              }
+            },
+            "total_power": "4",
+            "msgs": [
+              {
+                "bank": {
+                  "send": {
+                    "to_address": "neutron1yvm0jdvzm5l3e4yecfrh7raz8n9pvm8slvgmrf",
+                    "amount": [
+                      {
+                        "denom": "ibc/B559A80D62249C8AA07A380E2A2BEA6E5CA9A6F079C912C3A9E9B494105E4F81",
+                        "amount": "53800000"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "3",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 14,
+          "proposal": {
+            "title": "Developer payment $1,000",
+            "description": "One off developer payment.",
+            "proposer": "neutron1yvm0jdvzm5l3e4yecfrh7raz8n9pvm8slvgmrf",
+            "start_height": 17766000,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1734269315591333823"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.75"
+                }
+              }
+            },
+            "total_power": "4",
+            "msgs": [
+              {
+                "bank": {
+                  "send": {
+                    "to_address": "neutron156rhs389qghpgk9g6s4xl46qkfj268rgcm85wm",
+                    "amount": [
+                      {
+                        "denom": "ibc/B559A80D62249C8AA07A380E2A2BEA6E5CA9A6F079C912C3A9E9B494105E4F81",
+                        "amount": "1000000000"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "3",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 15,
+          "proposal": {
+            "title": "Rebel Defi December + January expenses",
+            "description": "Payments for variety of online services.\n\n$19.20 + \u00a319.20 + \u00a322.94 + \u00a323.98 = \u00a385.32 = $104.03",
+            "proposer": "neutron1yvm0jdvzm5l3e4yecfrh7raz8n9pvm8slvgmrf",
+            "start_height": 19110538,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1737549723526684228"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.75"
+                }
+              }
+            },
+            "total_power": "4",
+            "msgs": [
+              {
+                "bank": {
+                  "send": {
+                    "to_address": "neutron1yvm0jdvzm5l3e4yecfrh7raz8n9pvm8slvgmrf",
+                    "amount": [
+                      {
+                        "denom": "ibc/B559A80D62249C8AA07A380E2A2BEA6E5CA9A6F079C912C3A9E9B494105E4F81",
+                        "amount": "104030000"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "closed",
+            "votes": {
+              "yes": "2",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 16,
+          "proposal": {
+            "title": "Rebel Defi December + January expenses",
+            "description": "Payments for variety of online services.\n\n$19.20 + \u00a319.20 + \u00a322.94 + \u00a323.98 = \u00a385.32 = $104.03",
+            "proposer": "neutron1yvm0jdvzm5l3e4yecfrh7raz8n9pvm8slvgmrf",
+            "start_height": 19185977,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1737725262264169148"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.75"
+                }
+              }
+            },
+            "total_power": "4",
+            "msgs": [
+              {
+                "bank": {
+                  "send": {
+                    "to_address": "neutron1yvm0jdvzm5l3e4yecfrh7raz8n9pvm8slvgmrf",
+                    "amount": [
+                      {
+                        "denom": "ibc/B559A80D62249C8AA07A380E2A2BEA6E5CA9A6F079C912C3A9E9B494105E4F81",
+                        "amount": "104030000"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "3",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 17,
+          "proposal": {
+            "title": "Developer payment $1,000",
+            "description": "One off developer payment.",
+            "proposer": "neutron1yvm0jdvzm5l3e4yecfrh7raz8n9pvm8slvgmrf",
+            "start_height": 19597712,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1738714966556614507"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.75"
+                }
+              }
+            },
+            "total_power": "4",
+            "msgs": [
+              {
+                "bank": {
+                  "send": {
+                    "to_address": "neutron156rhs389qghpgk9g6s4xl46qkfj268rgcm85wm",
+                    "amount": [
+                      {
+                        "denom": "ibc/B559A80D62249C8AA07A380E2A2BEA6E5CA9A6F079C912C3A9E9B494105E4F81",
+                        "amount": "1000000000"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "3",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 18,
+          "proposal": {
+            "title": "NFT demo funds",
+            "description": "Requesting $50 to use for Cosmos NFT demo purposes.",
+            "proposer": "neutron1yvm0jdvzm5l3e4yecfrh7raz8n9pvm8slvgmrf",
+            "start_height": 19979005,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1739613174912164211"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.75"
+                }
+              }
+            },
+            "total_power": "4",
+            "msgs": [
+              {
+                "bank": {
+                  "send": {
+                    "to_address": "neutron1yvm0jdvzm5l3e4yecfrh7raz8n9pvm8slvgmrf",
+                    "amount": [
+                      {
+                        "denom": "ibc/B559A80D62249C8AA07A380E2A2BEA6E5CA9A6F079C912C3A9E9B494105E4F81",
+                        "amount": "50000000"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "3",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 19,
+          "proposal": {
+            "title": "dstack test",
+            "description": "test txn",
+            "proposer": "neutron1hmjn9xj06kwu6gc7ksk4ekq3svzsarfrqewj4h",
+            "start_height": 20279440,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1740314248734243177"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.75"
+                }
+              }
+            },
+            "total_power": "4",
+            "msgs": [
+              {
+                "stargate": {
+                  "type_url": "/neutron.transfer.MsgTransfer",
+                  "value": "Cgh0cmFuc2ZlchIKY2hhbm5lbC0zMBpPCkRpYmMvQjU1OUE4MEQ2MjI0OUM4QUEwN0EzODBFMkEyQkVBNkU1Q0E5QTZGMDc5QzkxMkMzQTlFOUI0OTQxMDVFNEY4MRIHMTAwMDAwMCJCbmV1dHJvbjE4N3RjNWpsdHd3Z24yNWd1dXd1ZWhxMDRhNHdwcmcwNTJuNnFmaDg1d2w2cW03dm1rcDhxbTI2cmRkKixub2JsZTF1ZTMzM3V5cGVuYzhka3JrZTVtcjluZmd5cng3eTg2bjZ5YzBtYTIAOIDYytvRlL+UGEoiEg8KBXVudHJuEgYxMDAwMDAaDwoFdW50cm4SBjEwMDAwMA=="
+                }
+              }
+            ],
+            "status": "rejected",
+            "votes": {
+              "yes": "2",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 20,
+          "proposal": {
+            "title": "dstack test2",
+            "description": "test txn",
+            "proposer": "neutron1hmjn9xj06kwu6gc7ksk4ekq3svzsarfrqewj4h",
+            "start_height": 20374864,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1740542172466454412"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.75"
+                }
+              }
+            },
+            "total_power": "4",
+            "msgs": [
+              {
+                "stargate": {
+                  "type_url": "/neutron.transfer.MsgTransfer",
+                  "value": "Cgh0cmFuc2ZlchIKY2hhbm5lbC0zMBpPCkRpYmMvQjU1OUE4MEQ2MjI0OUM4QUEwN0EzODBFMkEyQkVBNkU1Q0E5QTZGMDc5QzkxMkMzQTlFOUI0OTQxMDVFNEY4MRIHMTAwMDAwMCJCbmV1dHJvbjE4N3RjNWpsdHd3Z24yNWd1dXd1ZWhxMDRhNHdwcmcwNTJuNnFmaDg1d2w2cW03dm1rcDhxbTI2cmRkKixub2JsZTF1ZTMzM3V5cGVuYzhka3JrZTVtcjluZmd5cng3eTg2bjZ5YzBtYTIAOID6yYSR/vKUGEoiEg8KBXVudHJuEgYxMDAwMDAaDwoFdW50cm4SBjEwMDAwMA=="
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "3",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 21,
+          "proposal": {
+            "title": "dstack inv001",
+            "description": "inv001",
+            "proposer": "neutron1hmjn9xj06kwu6gc7ksk4ekq3svzsarfrqewj4h",
+            "start_height": 20445929,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1740717890619770200"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.75"
+                }
+              }
+            },
+            "total_power": "4",
+            "msgs": [
+              {
+                "stargate": {
+                  "type_url": "/neutron.transfer.MsgTransfer",
+                  "value": "Cgh0cmFuc2ZlchIKY2hhbm5lbC0zMBpSCkRpYmMvQjU1OUE4MEQ2MjI0OUM4QUEwN0EzODBFMkEyQkVBNkU1Q0E5QTZGMDc5QzkxMkMzQTlFOUI0OTQxMDVFNEY4MRIKMzg0MDAwMDAwMCJCbmV1dHJvbjE4N3RjNWpsdHd3Z24yNWd1dXd1ZWhxMDRhNHdwcmcwNTJuNnFmaDg1d2w2cW03dm1rcDhxbTI2cmRkKixub2JsZTF1ZTMzM3V5cGVuYzhka3JrZTVtcjluZmd5cng3eTg2bjZ5YzBtYTIAOID4rZ6a+JqVGEoiEg8KBXVudHJuEgYxMDAwMDAaDwoFdW50cm4SBjEwMDAwMA=="
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "3",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 22,
+          "proposal": {
+            "title": "dstack inv002",
+            "description": "inv002",
+            "proposer": "neutron1hmjn9xj06kwu6gc7ksk4ekq3svzsarfrqewj4h",
+            "start_height": 20930692,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1741861044538874683"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.75"
+                }
+              }
+            },
+            "total_power": "4",
+            "msgs": [
+              {
+                "stargate": {
+                  "type_url": "/neutron.transfer.MsgTransfer",
+                  "value": "Cgh0cmFuc2ZlchIKY2hhbm5lbC0zMBpSCkRpYmMvQjU1OUE4MEQ2MjI0OUM4QUEwN0EzODBFMkEyQkVBNkU1Q0E5QTZGMDc5QzkxMkMzQTlFOUI0OTQxMDVFNEY4MRIKMjg4MDAwMDAwMCJCbmV1dHJvbjE4N3RjNWpsdHd3Z24yNWd1dXd1ZWhxMDRhNHdwcmcwNTJuNnFmaDg1d2w2cW03dm1rcDhxbTI2cmRkKixub2JsZTF1ZTMzM3V5cGVuYzhka3JrZTVtcjluZmd5cng3eTg2bjZ5YzBtYTIAOID0/eKw7p6XGEoiEg8KBXVudHJuEgYxMDAwMDAaDwoFdW50cm4SBjEwMDAwMA=="
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "3",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 23,
+          "proposal": {
+            "title": "Figma expenses October-April",
+            "description": "Expenses for Figma between October 2024 - April 2025",
+            "proposer": "neutron1rzna4qxaqs708hf2txvl4ss4ltmjqgd2xah7f0",
+            "start_height": 23651576,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1746294542392105484"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.75"
+                }
+              }
+            },
+            "total_power": "4",
+            "msgs": [
+              {
+                "bank": {
+                  "send": {
+                    "to_address": "neutron1rzna4qxaqs708hf2txvl4ss4ltmjqgd2xah7f0",
+                    "amount": [
+                      {
+                        "denom": "ibc/B559A80D62249C8AA07A380E2A2BEA6E5CA9A6F079C912C3A9E9B494105E4F81",
+                        "amount": "330000000"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "3",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 24,
+          "proposal": {
+            "title": "Rebel Defi February, March & April expenses",
+            "description": "Payments for variety of online services.\n\n\u00a319.20 + \u00a319.20 + \u00a319.20 + \u00a322.89 + \u00a322.96 + \u00a321.94 = \u00a3125.39 = $167.01",
+            "proposer": "neutron1yvm0jdvzm5l3e4yecfrh7raz8n9pvm8slvgmrf",
+            "start_height": 23692002,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1746337076789755508"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.75"
+                }
+              }
+            },
+            "total_power": "4",
+            "msgs": [
+              {
+                "bank": {
+                  "send": {
+                    "to_address": "neutron1yvm0jdvzm5l3e4yecfrh7raz8n9pvm8slvgmrf",
+                    "amount": [
+                      {
+                        "denom": "ibc/B559A80D62249C8AA07A380E2A2BEA6E5CA9A6F079C912C3A9E9B494105E4F81",
+                        "amount": "167010000"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "3",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 25,
+          "proposal": {
+            "title": "Swap half of NTRN to USDC",
+            "description": ".",
+            "proposer": "neutron1gjvzkm5hnygc7fzwm53qav9n3ahncl0pkt5epv",
+            "start_height": 27782748,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1750500208056124835"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.75"
+                }
+              }
+            },
+            "total_power": "4",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "neutron18c8qejysp4hgcfuxdpj4wf29mevzwllz5yh8uayjxamwtrs0n9fshq9vtv",
+                    "msg": "eyJzd2FwIjp7Im9mZmVyX2Fzc2V0Ijp7ImluZm8iOnsibmF0aXZlX3Rva2VuIjp7ImRlbm9tIjoidW50cm4ifX0sImFtb3VudCI6IjEyNzQ4ODYxODQzIn0sIm1heF9zcHJlYWQiOiIwLjAwNSIsImJlbGllZl9wcmljZSI6IjExLjA4MzUwMzQyOTQ0MTI1OTU5MiJ9fQ==",
+                    "funds": [
+                      {
+                        "denom": "untrn",
+                        "amount": "12748861843"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "execution_failed",
+            "votes": {
+              "yes": "3",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 26,
+          "proposal": {
+            "title": "Swap half NTRN to USDC",
+            "description": "Swap half NTRN to USDC",
+            "proposer": "neutron1yvm0jdvzm5l3e4yecfrh7raz8n9pvm8slvgmrf",
+            "start_height": 27821211,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1750540077848214058"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.75"
+                }
+              }
+            },
+            "total_power": "4",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "neutron1rwj6mfxzzrwskur73v326xwuff52vygqk73lr7azkehnfzz5f5wskwekf4",
+                    "msg": "eyJleGVjdXRlX3N3YXBfb3BlcmF0aW9ucyI6eyJvcGVyYXRpb25zIjpbeyJhc3Ryb19zd2FwIjp7Im9mZmVyX2Fzc2V0X2luZm8iOnsibmF0aXZlX3Rva2VuIjp7ImRlbm9tIjoidW50cm4ifX0sImFza19hc3NldF9pbmZvIjp7Im5hdGl2ZV90b2tlbiI6eyJkZW5vbSI6ImZhY3RvcnkvbmV1dHJvbjFrNmhyMGY4M2U3dW4yd2pmMjljc3BrN2o2OWpybnNrazY1azNlazJuajlkenRybHpwajZxMDBydHNhL3VkYXRvbSJ9fX19LHsiYXN0cm9fc3dhcCI6eyJvZmZlcl9hc3NldF9pbmZvIjp7Im5hdGl2ZV90b2tlbiI6eyJkZW5vbSI6ImZhY3RvcnkvbmV1dHJvbjFrNmhyMGY4M2U3dW4yd2pmMjljc3BrN2o2OWpybnNrazY1azNlazJuajlkenRybHpwajZxMDBydHNhL3VkYXRvbSJ9fSwiYXNrX2Fzc2V0X2luZm8iOnsibmF0aXZlX3Rva2VuIjp7ImRlbm9tIjoiaWJjL0I1NTlBODBENjIyNDlDOEFBMDdBMzgwRTJBMkJFQTZFNUNBOUE2RjA3OUM5MTJDM0E5RTlCNDk0MTA1RTRGODEifX19fV0sIm1pbmltdW1fcmVjZWl2ZSI6IjExMTk5MDY5MTYifX0=",
+                    "funds": [
+                      {
+                        "denom": "untrn",
+                        "amount": "12748861843"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "closed",
+            "votes": {
+              "yes": "2",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 27,
+          "proposal": {
+            "title": "NTRN > USDC",
+            "description": "Swap 50% of fees to USDC",
+            "proposer": "neutron1yvm0jdvzm5l3e4yecfrh7raz8n9pvm8slvgmrf",
+            "start_height": 28108062,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1750837368808100323"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.75"
+                }
+              }
+            },
+            "total_power": "4",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "neutron18c8qejysp4hgcfuxdpj4wf29mevzwllz5yh8uayjxamwtrs0n9fshq9vtv",
+                    "msg": "eyJzd2FwIjp7Im9mZmVyX2Fzc2V0Ijp7ImluZm8iOnsibmF0aXZlX3Rva2VuIjp7ImRlbm9tIjoidW50cm4ifX0sImFtb3VudCI6IjEyNzQ4ODYxODQzIn0sIm1heF9zcHJlYWQiOiIwLjAwNSIsImJlbGllZl9wcmljZSI6IjEyLjU5ODE0ODg1Mjg2OTM0NTYxNCJ9fQ==",
+                    "funds": [
+                      {
+                        "denom": "untrn",
+                        "amount": "12748861843"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "3",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 28,
+          "proposal": {
+            "title": "NTRN > USDC",
+            "description": "Swap 50% of fees to USDC",
+            "proposer": "neutron1gjvzkm5hnygc7fzwm53qav9n3ahncl0pkt5epv",
+            "start_height": 28112856,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1750842342732529713"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.75"
+                }
+              }
+            },
+            "total_power": "4",
+            "msgs": [
+              {
+                "wasm": {
+                  "execute": {
+                    "contract_addr": "neutron1rwj6mfxzzrwskur73v326xwuff52vygqk73lr7azkehnfzz5f5wskwekf4",
+                    "msg": "eyJleGVjdXRlX3N3YXBfb3BlcmF0aW9ucyI6eyJvcGVyYXRpb25zIjpbeyJhc3Ryb19zd2FwIjp7Im9mZmVyX2Fzc2V0X2luZm8iOnsibmF0aXZlX3Rva2VuIjp7ImRlbm9tIjoidW50cm4ifX0sImFza19hc3NldF9pbmZvIjp7Im5hdGl2ZV90b2tlbiI6eyJkZW5vbSI6ImZhY3RvcnkvbmV1dHJvbjFrNmhyMGY4M2U3dW4yd2pmMjljc3BrN2o2OWpybnNrazY1azNlazJuajlkenRybHpwajZxMDBydHNhL3VkYXRvbSJ9fX19LHsiYXN0cm9fc3dhcCI6eyJvZmZlcl9hc3NldF9pbmZvIjp7Im5hdGl2ZV90b2tlbiI6eyJkZW5vbSI6ImZhY3RvcnkvbmV1dHJvbjFrNmhyMGY4M2U3dW4yd2pmMjljc3BrN2o2OWpybnNrazY1azNlazJuajlkenRybHpwajZxMDBydHNhL3VkYXRvbSJ9fSwiYXNrX2Fzc2V0X2luZm8iOnsibmF0aXZlX3Rva2VuIjp7ImRlbm9tIjoiaWJjL0I1NTlBODBENjIyNDlDOEFBMDdBMzgwRTJBMkJFQTZFNUNBOUE2RjA3OUM5MTJDM0E5RTlCNDk0MTA1RTRGODEifX19fV0sIm1pbmltdW1fcmVjZWl2ZSI6IjEwMDYyNDU5ODYifX0=",
+                    "funds": [
+                      {
+                        "denom": "untrn",
+                        "amount": "12748861843"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "4",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 29,
+          "proposal": {
+            "title": "Invoice 2025-002",
+            "description": "Payment",
+            "proposer": "neutron1gjvzkm5hnygc7fzwm53qav9n3ahncl0pkt5epv",
+            "start_height": 28194129,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1750927027139675952"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.75"
+                }
+              }
+            },
+            "total_power": "4",
+            "msgs": [
+              {
+                "bank": {
+                  "send": {
+                    "to_address": "neutron1nhnenkl8rcqfng0qee9dkgykg7q6k52sj03760",
+                    "amount": [
+                      {
+                        "denom": "ibc/B559A80D62249C8AA07A380E2A2BEA6E5CA9A6F079C912C3A9E9B494105E4F81",
+                        "amount": "45000000000"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "rejected",
+            "votes": {
+              "yes": "1",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 30,
+          "proposal": {
+            "title": "Figma Expenses May-June 2025",
+            "description": "Expenses for Figma between May 2025 - June 2025",
+            "proposer": "neutron1rzna4qxaqs708hf2txvl4ss4ltmjqgd2xah7f0",
+            "start_height": 28307891,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1751045589765765841"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.75"
+                }
+              }
+            },
+            "total_power": "4",
+            "msgs": [
+              {
+                "bank": {
+                  "send": {
+                    "to_address": "neutron1rzna4qxaqs708hf2txvl4ss4ltmjqgd2xah7f0",
+                    "amount": [
+                      {
+                        "denom": "ibc/B559A80D62249C8AA07A380E2A2BEA6E5CA9A6F079C912C3A9E9B494105E4F81",
+                        "amount": "162000000"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "rejected",
+            "votes": {
+              "yes": "1",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 31,
+          "proposal": {
+            "title": "Straylight Invoice #2",
+            "description": "Pixels have been created and moved into place",
+            "proposer": "neutron1rzna4qxaqs708hf2txvl4ss4ltmjqgd2xah7f0",
+            "start_height": 28308048,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1751045753011986389"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.75"
+                }
+              }
+            },
+            "total_power": "4",
+            "msgs": [
+              {
+                "bank": {
+                  "send": {
+                    "to_address": "neutron1rzna4qxaqs708hf2txvl4ss4ltmjqgd2xah7f0",
+                    "amount": [
+                      {
+                        "denom": "ibc/B559A80D62249C8AA07A380E2A2BEA6E5CA9A6F079C912C3A9E9B494105E4F81",
+                        "amount": "15000000000"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "rejected",
+            "votes": {
+              "yes": "0",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 32,
+          "proposal": {
+            "title": "Mint fee refund",
+            "description": "Refund of mint fee due to incomplete NFT collection being uploaded.",
+            "proposer": "neutron1yvm0jdvzm5l3e4yecfrh7raz8n9pvm8slvgmrf",
+            "start_height": 30171420,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1753007165209214036"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.75"
+                }
+              }
+            },
+            "total_power": "4",
+            "msgs": [
+              {
+                "bank": {
+                  "send": {
+                    "to_address": "neutron1s6jjyxxmwx8jns4ye0yf92tdyq8cs8qswgmm28",
+                    "amount": [
+                      {
+                        "denom": "ibc/B559A80D62249C8AA07A380E2A2BEA6E5CA9A6F079C912C3A9E9B494105E4F81",
+                        "amount": "100000000"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "3",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 33,
+          "proposal": {
+            "title": "Figma Expenses May-June 2025",
+            "description": "Expenses for Figma between May 2025 - June 2025",
+            "proposer": "neutron1gjvzkm5hnygc7fzwm53qav9n3ahncl0pkt5epv",
+            "start_height": 30991150,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1753900383068547428"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.75"
+                }
+              }
+            },
+            "total_power": "4",
+            "msgs": [
+              {
+                "bank": {
+                  "send": {
+                    "to_address": "neutron1rzna4qxaqs708hf2txvl4ss4ltmjqgd2xah7f0",
+                    "amount": [
+                      {
+                        "denom": "ibc/B559A80D62249C8AA07A380E2A2BEA6E5CA9A6F079C912C3A9E9B494105E4F81",
+                        "amount": "162000000"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "rejected",
+            "votes": {
+              "yes": "2",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 34,
+          "proposal": {
+            "title": "Distribute Treasury",
+            "description": "Paying open invoices",
+            "proposer": "neutron1gjvzkm5hnygc7fzwm53qav9n3ahncl0pkt5epv",
+            "start_height": 30991322,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1753900572134548069"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.75"
+                }
+              }
+            },
+            "total_power": "4",
+            "msgs": [
+              {
+                "bank": {
+                  "send": {
+                    "to_address": "neutron1rzna4qxaqs708hf2txvl4ss4ltmjqgd2xah7f0",
+                    "amount": [
+                      {
+                        "denom": "ibc/B559A80D62249C8AA07A380E2A2BEA6E5CA9A6F079C912C3A9E9B494105E4F81",
+                        "amount": "15000000000"
+                      }
+                    ]
+                  }
+                }
+              },
+              {
+                "bank": {
+                  "send": {
+                    "to_address": "neutron1hmjn9xj06kwu6gc7ksk4ekq3svzsarfrqewj4h",
+                    "amount": [
+                      {
+                        "denom": "ibc/B559A80D62249C8AA07A380E2A2BEA6E5CA9A6F079C912C3A9E9B494105E4F81",
+                        "amount": "15000000000"
+                      }
+                    ]
+                  }
+                }
+              },
+              {
+                "bank": {
+                  "send": {
+                    "to_address": "neutron1yvm0jdvzm5l3e4yecfrh7raz8n9pvm8slvgmrf",
+                    "amount": [
+                      {
+                        "denom": "ibc/B559A80D62249C8AA07A380E2A2BEA6E5CA9A6F079C912C3A9E9B494105E4F81",
+                        "amount": "15000000000"
+                      }
+                    ]
+                  }
+                }
+              },
+              {
+                "bank": {
+                  "send": {
+                    "to_address": "neutron1gjvzkm5hnygc7fzwm53qav9n3ahncl0pkt5epv",
+                    "amount": [
+                      {
+                        "denom": "ibc/B559A80D62249C8AA07A380E2A2BEA6E5CA9A6F079C912C3A9E9B494105E4F81",
+                        "amount": "45000000000"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "rejected",
+            "votes": {
+              "yes": "2",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 35,
+          "proposal": {
+            "title": "Distribute Treasury",
+            "description": "Paying open invoices",
+            "proposer": "neutron1gjvzkm5hnygc7fzwm53qav9n3ahncl0pkt5epv",
+            "start_height": 31559398,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1754515707839887635"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.75"
+                }
+              }
+            },
+            "total_power": "4",
+            "msgs": [
+              {
+                "bank": {
+                  "send": {
+                    "to_address": "neutron1rzna4qxaqs708hf2txvl4ss4ltmjqgd2xah7f0",
+                    "amount": [
+                      {
+                        "denom": "ibc/B559A80D62249C8AA07A380E2A2BEA6E5CA9A6F079C912C3A9E9B494105E4F81",
+                        "amount": "15000000000"
+                      }
+                    ]
+                  }
+                }
+              },
+              {
+                "bank": {
+                  "send": {
+                    "to_address": "neutron1hmjn9xj06kwu6gc7ksk4ekq3svzsarfrqewj4h",
+                    "amount": [
+                      {
+                        "denom": "ibc/B559A80D62249C8AA07A380E2A2BEA6E5CA9A6F079C912C3A9E9B494105E4F81",
+                        "amount": "15000000000"
+                      }
+                    ]
+                  }
+                }
+              },
+              {
+                "bank": {
+                  "send": {
+                    "to_address": "neutron1yvm0jdvzm5l3e4yecfrh7raz8n9pvm8slvgmrf",
+                    "amount": [
+                      {
+                        "denom": "ibc/B559A80D62249C8AA07A380E2A2BEA6E5CA9A6F079C912C3A9E9B494105E4F81",
+                        "amount": "15000000000"
+                      }
+                    ]
+                  }
+                }
+              },
+              {
+                "bank": {
+                  "send": {
+                    "to_address": "neutron1gjvzkm5hnygc7fzwm53qav9n3ahncl0pkt5epv",
+                    "amount": [
+                      {
+                        "denom": "ibc/B559A80D62249C8AA07A380E2A2BEA6E5CA9A6F079C912C3A9E9B494105E4F81",
+                        "amount": "45000000000"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "3",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 36,
+          "proposal": {
+            "title": "Rebel Defi May, June, July, August expenses",
+            "description": "Payments for variety of online services.\n\n(\u00a319.20 x 4) = \u00a376.20\n\n$105 + $28.80 = $133.80",
+            "proposer": "neutron1yvm0jdvzm5l3e4yecfrh7raz8n9pvm8slvgmrf",
+            "start_height": 32571839,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1755593032855106038"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.75"
+                }
+              }
+            },
+            "total_power": "4",
+            "msgs": [
+              {
+                "bank": {
+                  "send": {
+                    "to_address": "neutron1yvm0jdvzm5l3e4yecfrh7raz8n9pvm8slvgmrf",
+                    "amount": [
+                      {
+                        "denom": "ibc/B559A80D62249C8AA07A380E2A2BEA6E5CA9A6F079C912C3A9E9B494105E4F81",
+                        "amount": "133800000"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "3",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 37,
+          "proposal": {
+            "title": "Rebel Defi expenses",
+            "description": "Twitter \u00a384 (1 year)\n\nSquarespace \u00a319.20\n\n\u00a384 + \u00a319.20 = \u00a3103.20\n\n\u00a3103.20 -> $176\n\nVideo outsourcing $40\n\n$176 + $40 = 216\n\n",
+            "proposer": "neutron1yvm0jdvzm5l3e4yecfrh7raz8n9pvm8slvgmrf",
+            "start_height": 36404718,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1759650404084325292"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.75"
+                }
+              }
+            },
+            "total_power": "4",
+            "msgs": [
+              {
+                "bank": {
+                  "send": {
+                    "to_address": "neutron1yvm0jdvzm5l3e4yecfrh7raz8n9pvm8slvgmrf",
+                    "amount": [
+                      {
+                        "denom": "ibc/B559A80D62249C8AA07A380E2A2BEA6E5CA9A6F079C912C3A9E9B494105E4F81",
+                        "amount": "216000000"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "rejected",
+            "votes": {
+              "yes": "1",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 38,
+          "proposal": {
+            "title": "Rebel Defi expenses (reloaded)",
+            "description": "Twitter \u00a384 (1 year)\n\nSquarespace \u00a319.20\n\n\u00a384 + \u00a319.20 = \u00a3103.20\n\n\u00a3103.20 -> $176\n\nVideo outsourcing $40\n\n$176 + $40 = 216\n\n",
+            "proposer": "neutron1yvm0jdvzm5l3e4yecfrh7raz8n9pvm8slvgmrf",
+            "start_height": 36570015,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1759830624576415599"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.75"
+                }
+              }
+            },
+            "total_power": "4",
+            "msgs": [
+              {
+                "bank": {
+                  "send": {
+                    "to_address": "neutron1yvm0jdvzm5l3e4yecfrh7raz8n9pvm8slvgmrf",
+                    "amount": [
+                      {
+                        "denom": "ibc/B559A80D62249C8AA07A380E2A2BEA6E5CA9A6F079C912C3A9E9B494105E4F81",
+                        "amount": "216000000"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "3",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 39,
+          "proposal": {
+            "title": "Figma expenses May-June 2025",
+            "description": "Expenses for Figma between May 2025 - June 2025",
+            "proposer": "neutron1rzna4qxaqs708hf2txvl4ss4ltmjqgd2xah7f0",
+            "start_height": 36669392,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1759939477291857506"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.75"
+                }
+              }
+            },
+            "total_power": "4",
+            "msgs": [
+              {
+                "bank": {
+                  "send": {
+                    "to_address": "neutron1rzna4qxaqs708hf2txvl4ss4ltmjqgd2xah7f0",
+                    "amount": [
+                      {
+                        "denom": "ibc/B559A80D62249C8AA07A380E2A2BEA6E5CA9A6F079C912C3A9E9B494105E4F81",
+                        "amount": "162000000"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "3",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 40,
+          "proposal": {
+            "title": "Rebel Defi expenses Oct, Nov",
+            "description": "Squarespace \u00a319.20 x 2 = \u00a338.40\n\n50.63 USDC\n\n",
+            "proposer": "neutron1yvm0jdvzm5l3e4yecfrh7raz8n9pvm8slvgmrf",
+            "start_height": 39863917,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1762950556213297516"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.75"
+                }
+              }
+            },
+            "total_power": "4",
+            "msgs": [
+              {
+                "bank": {
+                  "send": {
+                    "to_address": "neutron1yvm0jdvzm5l3e4yecfrh7raz8n9pvm8slvgmrf",
+                    "amount": [
+                      {
+                        "denom": "ibc/B559A80D62249C8AA07A380E2A2BEA6E5CA9A6F079C912C3A9E9B494105E4F81",
+                        "amount": "50630000"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "4",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 41,
+          "proposal": {
+            "title": "Distribute Treasury",
+            "description": "Paying open invoices",
+            "proposer": "neutron1yvm0jdvzm5l3e4yecfrh7raz8n9pvm8slvgmrf",
+            "start_height": 43749387,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1766705611472045741"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.75"
+                }
+              }
+            },
+            "total_power": "4",
+            "msgs": [
+              {
+                "bank": {
+                  "send": {
+                    "to_address": "neutron1rzna4qxaqs708hf2txvl4ss4ltmjqgd2xah7f0",
+                    "amount": [
+                      {
+                        "denom": "ibc/B559A80D62249C8AA07A380E2A2BEA6E5CA9A6F079C912C3A9E9B494105E4F81",
+                        "amount": "10000000000"
+                      }
+                    ]
+                  }
+                }
+              },
+              {
+                "bank": {
+                  "send": {
+                    "to_address": "neutron1hmjn9xj06kwu6gc7ksk4ekq3svzsarfrqewj4h",
+                    "amount": [
+                      {
+                        "denom": "ibc/B559A80D62249C8AA07A380E2A2BEA6E5CA9A6F079C912C3A9E9B494105E4F81",
+                        "amount": "10000000000"
+                      }
+                    ]
+                  }
+                }
+              },
+              {
+                "bank": {
+                  "send": {
+                    "to_address": "neutron1yvm0jdvzm5l3e4yecfrh7raz8n9pvm8slvgmrf",
+                    "amount": [
+                      {
+                        "denom": "ibc/B559A80D62249C8AA07A380E2A2BEA6E5CA9A6F079C912C3A9E9B494105E4F81",
+                        "amount": "10000000000"
+                      }
+                    ]
+                  }
+                }
+              },
+              {
+                "bank": {
+                  "send": {
+                    "to_address": "neutron1gjvzkm5hnygc7fzwm53qav9n3ahncl0pkt5epv",
+                    "amount": [
+                      {
+                        "denom": "ibc/B559A80D62249C8AA07A380E2A2BEA6E5CA9A6F079C912C3A9E9B494105E4F81",
+                        "amount": "10000000000"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "3",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 42,
+          "proposal": {
+            "title": "Rebel Defi expenses Dec",
+            "description": "Squarespace \u00a319.20\n\n25.95 USDC\n\n",
+            "proposer": "neutron1yvm0jdvzm5l3e4yecfrh7raz8n9pvm8slvgmrf",
+            "start_height": 44107133,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1767055096713772532"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.75"
+                }
+              }
+            },
+            "total_power": "4",
+            "msgs": [
+              {
+                "bank": {
+                  "send": {
+                    "to_address": "neutron1yvm0jdvzm5l3e4yecfrh7raz8n9pvm8slvgmrf",
+                    "amount": [
+                      {
+                        "denom": "ibc/B559A80D62249C8AA07A380E2A2BEA6E5CA9A6F079C912C3A9E9B494105E4F81",
+                        "amount": "25950000"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "3",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        },
+        {
+          "id": 43,
+          "proposal": {
+            "title": "Distribute Treasury",
+            "description": "Paying open invoices",
+            "proposer": "neutron1gjvzkm5hnygc7fzwm53qav9n3ahncl0pkt5epv",
+            "start_height": 51071264,
+            "min_voting_period": null,
+            "expiration": {
+              "at_time": "1773878036406762708"
+            },
+            "threshold": {
+              "absolute_percentage": {
+                "percentage": {
+                  "percent": "0.75"
+                }
+              }
+            },
+            "total_power": "4",
+            "msgs": [
+              {
+                "bank": {
+                  "send": {
+                    "to_address": "neutron1rzna4qxaqs708hf2txvl4ss4ltmjqgd2xah7f0",
+                    "amount": [
+                      {
+                        "denom": "ibc/B559A80D62249C8AA07A380E2A2BEA6E5CA9A6F079C912C3A9E9B494105E4F81",
+                        "amount": "975500000"
+                      }
+                    ]
+                  }
+                }
+              },
+              {
+                "bank": {
+                  "send": {
+                    "to_address": "neutron1hmjn9xj06kwu6gc7ksk4ekq3svzsarfrqewj4h",
+                    "amount": [
+                      {
+                        "denom": "ibc/B559A80D62249C8AA07A380E2A2BEA6E5CA9A6F079C912C3A9E9B494105E4F81",
+                        "amount": "975500000"
+                      }
+                    ]
+                  }
+                }
+              },
+              {
+                "bank": {
+                  "send": {
+                    "to_address": "neutron1yvm0jdvzm5l3e4yecfrh7raz8n9pvm8slvgmrf",
+                    "amount": [
+                      {
+                        "denom": "ibc/B559A80D62249C8AA07A380E2A2BEA6E5CA9A6F079C912C3A9E9B494105E4F81",
+                        "amount": "975500000"
+                      }
+                    ]
+                  }
+                }
+              },
+              {
+                "bank": {
+                  "send": {
+                    "to_address": "neutron1gjvzkm5hnygc7fzwm53qav9n3ahncl0pkt5epv",
+                    "amount": [
+                      {
+                        "denom": "ibc/B559A80D62249C8AA07A380E2A2BEA6E5CA9A6F079C912C3A9E9B494105E4F81",
+                        "amount": "975500000"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "status": "executed",
+            "votes": {
+              "yes": "4",
+              "no": "0",
+              "abstain": "0"
+            },
+            "allow_revoting": false,
+            "veto": null
+          }
+        }
+      ]
+    }
+  ]
+}

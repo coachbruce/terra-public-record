@@ -1,27 +1,36 @@
 # terra-public-record
 
-Cryptographically indexed public documentation, Internet Archive (`web.archive.org`) snapshots, Software Heritage (`archive.softwareheritage.org`, Inria in partnership with UNESCO) git repository captures, and opening-post Discourse revision records for Terra (`phoenix-1`) governance and ecosystem protocols.
+Cryptographically timestamped public-record index, `SHA-256` manifest, Internet Archive (`web.archive.org`) and Software Heritage (`archive.softwareheritage.org`, Inria in partnership with UNESCO) registry, mechanical forum revision/sequence inventory, and assembled on-chain governance records for Terra (`phoenix-1`), Phoenix Directive / Phoenix Foundation, ERIS Protocol, Creda, Votion, and ecosystem governance.
 
-## Contents
+## Architecture (3-Layer Public Preservation)
 
-- **[`ARCHIVE_INDEX.md`](./ARCHIVE_INDEX.md)** — Master table of `33` Internet Archive captures, `8` Software Heritage permanent git repository snapshots, and `21` live HTTP `SHA-256` baselines.
-- **[`DOCUMENT_CLAUSES.md`](./DOCUMENT_CLAUSES.md)** — Indexed operational, governance, and legal clauses from published documentation (`Amp Governance`, `Disclaimer`, `Website Terms & Conditions`, `Community Guidelines`) as live on `2026-12-03`, alongside historical Wayback snapshots and commit timestamps.
-- **[`FORUM_REVISIONS.md`](./FORUM_REVISIONS.md)** — Chronological log of public opening-post (`Post #1`) Discourse revision endpoints (`/posts/<id>/revisions/<v>.json`) and post-number sequence audits on `forum.phoenix.money`.
-- **[`data/archive-manifest.json`](./data/archive-manifest.json)** — Machine-readable dataset (`SHA-256`: `337bcd335fcb2dc3e6ad2ba48182204229a2447423e6bdc7a0aa5de36bad50e0`).
-- **[`proofs/archive-manifest.json.ots`](./proofs/archive-manifest.json.ots)** — OpenTimestamps cryptographic timestamp proof of `data/archive-manifest.json`.
-- **[`scripts/check_drift.py`](./scripts/check_drift.py)** — Zero-dependency Python 3 CLI verifier (`python3 scripts/check_drift.py`) that compares live documentation pages against their `2026-12-03` `SHA-256` baseline to detect edits or removals.
+1. **`terra-public-record` (This Repository — Core Proof & Index Layer):**
+   - **[`ARCHIVE_INDEX.md`](./ARCHIVE_INDEX.md)** & **[`data/archive-manifest.json`](./data/archive-manifest.json)** — Master index of `28` upstream git repositories (with verified `2026-12-02` `HEAD` commits & offline bundle `SHA-256` digests), `40` Internet Archive (`web.archive.org`) snapshots (including raw `id_` payloads for static pages and compiled SPA JS bundles), and `21` HTTP `SHA-256` baselines (`2026-12-03`).
+   - **[`FORUM_REVISIONS.md`](./FORUM_REVISIONS.md)** — Complete, unfiltered forum-wide inventory across all `56` `forum.phoenix.money` topics (`10` topics with post-number discrepancies [`6` mid-stream gaps + `4` tail count offsets] and `20` topics with edited opening posts / `36` opening-post revision endpoints).
+   - **[`DOCUMENT_CLAUSES.md`](./DOCUMENT_CLAUSES.md)** — Short attributed excerpts of key operational, licensing, and governing-law clauses from public documentation.
+   - **[`captures/onchain-proposals/`](./captures/onchain-proposals/)** (`12` files) — Assembled public LCD governance proposal exports covering `32` selected Terra L1 governance proposals (`2022–2026`, within `#3460–#4862`) and `11` DAO DAO / CW3 multisig governance contracts.
+   - **[`proofs/`](./proofs/)** — Multi-authority RFC 3161 timestamp tokens (**DigiCert**, **Sectigo**, **Apple** `.tsr`) and **OpenTimestamps** calendar receipts (`.ots`, `PendingAttestation` until Bitcoin block confirmation via `ots upgrade`) sealing **both** this repository (`SHA256SUMS.txt`, covering all `23` non-proof files here) **and** all `335` files in the companion captures repository (`CAPTURES_SHA256SUMS.txt`).
+2. **[`terra-public-captures`](https://github.com/coachbruce/terra-public-captures) (Companion Raw Captures Mirror):** Full public website HTML/CSS snapshots, `1440×2400` viewport SPA captures, `42` verbatim Commonwealth Markdown backups, `56` complete `forum.phoenix.money` topic JSONs + `123` raw revision JSONs, and cross-chain forum exports.
+3. **Native GitHub Forks & [`terra-continuity-register`](https://github.com/coachbruce/terra-continuity-register):** Full branch-and-tag forks of the `28` upstream `erisprotocol/*`, `phoenix-directive/*`, and `credafinance/creda-docs` repositories, plus the `84`-contract `phoenix-1` control-surface register and frontend-independent CLI runbook.
 
-## Verify Locally (Python 3, Zero Dependencies)
+## Verify Cryptographic Integrity & RFC 3161 Proofs Locally
 
 ```bash
-python3 scripts/check_drift.py
-shasum -a 256 -c proofs/archive-manifest.json.sha256
-# With opentimestamps-client installed:
-ots info proofs/archive-manifest.json.ots
-ots verify -f data/archive-manifest.json proofs/archive-manifest.json.ots
+# 1. Verify all 23 non-proof files in terra-public-record match proofs/SHA256SUMS.txt
+shasum -a 256 -c proofs/SHA256SUMS.txt
+
+# 2. Verify RFC 3161 Time Stamping Authority signatures (OpenSSL 3.x + system CA bundle)
+openssl ts -verify -data proofs/SHA256SUMS.txt -in proofs/SHA256SUMS.digicert.tsr -CAfile /etc/ssl/cert.pem
+openssl ts -verify -data proofs/CAPTURES_SHA256SUMS.txt -in proofs/CAPTURES_SHA256SUMS.digicert.tsr -CAfile /etc/ssl/cert.pem
+
+# (Note: macOS built-in LibreSSL rejects Sectigo ESS-signing-cert-v2 under -verify; use Homebrew OpenSSL 3: /opt/homebrew/opt/openssl@3/bin/openssl ts -verify ...)
+openssl ts -reply -in proofs/SHA256SUMS.digicert.tsr -text
+openssl ts -reply -in proofs/SHA256SUMS.sectigo.tsr -text
+openssl ts -reply -in proofs/SHA256SUMS.apple.tsr -text
+
+# 3. Inspect or upgrade OpenTimestamps calendar receipts
+ots info proofs/SHA256SUMS.txt.ots
 ```
 
-## Non-Affiliation & Fair-Excerpt Notice
-Independent community governance research; not affiliated with, endorsed by, or operated on behalf of Terraform Labs, Phoenix Foundation, Phoenix Directive, ERIS Protocol, Backbone Labs, Astroport, or DAO DAO. Repository metadata and original scripts are licensed under MIT (`LICENSE`); short quotations in `DOCUMENT_CLAUSES.md` remain the property of their respective authors and are reproduced strictly for factual archival verification and governance commentary with full attribution to original public URLs.
-
-See [`DISCLOSURE.md`](./DISCLOSURE.md) and [`CORRECTIONS.md`](./CORRECTIONS.md) for methodology, hash notes, and correction procedures.
+## Non-Affiliation Notice
+Independent community archival and governance research repository; not affiliated with, endorsed by, or operated on behalf of Terraform Labs, Phoenix Foundation, Phoenix Directive, ERIS Protocol, Backbone Labs, Creda, Votion, Astroport, or DAO DAO. Original indexing scripts and metadata are MIT-licensed (`LICENSE`); referenced upstream materials remain subject to their respective licenses.
