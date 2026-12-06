@@ -23,7 +23,7 @@ shasum -a 256 -c proofs/SHA256SUMS.txt
 openssl ts -verify -data proofs/SHA256SUMS.txt -in proofs/SHA256SUMS.digicert.tsr -CAfile /etc/ssl/cert.pem
 openssl ts -verify -data proofs/CAPTURES_SHA256SUMS.txt -in proofs/CAPTURES_SHA256SUMS.digicert.tsr -CAfile /etc/ssl/cert.pem
 
-# (Note: macOS built-in LibreSSL rejects Sectigo ESS-signing-cert-v2 under -verify; use Homebrew OpenSSL 3: /opt/homebrew/opt/openssl@3/bin/openssl ts -verify ...)
+*(Note: Some LibreSSL builds reject `ESS-cert-v2` TSA responses; use OpenSSL >= 3.0.)*
 openssl ts -reply -in proofs/SHA256SUMS.digicert.tsr -text
 openssl ts -reply -in proofs/SHA256SUMS.sectigo.tsr -text
 openssl ts -reply -in proofs/SHA256SUMS.apple.tsr -text
@@ -33,4 +33,13 @@ ots info proofs/SHA256SUMS.txt.ots
 ```
 
 ## Non-Affiliation Notice
-Independent community archival and governance research repository; not affiliated with, endorsed by, or operated on behalf of Terraform Labs, Phoenix Foundation, Phoenix Directive, ERIS Protocol, Backbone Labs, Creda, Votion, Astroport, or DAO DAO. Original indexing scripts and metadata are MIT-licensed (`LICENSE`); referenced upstream materials remain subject to their respective licenses.
+Independent community archival and public-record archive; not affiliated with, endorsed by, or operated on behalf of Terraform Labs, Phoenix Foundation, Phoenix Directive, ERIS Protocol, Backbone Labs, Creda, Votion, Astroport, or DAO DAO. Original indexing scripts and metadata are MIT-licensed (`LICENSE`); referenced upstream materials remain subject to their respective licenses.
+
+---
+
+## `2026-12-06` Update — Boost DAO / FUEL Captures & Expanded Wayback Index
+
+- **[`BOOSTDAO_FUEL_PRESERVATION.md`](./BOOSTDAO_FUEL_PRESERVATION.md)** — Catalog of `65` public captures for `www.boostdao.io` (static assets + `1440×2400` headless SPA captures), `@Boost_DAO` public timeline, `@boost.dao` Medium RSS, public Telegram previews, `github.com/boostdao` & upstream pull requests/patches, public DNS/RDAP/`crt.sh` Certificate Transparency records, Terra & Neutron CosmWasm contract state dumps, `27` Wayback Machine snapshots, Software Heritage origin saves, and Ghostarchive (`https://ghostarchive.org/archive/5JsWF`).
+- **Expanded [`ARCHIVE_INDEX.md`](./ARCHIVE_INDEX.md)** — Indexes `45` supplemental historical & `2026-12-04` Wayback Machine snapshots plus all `27` Boost DAO / FUEL Wayback snapshots.
+- **Upgraded Bitcoin OpenTimestamps Proofs:** Both `2026-12-03` `.ots` receipts (`proofs/SHA256SUMS.txt.ots` and `proofs/CAPTURES_SHA256SUMS.txt.ots`) have been upgraded to Bitcoin-block-confirmed Merkle proofs (`blocks 978682, 978684, 978704`). New `2026-12-06` manifests (`BOOSTDAO_SHA256SUMS.txt` and `RECORD_2026_12_06_SHA256SUMS.txt`) are signed by **DigiCert**, **Apple**, and **Sectigo** RFC 3161 TSAs + **OpenTimestamps**.
+- **Additional GitHub Mirror Forks:** [`coachbruce/boostdao-astroport-token-lists`](https://github.com/coachbruce/boostdao-astroport-token-lists) and [`coachbruce/boostdao-chain-registry`](https://github.com/coachbruce/boostdao-chain-registry).

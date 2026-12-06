@@ -1,8 +1,8 @@
 # Public Archive Index (Git Forks, Wayback Machine, Software Heritage & Cryptographic Timestamps)
 
-- **Compiled Date (UTC):** `2026-12-04` (indexing `2026-12-02` & `2026-12-03` captures)
+- **Compiled Date (UTC):** `2026-12-06` (original `2026-12-02`–`2026-12-04` index expanded with supplemental Wayback snapshots, Bitcoin-confirmed `2026-12-03` `.ots` proofs, and `2026-12-06` Boost DAO / FUEL captures)
 - **Manifest SHA-256 (`data/archive-manifest.json`):** `33e7d8adb11bf1026bb622dff2bc11b3e413ea081f969f098eecdc078341e206`
-- **Core Payload Checksums:** [`proofs/SHA256SUMS.txt`](./proofs/SHA256SUMS.txt) — signed by **DigiCert**, **Sectigo**, and **Apple** RFC 3161 TSAs + **OpenTimestamps** calendar receipt (`PendingAttestation` until Bitcoin block confirmation).
+- **Core Payload Checksums:** [`proofs/SHA256SUMS.txt`](./proofs/SHA256SUMS.txt) — signed by **DigiCert**, **Sectigo**, and **Apple** RFC 3161 TSAs + **OpenTimestamps** calendar receipt (upgraded `2026-12-06` to Bitcoin-block-confirmed Merkle proofs across blocks `978682`, `978684`, `978704`).
 - **Companion Captures Checksums (`terra-public-captures`):** [`proofs/CAPTURES_SHA256SUMS.txt`](./proofs/CAPTURES_SHA256SUMS.txt) (`SHA-256`: `ad63bfd21fca628169d9beec95b05ddb42a3a46c24ceb884e47ffe1dece6038b`) — independently signed by **DigiCert**, **Sectigo**, and **Apple** RFC 3161 TSAs + **OpenTimestamps** inside [`proofs/`](./proofs/).
 
 ## 1. Upstream Protocol, Foundation & Documentation Git Repositories (`28` Repositories)
@@ -110,3 +110,98 @@
 | `https://docs.erisprotocol.com/tech/liquid-staking/` | 21,169 | `295cb89cc2484873820d139b54d0a7654f1515d56367ca380626c4056c6be9ce` | `2026-12-03` |
 | `https://docs.erisprotocol.com/legal/disclaimer/` | 25,583 | `bf812f0b3b9d3e6034e3db075dbcb0de30fa1cfac08166ab117b211bd24d41b0` | `2026-12-03` |
 | `https://docs.erisprotocol.com/legal/toc/` | 56,283 | `9fb921bb5fd644d8ccf1924fa893bb490edccb96634afca4a2d4f042708166ce` | `2026-12-03` |
+
+---
+
+## 4. Supplemental Historical & `2026-12-04` Wayback Machine Captures (`45` Snapshots)
+
+| Timestamp (UTC) | Original URL | Wayback Machine Snapshot |
+| :--- | :--- | :--- |
+| `20220509215315` | `https://www.erisprotocol.com/` | [Snapshot](https://web.archive.org/web/20220509215315/https://www.erisprotocol.com/) |
+| `20230102134944` | `https://agora.terra.money/discussion/8789` | [Snapshot](https://web.archive.org/web/20230102134944id_/https://agora.terra.money/discussion/8789) |
+| `20230106011238` | `https://agora.terra.money/discussion/8789-revised-eris-grant-proposal` | [Snapshot](https://web.archive.org/web/20230106011238id_/https://agora.terra.money/discussion/8789-revised-eris-grant-proposal) |
+| `20230930152649` | `https://docs.erisprotocol.com/legal/toc/` | [Snapshot](https://web.archive.org/web/20230930152649/https://docs.erisprotocol.com/legal/toc/) |
+| `20230930171420` | `https://docs.erisprotocol.com/products/amplifier/` | [Snapshot](https://web.archive.org/web/20230930171420/https://docs.erisprotocol.com/products/amplifier/) |
+| `20240629170818` | `https://commonwealth.im/terra/discussion/23826` | [Snapshot](https://web.archive.org/web/20240629170818/https://commonwealth.im/terra/discussion/23826) |
+| `20240629170818` | `https://commonwealth.im/terra/discussion/23826` | [Snapshot](https://web.archive.org/web/20240629170818id_/https://commonwealth.im/terra/discussion/23826) |
+| `20240629184115` | `https://commonwealth.im/terra/discussion/23826-the-phoenix-directive` | [Snapshot](https://web.archive.org/web/20240629184115/https://commonwealth.im/terra/discussion/23826-the-phoenix-directive) |
+| `20240629184115` | `https://commonwealth.im/terra/discussion/23826-the-phoenix-directive` | [Snapshot](https://web.archive.org/web/20240629184115id_/https://commonwealth.im/terra/discussion/23826-the-phoenix-directive) |
+| `20240814173058` | `https://commonwealth.im/terra/discussion/24385-launching-terra-liquidity-alliance` | [Snapshot](https://web.archive.org/web/20240814173058/https://commonwealth.im/terra/discussion/24385-launching-terra-liquidity-alliance) |
+| `20240814173058` | `https://commonwealth.im/terra/discussion/24385-launching-terra-liquidity-alliance` | [Snapshot](https://web.archive.org/web/20240814173058id_/https://commonwealth.im/terra/discussion/24385-launching-terra-liquidity-alliance) |
+| `20240904062146` | `https://commonwealth.im/terra/discussion/23826-the-phoenix-directive-updated` | [Snapshot](https://web.archive.org/web/20240904062146/https://commonwealth.im/terra/discussion/23826-the-phoenix-directive-updated) |
+| `20240904062146` | `https://commonwealth.im/terra/discussion/23826-the-phoenix-directive-updated` | [Snapshot](https://web.archive.org/web/20240904062146id_/https://commonwealth.im/terra/discussion/23826-the-phoenix-directive-updated) |
+| `20240919015335` | `https://commonwealth.im/terra/discussion/24385-launching-terra-liquidity-alliance` | [Snapshot](https://web.archive.org/web/20240919015335/https://commonwealth.im/terra/discussion/24385-launching-terra-liquidity-alliance) |
+| `20240919015335` | `https://commonwealth.im/terra/discussion/24385-launching-terra-liquidity-alliance` | [Snapshot](https://web.archive.org/web/20240919015335id_/https://commonwealth.im/terra/discussion/24385-launching-terra-liquidity-alliance) |
+| `20241103094743` | `https://commonwealth.im/terra/discussion/23826-the-phoenix-directive-updated` | [Snapshot](https://web.archive.org/web/20241103094743/https://commonwealth.im/terra/discussion/23826-the-phoenix-directive-updated) |
+| `20241103094743` | `https://commonwealth.im/terra/discussion/23826-the-phoenix-directive-updated` | [Snapshot](https://web.archive.org/web/20241103094743id_/https://commonwealth.im/terra/discussion/23826-the-phoenix-directive-updated) |
+| `20241115084252` | `https://github.com/erisprotocol/contracts-ve3` | [Snapshot](https://web.archive.org/web/20241115084252/https://github.com/erisprotocol/contracts-ve3) |
+| `20250125070820` | `https://common.xyz/terra/discussion/24385-launching-terra-liquidity-alliance` | [Snapshot](https://web.archive.org/web/20250125070820/https://common.xyz/terra/discussion/24385-launching-terra-liquidity-alliance) |
+| `20250125070820` | `https://common.xyz/terra/discussion/24385-launching-terra-liquidity-alliance` | [Snapshot](https://web.archive.org/web/20250125070820id_/https://common.xyz/terra/discussion/24385-launching-terra-liquidity-alliance) |
+| `20250828041642` | `https://docs.erisprotocol.com/legal/toc/` | [Snapshot](https://web.archive.org/web/20250828041642/https://docs.erisprotocol.com/legal/toc/) |
+| `20251105120146` | `https://creda.finance/` | [Snapshot](https://web.archive.org/web/20251105120146/https://creda.finance/) |
+| `20260511161905` | `https://docs.erisprotocol.com/products/amplifier/` | [Snapshot](https://web.archive.org/web/20260511161905/https://docs.erisprotocol.com/products/amplifier/) |
+| `20260512005940` | `https://creda.finance/` | [Snapshot](https://web.archive.org/web/20260512005940/https://creda.finance/) |
+| `20260512085529` | `https://phoenix.money/` | [Snapshot](https://web.archive.org/web/20260512085529/https://phoenix.money/) |
+| `20260606230715` | `https://www.erisprotocol.com/` | [Snapshot](https://web.archive.org/web/20260606230715/https://www.erisprotocol.com/) |
+| `20261018230505` | `https://github.com/phoenix-directive/docs/commit/7cebbd26048f0e1568a2aed55177090b90788d8b` | [Snapshot](https://web.archive.org/web/20261018230505/https://github.com/phoenix-directive/docs/commit/7cebbd26048f0e1568a2aed55177090b90788d8b) |
+| `20261018230505` | `https://github.com/phoenix-directive/docs/commit/7cebbd26048f0e1568a2aed55177090b90788d8b` | [Snapshot](https://web.archive.org/web/20261018230505id_/https://github.com/phoenix-directive/docs/commit/7cebbd26048f0e1568a2aed55177090b90788d8b) |
+| `20261018230521` | `https://github.com/phoenix-directive/docs/blob/7cebbd26048f0e1568a2aed55177090b90788d8b/common_backup/2024-08-12_24385_launching-terra-liquidity-alliance.md` | [Snapshot](https://web.archive.org/web/20261018230521/https://github.com/phoenix-directive/docs/blob/7cebbd26048f0e1568a2aed55177090b90788d8b/common_backup/2024-08-12_24385_launching-terra-liquidity-alliance.md) |
+| `20261018230521` | `https://github.com/phoenix-directive/docs/blob/7cebbd26048f0e1568a2aed55177090b90788d8b/common_backup/2024-08-12_24385_launching-terra-liquidity-alliance.md` | [Snapshot](https://web.archive.org/web/20261018230521id_/https://github.com/phoenix-directive/docs/blob/7cebbd26048f0e1568a2aed55177090b90788d8b/common_backup/2024-08-12_24385_launching-terra-liquidity-alliance.md) |
+| `20261019185712` | `https://forum.phoenix.money/t/add-dedi-cated-lst-category/46.rss` | [Snapshot](https://web.archive.org/web/20261019185712id_/https://forum.phoenix.money/t/add-dedi-cated-lst-category/46.rss) |
+| `20261019214616` | `https://forum.phoenix.money/t/phoenix-foundation-appointment-of-an-emergency-supervisor/47/56` | [Snapshot](https://web.archive.org/web/20261019214616/https://forum.phoenix.money/t/phoenix-foundation-appointment-of-an-emergency-supervisor/47/56) |
+| `20261019214622` | `https://forum.phoenix.money/t/phoenix-foundation-appointment-of-an-emergency-supervisor/47?print=true` | [Snapshot](https://web.archive.org/web/20261019214622/https://forum.phoenix.money/t/phoenix-foundation-appointment-of-an-emergency-supervisor/47?print=true) |
+| `20261019222735` | `https://forum.phoenix.money/t/phoenix-foundation-appointment-of-an-emergency-supervisor/47/57` | [Snapshot](https://web.archive.org/web/20261019222735/https://forum.phoenix.money/t/phoenix-foundation-appointment-of-an-emergency-supervisor/47/57) |
+| `20261019222926` | `https://forum.phoenix.money/t/phoenix-foundation-appointment-of-an-emergency-supervisor/47/55` | [Snapshot](https://web.archive.org/web/20261019222926/https://forum.phoenix.money/t/phoenix-foundation-appointment-of-an-emergency-supervisor/47/55) |
+| `20261020` | `https://forum.phoenix.money/t/phoenix-foundation-appointment-of-an-emergency-supervisor/47/59` | [Snapshot](https://web.archive.org/web/20261020/https://forum.phoenix.money/t/phoenix-foundation-appointment-of-an-emergency-supervisor/47/59) |
+| `20261202213222` | `https://www.kryptix.app/` | [Snapshot](https://web.archive.org/web/20261202213222/https://www.kryptix.app/) |
+| `20261202213222` | `https://www.kryptix.app/assets/index-CJSZloy4.css` | [Snapshot](https://web.archive.org/web/20261202213222/https://www.kryptix.app/assets/index-CJSZloy4.css) |
+| `20261202213222` | `https://www.kryptix.app/assets/index-gD3PXbMt.js` | [Snapshot](https://web.archive.org/web/20261202213222/https://www.kryptix.app/assets/index-gD3PXbMt.js) |
+| `20261202213524` | `https://github.com/kryptix-app/docs` | [Snapshot](https://web.archive.org/web/20261202213524/https://github.com/kryptix-app/docs) |
+| `20261204140958` | `https://medium.com/@eris_protocol/eris-protocol-changes-to-amp-governance-d98b792b84cc` | [Snapshot](https://web.archive.org/web/20261204140958/https://medium.com/@eris_protocol/eris-protocol-changes-to-amp-governance-d98b792b84cc) |
+| `20261204141030` | `https://www.erisprotocol.com/868.de6917d6e77218ad.js` | [Snapshot](https://web.archive.org/web/20261204141030/https://www.erisprotocol.com/868.de6917d6e77218ad.js) |
+| `20261204141108` | `https://github.com/erisprotocol/contracts-terra/commit/ad7c0cfd9067d99300da67679ba02306f1a3af40` | [Snapshot](https://web.archive.org/web/20261204141108/https://github.com/erisprotocol/contracts-terra/commit/ad7c0cfd9067d99300da67679ba02306f1a3af40) |
+| `20261204141151` | `https://github.com/erisprotocol/contracts-terra/commit/e74ae5fdbb6caf6461eed3ff62bdc3260b5f30bb` | [Snapshot](https://web.archive.org/web/20261204141151/https://github.com/erisprotocol/contracts-terra/commit/e74ae5fdbb6caf6461eed3ff62bdc3260b5f30bb) |
+| `20261204141307` | `https://medium.com/feed/@eris_protocol` | [Snapshot](https://web.archive.org/web/20261204141307/https://medium.com/feed/@eris_protocol) |
+
+---
+
+## 5. Boost DAO & FUEL Public Captures (`2026-12-06`)
+
+See **[`BOOSTDAO_FUEL_PRESERVATION.md`](./BOOSTDAO_FUEL_PRESERVATION.md)** for full inventory and archive links.
+
+- **Companion Capture Payload:** [`coachbruce/terra-public-captures/captures/boostdao-fuel-2026-12-06/`](https://github.com/coachbruce/terra-public-captures/tree/main/captures/boostdao-fuel-2026-12-06) (`65` files)
+- **Checksum Manifest:** [`proofs/BOOSTDAO_SHA256SUMS.txt`](./proofs/BOOSTDAO_SHA256SUMS.txt) (`SHA-256`: `be663911e119358c0beb9935fd8f504b782de1ab7e623e027948ca70d92d49ff`) — signed by **DigiCert**, **Apple**, and **Sectigo** RFC 3161 TSAs + **Bitcoin OpenTimestamps** ([`.ots`](./proofs/BOOSTDAO_SHA256SUMS.txt.ots)).
+- **GitHub Mirror Forks:** [`coachbruce/boostdao-astroport-token-lists`](https://github.com/coachbruce/boostdao-astroport-token-lists), [`coachbruce/boostdao-chain-registry`](https://github.com/coachbruce/boostdao-chain-registry)
+- **Secondary Web Archive (Ghostarchive):** [`https://ghostarchive.org/archive/5JsWF`](https://ghostarchive.org/archive/5JsWF) (`https://www.boostdao.io/`)
+
+### 5.1 Boost DAO / FUEL Wayback Machine Snapshots (`27` Snapshots)
+
+| Source URL | Wayback Machine Snapshot |
+| :--- | :--- |
+| `https://www.boostdao.io/` | [Snapshot](https://web.archive.org/web/20261206114632/https://www.boostdao.io/) |
+| `https://www.boostdao.io/assets/index-CoqQNJiF.js` | [Snapshot](https://web.archive.org/web/20261206114632/https://www.boostdao.io/assets/index-CoqQNJiF.js) |
+| `https://www.boostdao.io/ignite/permissionless-terra` | [Snapshot](https://web.archive.org/web/20261206115958/https://www.boostdao.io/ignite/permissionless-terra) |
+| `https://www.boostdao.io/legal` | [Snapshot](https://web.archive.org/web/20261206120155/https://www.boostdao.io/legal) |
+| `https://github.com/boostdao` | [Snapshot](https://web.archive.org/web/20261206120607/https://github.com/boostdao) |
+| `https://github.com/boostdao/astroport-token-lists` | [Snapshot](https://web.archive.org/web/20261206115754/https://github.com/boostdao/astroport-token-lists) |
+| `https://github.com/boostdao/astroport-token-lists/commit/a923d66a3060e1913762a06a568b92e2b95716a9` | [Snapshot](https://web.archive.org/web/20261206114711/https://github.com/boostdao/astroport-token-lists/commit/a923d66a3060e1913762a06a568b92e2b95716a9) |
+| `https://github.com/boostdao/astroport-token-lists/commit/a923d66a3060e1913762a06a568b92e2b95716a9.patch` | [Snapshot](https://web.archive.org/web/20261206114733/https://github.com/boostdao/astroport-token-lists/commit/a923d66a3060e1913762a06a568b92e2b95716a9.patch) |
+| `https://github.com/boostdao/astroport-token-lists/commit/b2952cbdc6376f818042aa5daa8fd4df995a1e1d.patch` | [Snapshot](https://web.archive.org/web/20261206115821/https://github.com/boostdao/astroport-token-lists/commit/b2952cbdc6376f818042aa5daa8fd4df995a1e1d.patch) |
+| `https://github.com/boostdao/chain-registry` | [Snapshot](https://web.archive.org/web/20261206115925/https://github.com/boostdao/chain-registry) |
+| `https://github.com/astroport-fi/astroport-token-lists/commit/a923d66a3060e1913762a06a568b92e2b95716a9` | [Snapshot](https://web.archive.org/web/20261206115343/https://github.com/astroport-fi/astroport-token-lists/commit/a923d66a3060e1913762a06a568b92e2b95716a9) |
+| `https://github.com/astroport-fi/astroport-token-lists/commit/a923d66a3060e1913762a06a568b92e2b95716a9.patch` | [Snapshot](https://web.archive.org/web/20261206115408/https://github.com/astroport-fi/astroport-token-lists/commit/a923d66a3060e1913762a06a568b92e2b95716a9.patch) |
+| `https://github.com/astroport-fi/astroport-token-lists/pull/570` | [Snapshot](https://web.archive.org/web/20261206115425/https://github.com/astroport-fi/astroport-token-lists/pull/570) |
+| `https://github.com/astroport-fi/astroport-token-lists/pull/509` | [Snapshot](https://web.archive.org/web/20261206115512/https://github.com/astroport-fi/astroport-token-lists/pull/509) |
+| `https://github.com/astroport-fi/astroport-token-lists/pull/530` | [Snapshot](https://web.archive.org/web/20261206115637/https://github.com/astroport-fi/astroport-token-lists/pull/530) |
+| `https://github.com/cosmos/chain-registry/pull/5711` | [Snapshot](https://web.archive.org/web/20261206115635/https://github.com/cosmos/chain-registry/pull/5711) |
+| `https://medium.com/feed/@boost.dao` | [Snapshot](https://web.archive.org/web/20261206114746/https://medium.com/feed/@boost.dao) |
+| `https://medium.com/@boost.dao/boost-dao-litepaper-82944a73bc80` | [Snapshot](https://web.archive.org/web/20241107143450/https://medium.com/@boost.dao/boost-dao-litepaper-82944a73bc80) |
+| `https://medium.com/@boost.dao/achievements-roadmap-85d9730c264e` | [Snapshot](https://web.archive.org/web/20241113172156/https://medium.com/@boost.dao/achievements-roadmap-85d9730c264e) |
+| `https://medium.com/@boost.dao/ignite-premier-token-launchpad-and-liquidity-generator-live-on-neutron-71631d5abd82` | [Snapshot](https://web.archive.org/web/20241228011828/https://medium.com/@boost.dao/ignite-premier-token-launchpad-and-liquidity-generator-live-on-neutron-71631d5abd82) |
+| `https://medium.com/@boost.dao/introduction-to-ignite-aa840d194f2f` | [Snapshot](https://web.archive.org/web/20250307123822/https://medium.com/@boost.dao/introduction-to-ignite-aa840d194f2f) |
+| `https://t.me/s/boost_dao` | [Snapshot](https://web.archive.org/web/20261206120222/https://t.me/s/boost_dao) |
+| `https://t.me/boost_dao` | [Snapshot](https://web.archive.org/web/20261206120314/https://t.me/boost_dao) |
+| `https://t.me/boost_intern` | [Snapshot](https://web.archive.org/web/20261206120423/https://t.me/boost_intern) |
+| `https://daodao.zone/dao/neutron1ej43fvrmw40dg6xj40mmh822a8xz98rt5ad2p9tj2tgtgxw0zalsvvzm43` | [Snapshot](https://web.archive.org/web/20261206120524/https://daodao.zone/dao/neutron1ej43fvrmw40dg6xj40mmh822a8xz98rt5ad2p9tj2tgtgxw0zalsvvzm43) |
+| `https://rdap.identitydigital.services/rdap/domain/boostdao.io` | [Snapshot](https://web.archive.org/web/20261206120454/https://rdap.identitydigital.services/rdap/domain/boostdao.io) |
+| `https://forum.phoenix.money/t/phoenix-foundation-permissioned-cosmwasm-uploads-on-terra/58` | [Snapshot](https://web.archive.org/web/20261202220812/https://forum.phoenix.money/t/phoenix-foundation-permissioned-cosmwasm-uploads-on-terra/58) |
