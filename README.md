@@ -20,10 +20,9 @@ Cryptographically timestamped public-record index, `SHA-256` manifest, Internet 
 shasum -a 256 -c proofs/SHA256SUMS.txt
 
 # 2. Verify RFC 3161 Time Stamping Authority signatures (OpenSSL 3.x + system CA bundle)
-openssl ts -verify -data proofs/SHA256SUMS.txt -in proofs/SHA256SUMS.digicert.tsr -CAfile /etc/ssl/cert.pem
-openssl ts -verify -data proofs/CAPTURES_SHA256SUMS.txt -in proofs/CAPTURES_SHA256SUMS.digicert.tsr -CAfile /etc/ssl/cert.pem
+openssl ts -verify -data proofs/SHA256SUMS.txt -in proofs/SHA256SUMS.digicert.tsr -CAfile <system-ca-bundle.pem>
+openssl ts -verify -data proofs/CAPTURES_SHA256SUMS.txt -in proofs/CAPTURES_SHA256SUMS.digicert.tsr -CAfile <system-ca-bundle.pem>
 
-*(Note: Some LibreSSL builds reject `ESS-cert-v2` TSA responses; use OpenSSL >= 3.0.)*
 openssl ts -reply -in proofs/SHA256SUMS.digicert.tsr -text
 openssl ts -reply -in proofs/SHA256SUMS.sectigo.tsr -text
 openssl ts -reply -in proofs/SHA256SUMS.apple.tsr -text
@@ -43,3 +42,4 @@ Independent community archival and public-record archive; not affiliated with, e
 - **Expanded [`ARCHIVE_INDEX.md`](./ARCHIVE_INDEX.md)** — Indexes `45` supplemental historical & `2026-12-04` Wayback Machine snapshots plus all `27` Boost DAO / FUEL Wayback snapshots.
 - **Upgraded Bitcoin OpenTimestamps Proofs:** Both `2026-12-03` `.ots` receipts (`proofs/SHA256SUMS.txt.ots` and `proofs/CAPTURES_SHA256SUMS.txt.ots`) have been upgraded to Bitcoin-block-confirmed Merkle proofs (`blocks 978682, 978684, 978704`). New `2026-12-06` manifests (`BOOSTDAO_SHA256SUMS.txt` and `RECORD_2026_12_06_SHA256SUMS.txt`) are signed by **DigiCert**, **Apple**, and **Sectigo** RFC 3161 TSAs + **OpenTimestamps**.
 - **Additional GitHub Mirror Forks:** [`coachbruce/boostdao-astroport-token-lists`](https://github.com/coachbruce/boostdao-astroport-token-lists) and [`coachbruce/boostdao-chain-registry`](https://github.com/coachbruce/boostdao-chain-registry).
+- **Phase-2 Update (`2026-12-06`):** Added `21` public group Telegram captures (`Eris Protocol Chat`, `Terra Network - $LUNA`, `Lion DAO`), `votion.money` production bundle (`assets_index-BshN2yU6.js`), `10` dynamic SPA route captures, `55`-binary CosmWasm SHA-256 manifest, and `7` commit-pinned Wayback snapshots (`proofs/BOOSTDAO_PHASE2_SHA256SUMS.txt`, `SHA-256`: `a1a7a90e798fdf38c544c868507b360d1093eb35d3efda6fa4e68e2dbdd23d0b`).

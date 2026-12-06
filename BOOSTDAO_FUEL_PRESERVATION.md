@@ -1,7 +1,7 @@
 # Boost DAO & FUEL Public Capture Index (`2026-12-06`)
 
 - **Capture Date (UTC):** `2026-12-06`
-- **Preserved Capture Directory (Companion Repository):** [`coachbruce/terra-public-captures/captures/boostdao-fuel-2026-12-06/`](https://github.com/coachbruce/terra-public-captures/tree/main/captures/boostdao-fuel-2026-12-06) (`65` files)
+- **Preserved Capture Directory (Companion Repository):** [`coachbruce/terra-public-captures/captures/boostdao-fuel-2026-12-06/`](https://github.com/coachbruce/terra-public-captures/tree/clean-main/captures/boostdao-fuel-2026-12-06) (`65` files)
 - **Master Checksum File:** [`proofs/BOOSTDAO_SHA256SUMS.txt`](./proofs/BOOSTDAO_SHA256SUMS.txt) (`SHA-256`: `be663911e119358c0beb9935fd8f504b782de1ab7e623e027948ca70d92d49ff`)
 - **Cryptographic Timestamp Proofs (`proofs/`):**
   - **DigiCert RFC 3161 TSA:** [`BOOSTDAO_SHA256SUMS.digicert.tsr`](./proofs/BOOSTDAO_SHA256SUMS.digicert.tsr) (`Dec  6 12:55:33 2026 GMT`)
@@ -82,3 +82,25 @@
 
 ### 3.3 Secondary Web Archive (`ghostarchive.org`)
 - `https://www.boostdao.io/` -> [`https://ghostarchive.org/archive/5JsWF`](https://ghostarchive.org/archive/5JsWF)
+
+
+---
+
+## Phase-2 Expansion (`2026-12-06`): Public Telegram Captures, `votion.money` Bundle, Dynamic SPA Routes & CosmWasm Bytecode Hashes
+
+- **Phase-2 Checksum Manifest:** [`proofs/BOOSTDAO_PHASE2_SHA256SUMS.txt`](./proofs/BOOSTDAO_PHASE2_SHA256SUMS.txt) (`48` files, `SHA-256`: `a1a7a90e798fdf38c544c868507b360d1093eb35d3efda6fa4e68e2dbdd23d0b`) — independently timestamped by **DigiCert**, **Apple**, and **Sectigo** RFC 3161 TSAs + **Bitcoin OpenTimestamps** ([`.ots`](./proofs/BOOSTDAO_PHASE2_SHA256SUMS.txt.ots)).
+- **Public Telegram Group Captures (`21` PNGs + Index):** [`coachbruce/terra-public-captures/captures/boostdao-fuel-2026-12-06/telegram_public_statements/`](https://github.com/coachbruce/terra-public-captures/tree/clean-main/captures/boostdao-fuel-2026-12-06/telegram_public_statements) — public group captures from **Eris Protocol Chat** (`@eris_protocol`), **Terra Network - `$LUNA`**, and **Lion DAO** (`@Lion_DAO`) (`2025-01-24` through `2026-10-27`), preserving floating calendar date headers and message timestamps.
+- **`votion.money` Production Bundle:** [`votion.money/assets_index-BshN2yU6.js`](https://github.com/coachbruce/terra-public-captures/blob/clean-main/captures/boostdao-fuel-2026-12-06/votion.money/assets_index-BshN2yU6.js) (`SHA-256`: `35a750b680eed36df6eb00c123685c49371bf05881e88d69236b30d2279da9ea`) — embeds `walletConnectProjectId` (`7d8b8eec065234aa45957009f0b17938`), 5-wallet `admins` array (`[j9m24k3, t00zx8, 2t3p7y, heq0fy, k0e6jj]`), and ``/ignite/${t}/create`` routes.
+- **CosmWasm `.wasm` Bytecode SHA-256 Manifest (`55` Binaries):** [`onchain/cosmwasm_bytecode_sha256_manifest.json`](https://github.com/coachbruce/terra-public-captures/blob/clean-main/captures/boostdao-fuel-2026-12-06/onchain/cosmwasm_bytecode_sha256_manifest.json) — SHA-256 hashes across `Terra code_id 3391` (`terra1kefa2zgjn45ctj32d3tje5jdwus7px6n2klgzl`) and `Neutron code_id 2596` (`neutron1vwysfe5hhh8xyawgdmx4m42f0q6u795yheq0fy`), plus `Terra 3453, 3455, 3456, 3487, 3488, 3787` and `Neutron 2934, 2976, 2975, 3048, 3049, 4982`.
+- **Additional Rendered Dynamic SPA Routes (`10` Routes):** `/dao` (archive-RPC hydrated), `/ignite`, `/ignite/fuel`, `/ignite/fuel-tla`, `/ignite/permissionless-terra/launch/3`, `/launch/8`, `/launch/18`, `/astroboost/burn`, `/astroboost/stake`, and `votion.money`.
+- **Additional `2026-12-06` Wayback Machine Snapshots (`7` Snapshots):**
+
+| Source URL | Wayback Machine Snapshot |
+| :--- | :--- |
+| `https://votion.money/assets/index-BshN2yU6.js` | [Snapshot](https://web.archive.org/web/20261206142031/https://votion.money/assets/index-BshN2yU6.js) |
+| `https://github.com/phoenix-directive/docs/blob/ee361d6647720e71981b25f5f59da6d1ad6cf594/Phoenix%20Directive.md` | [Snapshot](https://web.archive.org/web/20261206141913/https://github.com/phoenix-directive/docs/blob/ee361d6647720e71981b25f5f59da6d1ad6cf594/Phoenix%20Directive.md) |
+| `https://github.com/phoenix-directive/docs/blob/ee361d6647720e71981b25f5f59da6d1ad6cf594/Phoenix%20Foundation%20Bylaws.md` | [Snapshot](https://web.archive.org/web/20261206141936/https://github.com/phoenix-directive/docs/blob/ee361d6647720e71981b25f5f59da6d1ad6cf594/Phoenix%20Foundation%20Bylaws.md) |
+| `https://github.com/phoenix-directive/docs/commit/6698ac5e5e0f43dbe55f4e36e9a55cb499ba05ea` | [Snapshot](https://web.archive.org/web/20261206141957/https://github.com/phoenix-directive/docs/commit/6698ac5e5e0f43dbe55f4e36e9a55cb499ba05ea) |
+| `https://github.com/phoenix-directive/docs/commit/ee361d6647720e71981b25f5f59da6d1ad6cf594` | [Snapshot](https://web.archive.org/web/20261206142014/https://github.com/phoenix-directive/docs/commit/ee361d6647720e71981b25f5f59da6d1ad6cf594) |
+| `https://raw.githubusercontent.com/phoenix-directive/docs/ee361d6647720e71981b25f5f59da6d1ad6cf594/Phoenix%20Foundation%20Bylaws.md` | [Snapshot](https://web.archive.org/web/20261206142048/https://raw.githubusercontent.com/phoenix-directive/docs/ee361d6647720e71981b25f5f59da6d1ad6cf594/Phoenix%20Foundation%20Bylaws.md) |
+| `https://patch-diff.githubusercontent.com/raw/astroport-fi/astroport-token-lists/pull/570.patch` | [Snapshot](https://web.archive.org/web/20261206142105/https://patch-diff.githubusercontent.com/raw/astroport-fi/astroport-token-lists/pull/570.patch) |

@@ -169,7 +169,7 @@
 
 See **[`BOOSTDAO_FUEL_PRESERVATION.md`](./BOOSTDAO_FUEL_PRESERVATION.md)** for full inventory and archive links.
 
-- **Companion Capture Payload:** [`coachbruce/terra-public-captures/captures/boostdao-fuel-2026-12-06/`](https://github.com/coachbruce/terra-public-captures/tree/main/captures/boostdao-fuel-2026-12-06) (`65` files)
+- **Companion Capture Payload:** [`coachbruce/terra-public-captures/captures/boostdao-fuel-2026-12-06/`](https://github.com/coachbruce/terra-public-captures/tree/clean-main/captures/boostdao-fuel-2026-12-06) (`65` files)
 - **Checksum Manifest:** [`proofs/BOOSTDAO_SHA256SUMS.txt`](./proofs/BOOSTDAO_SHA256SUMS.txt) (`SHA-256`: `be663911e119358c0beb9935fd8f504b782de1ab7e623e027948ca70d92d49ff`) — signed by **DigiCert**, **Apple**, and **Sectigo** RFC 3161 TSAs + **Bitcoin OpenTimestamps** ([`.ots`](./proofs/BOOSTDAO_SHA256SUMS.txt.ots)).
 - **GitHub Mirror Forks:** [`coachbruce/boostdao-astroport-token-lists`](https://github.com/coachbruce/boostdao-astroport-token-lists), [`coachbruce/boostdao-chain-registry`](https://github.com/coachbruce/boostdao-chain-registry)
 - **Secondary Web Archive (Ghostarchive):** [`https://ghostarchive.org/archive/5JsWF`](https://ghostarchive.org/archive/5JsWF) (`https://www.boostdao.io/`)
@@ -205,3 +205,18 @@ See **[`BOOSTDAO_FUEL_PRESERVATION.md`](./BOOSTDAO_FUEL_PRESERVATION.md)** for f
 | `https://daodao.zone/dao/neutron1ej43fvrmw40dg6xj40mmh822a8xz98rt5ad2p9tj2tgtgxw0zalsvvzm43` | [Snapshot](https://web.archive.org/web/20261206120524/https://daodao.zone/dao/neutron1ej43fvrmw40dg6xj40mmh822a8xz98rt5ad2p9tj2tgtgxw0zalsvvzm43) |
 | `https://rdap.identitydigital.services/rdap/domain/boostdao.io` | [Snapshot](https://web.archive.org/web/20261206120454/https://rdap.identitydigital.services/rdap/domain/boostdao.io) |
 | `https://forum.phoenix.money/t/phoenix-foundation-permissioned-cosmwasm-uploads-on-terra/58` | [Snapshot](https://web.archive.org/web/20261202220812/https://forum.phoenix.money/t/phoenix-foundation-permissioned-cosmwasm-uploads-on-terra/58) |
+
+### 5.3 Phase-2 Supplemental `2026-12-06` Captures & Public Telegram Statements
+
+- **Public Telegram Captures (`21` PNGs):** [`coachbruce/terra-public-captures/captures/boostdao-fuel-2026-12-06/telegram_public_statements/`](https://github.com/coachbruce/terra-public-captures/tree/clean-main/captures/boostdao-fuel-2026-12-06/telegram_public_statements)
+- **Phase-2 Checksum Manifest:** [`proofs/BOOSTDAO_PHASE2_SHA256SUMS.txt`](./proofs/BOOSTDAO_PHASE2_SHA256SUMS.txt) (`SHA-256`: `a1a7a90e798fdf38c544c868507b360d1093eb35d3efda6fa4e68e2dbdd23d0b`)
+
+| Source URL | Wayback Machine Snapshot |
+| :--- | :--- |
+| `https://votion.money/assets/index-BshN2yU6.js` | [Snapshot](https://web.archive.org/web/20261206142031/https://votion.money/assets/index-BshN2yU6.js) |
+| `https://github.com/phoenix-directive/docs/blob/ee361d6647720e71981b25f5f59da6d1ad6cf594/Phoenix%20Directive.md` | [Snapshot](https://web.archive.org/web/20261206141913/https://github.com/phoenix-directive/docs/blob/ee361d6647720e71981b25f5f59da6d1ad6cf594/Phoenix%20Directive.md) |
+| `https://github.com/phoenix-directive/docs/blob/ee361d6647720e71981b25f5f59da6d1ad6cf594/Phoenix%20Foundation%20Bylaws.md` | [Snapshot](https://web.archive.org/web/20261206141936/https://github.com/phoenix-directive/docs/blob/ee361d6647720e71981b25f5f59da6d1ad6cf594/Phoenix%20Foundation%20Bylaws.md) |
+| `https://github.com/phoenix-directive/docs/commit/6698ac5e5e0f43dbe55f4e36e9a55cb499ba05ea` | [Snapshot](https://web.archive.org/web/20261206141957/https://github.com/phoenix-directive/docs/commit/6698ac5e5e0f43dbe55f4e36e9a55cb499ba05ea) |
+| `https://github.com/phoenix-directive/docs/commit/ee361d6647720e71981b25f5f59da6d1ad6cf594` | [Snapshot](https://web.archive.org/web/20261206142014/https://github.com/phoenix-directive/docs/commit/ee361d6647720e71981b25f5f59da6d1ad6cf594) |
+| `https://raw.githubusercontent.com/phoenix-directive/docs/ee361d6647720e71981b25f5f59da6d1ad6cf594/Phoenix%20Foundation%20Bylaws.md` | [Snapshot](https://web.archive.org/web/20261206142048/https://raw.githubusercontent.com/phoenix-directive/docs/ee361d6647720e71981b25f5f59da6d1ad6cf594/Phoenix%20Foundation%20Bylaws.md) |
+| `https://patch-diff.githubusercontent.com/raw/astroport-fi/astroport-token-lists/pull/570.patch` | [Snapshot](https://web.archive.org/web/20261206142105/https://patch-diff.githubusercontent.com/raw/astroport-fi/astroport-token-lists/pull/570.patch) |
